@@ -1,0 +1,9 @@
+- term: Innleveringspakke
+  abbr: SIP
+  definition: En pakke som leveres for bevaring, med innhold, dokumentasjon og metadata som trengs for langsiktig bevaring og tilgang.
+- term: Arkivpakke
+  abbr: AIP
+  definition: En informasjonspakke slik den er lagret i bit-depotet. Den kan være identisk med SIP-en eller inneholde ytterligere bevaringsinformasjon.
+- term: Utleveringspakke
+  abbr: DIP
+  definition: En informasjonspakke som utleveres fra bevaring. Den kan inneholde hele eller deler av en AIP.

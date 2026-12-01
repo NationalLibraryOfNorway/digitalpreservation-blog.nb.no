@@ -1,1 +1,9 @@
 <script data-goatcounter="https://digitalpreservation-blog-nb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{{ $glossary := .Site.GetPage "/glossary" }}
+{{ if and $glossary (not $glossary.Draft) (in (slice "blog" "docs" "policies") .Section) }}
+  {{ $siteData := partial "utils/hugo-compat/site-data.html" . }}
+  {{ with index $siteData .Language.Lang "termbase" }}
+    {{ $script := resources.Get "js/glossary.js" | minify | fingerprint }}
+    <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" data-terms="{{ . | jsonify }}"></script>
+  {{ end }}
+{{ end }}

@@ -1,0 +1,9 @@
+- term: Submission Information Package
+  abbr: SIP
+  definition: A package submitted for preservation that contains the content, documentation, and metadata needed for long-term preservation and access.
+- term: Archival Information Package
+  abbr: AIP
+  definition: An information package as stored in the bit repository. It may be identical to the SIP or contain additional preservation information.
+- term: Dissemination Information Package
+  abbr: DIP
+  definition: An information package delivered from preservation. It may contain all or part of an AIP.

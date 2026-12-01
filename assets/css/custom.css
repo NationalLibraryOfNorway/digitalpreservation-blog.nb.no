@@ -1006,3 +1006,49 @@ h1.hx\:text-center {
     display: none;
   }
 }
+
+.content .glossary-term {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-align: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.18em;
+}
+
+.content .glossary-term:hover,
+.content .glossary-term:focus-visible,
+.content .glossary-term[aria-expanded="true"] {
+  color: var(--nb-code-accent);
+}
+
+.content .glossary-term:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.content .glossary-definition {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  width: max-content;
+  max-width: min(22rem, calc(100% - 1rem));
+  max-height: calc(100% - 1rem);
+  overflow: auto;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--nb-highlight);
+  border-radius: var(--nb-radius);
+  background-color: #fff;
+  color: var(--nb-text);
+  font-size: 0.9375rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.45;
+  box-shadow: 0 3px 12px rgb(0 0 0 / 18%);
+}
+
+.dark .content .glossary-definition {
+  border-color: var(--nb-code-highlight);
+  background-color: var(--hx-color-dark);
+  color: var(--nb-code-text);
+}
