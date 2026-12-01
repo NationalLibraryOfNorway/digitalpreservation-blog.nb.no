@@ -1,5 +1,5 @@
 ---
-title: Referanse
+title: Spesifikasjoner
 weight: 3
 aliases:
   - /docs/dps/reference/

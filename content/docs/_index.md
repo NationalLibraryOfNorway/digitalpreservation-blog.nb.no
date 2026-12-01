@@ -2,7 +2,7 @@
 title: Digital Preservation Services (DPS)
 breadcrumbs: false
 sidebar:
-  landingTitle: Start here
+  landingTitle: DPS
 aliases:
   - /docs/services/dps/
   - /docs/services/
