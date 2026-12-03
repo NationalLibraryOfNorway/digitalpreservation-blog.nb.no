@@ -33,8 +33,8 @@ DPS består av flere tjenester:
 
 **Metadatatjenesten** og **bit-lageret** er kjernen i DPS. Her forvaltes det digitale innholdet og tilhørende metadata.
 
-- **Metadatatjenesten**: Består av databaser og objektlagring som lagrer metadata om det bevarte innholdet. De fleste tjenestene i DPS lagrer metadata her eller henter metadata herfra.
-- **Bit-lager**: Ulike tekniske løsninger som sørger for sikker og langsiktig lagring av det digitale innholdet.
+- **Metadatatjenesten**: Består av databaser og objektlagring som brukes til å forvalte metadata om det bevarte innholdet. De fleste tjenestene i DPS lagrer metadata her eller henter metadata herfra.
+- **Bit-lager**: Består av tekniske løsninger som sørger for sikker og langsiktig lagring av digitalt innhold.
 
 {{< figure src="dpskonsept.drawio.svg" alt="DPS konseptuell arkitektur" caption="Konseptuell oversikt over DPS. Hele linjer representerer innlevering, stiplede linjer representerer utlevering. Dataflyt er vist i svart, metadataflyt i rødt." >}}
 
