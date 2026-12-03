@@ -10,14 +10,14 @@ aliases:
 DPS er et system utviklet for å motta, sikkert bevare og tilgjengeliggjøre bevarte **digitale objekter.**
 I vår terminologi brukes uttrykket "digitalt objekt" synonymt med en digital **representasjon** av en **intellektuell entitet**.
 
-DPS organiserer mottak, forvaltning og utlevering av slike representasjoner gjennom utveksling av informasjonspakker.
-Envher informasjonspakke kan inneholde én eller flere representasjoner.
-For å kunne lage og levere en pakke til DPS må man ha en foremening om hva om som skal ligge i én pakke.
-Enhver pakke har et **intellektuelt omfang**, som igjen styrer hvor stort **dataomfanget** er i en pakke.
+DPS mottar, forvalter og utleverer slike representasjoner gjennom utveksling av informasjonspakker.
+Enhver informasjonspakke kan inneholde én eller flere representasjoner.
+For å kunne opprette og levere en pakke til DPS må det først defineres hvilket innhold pakken skal omfatte.
+Hver pakke har et **intellektuelt omfang**, som legger føringer for hvilke **data** den skal inneholde.
 
 ## Hva en pakke inneholder
 
-En innleveringspakke (SIP) er en mappe med fast struktur, basert på [E-ARK-spesifikasjonene](https://dilcis.eu/specifications) og Nasjonalbibliotekets egne krav. Strukturen har to nivåer: **pakken** som helhet, som beskriver den intellektuelle entiteten, og én eller flere **representasjoner**, som inneholder filene.
+En innleveringspakke (SIP) har en fast struktur, basert på [E-ARK-spesifikasjonene](https://dilcis.eu/specifications) og Nasjonalbibliotekets egne krav. Strukturen har to nivåer: **pakken** som helhet, som beskriver den intellektuelle entiteten, og én eller flere **representasjoner**, som inneholder de tilhørende filene.
 
 {{< filetree/container >}}
   {{< filetree/folder name="root_folder" >}}
@@ -50,31 +50,33 @@ En innleveringspakke (SIP) er en mappe med fast struktur, basert på [E-ARK-spes
   {{< /filetree/folder >}}
 {{< /filetree/container >}}
 
-- **`METS.xml` i rotmappa** identifiserer pakken og refererer til METS-filene i representasjonene.
-- **`metadata/`** inneholder metadata om pakken som helhet. Deskriptive metadata hører hjemme her, og bare her.
-- **`representations/`** inneholder representasjonene. Hver har sin egen `METS.xml`, innholdsfilene i `data/`, og metadata om disse filene i `metadata/`.
-- **`schemas/`** inneholder XML-skjemaene for de strukturerte metadataene i pakken.
-- **`documentation/`** inneholder eventuell tilleggsdokumentasjon som trengs for å nyttiggjøre seg innholdet.
+- **`METS.xml` i rotmappa** identifiserer pakken og inneholder referanser til METS-filene for pakkens representasjoner.
+- **`metadata/`** inneholder metadata som beskriver pakken som helhet. Deskriptive metadata skal kun plasseres her.
+- **`representations/`** inneholder én eller flere representasjoner. Hver representasjon har sin egen `METS.xml`. Den inneholder også to mapper: `data/` med innholdsfiler og `metadata/` med metadata om disse filene.
+- **`schemas/`** inneholder XML-skjemaene til de strukturerte metadataene i pakken.
+- **`documentation/`** inneholder eventuell tilleggsdokumentasjon som er nødvendig for å forstå og/eller nyttiggjøre seg av innholdet i pakken.
 
 De nøyaktige kravene er listet i [Krav til SIP-struktur](/nb/docs/reference/sip/structure-requirements/) og [Krav til METS.xml](/nb/docs/reference/sip/mets/).
 
 ## Typer metadata
 
-En pakke inneholder fire typer metadata. De holdes adskilt fordi de beskriver ulike ting, og fordi de hører hjemme på ulike nivåer i pakken.
+En pakke inneholder fire typer metadata, som beskriver ulike aspekter ved innholdet.
 
-- **Deskriptive metadata** beskriver det intellektuelle objektet som pakken representerer, typisk et eksemplar av et verk. De brukes til identifikasjon og gjenfinning av det intellektuelle innholdet i pakken, og beskriver ikke spesifikke filer. De hører hjemme på pakkenivå.
-- **Kildemetadata** beskriver objektet en representasjon er utledet fra. Typisk er dette metadata om et fysisk informasjonsmedium (for eksempel en bok, et fotografi eller en filmrull) som er digitalisert, og dets tilstand på digitaliseringstidspunktet. Det kan også være metadata om et digitalt objekt som er brukt til å utlede et annet digitalt objekt.
+- **Deskriptive metadata** beskriver det intellektuelle objektet som pakken representerer, typisk et eksemplar av et verk. Metadataene brukes til identifikasjon og gjenfinning av det intellektuelle *innholdet* i pakken. De hører hjemme på pakkenivå, og beskriver ikke filer.
 - **Tekniske metadata** dokumenterer målbare, systemgenererte tekniske egenskaper ved filene i en representasjon, basert på filanalyse. De beskriver hva filene faktisk er, ikke det intellektuelle innholdet eller hva som er gjort med dem.
-- **Bevaringsmetadata** (digital proveniens) beskriver hvor pakken eller filene kommer fra og hvordan de er fremstilt: digitale prosesser, handlinger, hendelser og resultatene av disse. På pakkenivå beskriver de opphavet til pakken; på representasjonsnivå beskriver de opphavet til filene. Noe av dette leveres heller som [bevaringseventer](/nb/docs/understanding/metadata-management/preservation-events/) via API-et.
+- **Bevaringsmetadata** (digital proveniens) beskriver opphavet til pakkens innhold, og hvordan de er blitt til. Dette omfatter digitale prosesser, handlinger og hendelser, og resultatene av disse. På pakkenivå beskriver bevaringsmetadata opphavet til pakken, mens de på representasjonsnivå beskriver opphavet til filene. Noen typer bevaringsmetadata bør leveres i form av [bevaringseventer](/nb/docs/understanding/metadata-management/preservation-events/) via API-et.
+- **Kildemetadata** beskriver objektet en representasjon er utledet fra. Typisk er dette metadata om et fysisk informasjonsmedium (for eksempel en bok, et fotografi eller en filmrull) som er digitalisert, inkludert informasjon om mediets tilstand på digitaliseringstidspunktet. Kildemetadata kan også beskrive et digitalt objekt som har blitt brukt som utgangspunkt til å utlede et annet digitalt objekt.
 
 > [!TIP]
 > **Kort huskeregel:**
-> - **Deskriptive:** hva pakken intellektuelt er
-> - **Kilde:** hva som ble digitalisert
-> - **Teknisk:** hva filene er
-> - **Bevaring:** hvordan filene ble skapt
+> - **Deskriptive metadata:** hva pakken representerer
+> - **Tekniske metadata:** hvilke tekniske egenskaper filene har
+> - **Bevaringsmetadata:** hvordan pakken og filene ble skapt og hvilke prosesser de har gjennomgått
+> 
+> Når representasjonen er utledet fra en kilde:
+>  - **Kildemetadata:** metadata om kildeobjektet, fysisk eller digitalt
 
-Hvor hver type plasseres, og hvilket METS-element som refererer til den, er oppsummert i [Plassering av metadata i korte trekk](/nb/docs/reference/sip/structure-requirements/#plassering-av-metadata-i-korte-trekk).
+Hvor hver type metadata plasseres, og hvilket METS-element som refererer til den, er oppsummert i [Plassering av metadata i korte trekk](/nb/docs/reference/sip/structure-requirements/#plassering-av-metadata-i-korte-trekk).
 
 ## Representasjoner
 
@@ -98,71 +100,60 @@ Intellektuelle entiteter beskriver gjerne **intellektuelt innhold**.
 For å holde kompleksiteten nede, anbefaler vi at enkle, håndfaste intellektuelle entiteter brukes til å definere pakkeomfanget (for eksempel **items** eller **eksemplarer**), snarere enn overordnede, abstrakte intellektuelle entiteter (for eksempel **verk**).
 
 > [!WARNING]
-> Vi **anbefaler sterkt** å begrense det intellektuelle omfanget i en pakke til ett bestemt digitalt eksemplar.
+> Vi **anbefaler sterkt** å begrense det intellektuelle omfanget i en pakke til ett bestemt digitalt **eksemplar**.
 
-Dette innebærer at den intellektuelle entiteten som definerer pakkeomfanget, og dens primære representasjon, er svært tett sammenknyttet.
-De deskriptive metadataene på rotnivået av pakka beskriver det intellektuelle innholdet i akkurat dette eksemplaret.
+Dette innebærer at den intellektuelle entiteten som definerer pakkens omfang er nært knyttet til dens primære representasjon. De deskriptive metadataene beskriver det intellektuelle innholdet i dette **spesifikke** eksemplaret.
 De fleste pakker vil bestå av én enkelt representasjon.
 
-Noen eksempler på pakkeomfang for digitalt født materiale:
-- Et bestemt digitalt bilde
-- Et bestemt digitalt eksemplar av en bok
-- En bestemt digital masterfil for et lydspor
-- En bestemt digital masterfil for en spillefilm
+Noen eksempler på hva som utgjør en pakke for digitalt født materiale:
+- Ett bestemt digitalt bilde
+- Ett bestemt digitalt eksemplar av en bok
+- Én bestemt digital masterfil for ett lydspor
+- Én bestemt digital masterfil for en spillefilm
 
-Noen eksempler på pakkeomfang for digitisert materiale:
-- En bestemt skanning av et fotografisk bilde
-- En bestemt digitisering av en bok
-- En bestemt digitisering av et videobånd
-- En bestemt skanning av en filmrull
+Noen eksempler på hva som utgjør en pakke for digitalisert materiale:
+- Én bestemt skanning av ett fotografisk bilde
+- Én bestemt digitalisering av én bok
+- Én bestemt digitalisering av ett videobånd
+- Én bestemt skanning av én filmrull
 
-Med andre ord vil en pakke inneholde ett bestemt digitalt eksemplar av en bok, ikke alle digitaliserte versjoner og digitale utgaver av det samme litterære verket.
-Disse andre eksemplarene er intellektuelle entiteter og pakker i sin egen rett.
-På tilsvarende måte håndteres en ny digitsering av et fysisk kildeobjekt, som tidligere er digitalisert, som en ny intellektuell entitet og pakke.
+En pakke inneholder ett bestemt digitalt eksemplar, ikke alle digitaliserte versjoner eller digitale utgaver av det samme verket.
+Hvert av disse eksemplarene regnes som en egen intellektuell entitet og utgjør en egen pakke.
+Det samme gjelder når et fysisk kildeobjekt digitaliseres på nytt. Den nye digitaliseringen behandles som en egen intellektuell entitet og pakke.
 
 ## Ny pakke eller ny representasjon?
 
-Når den intellektuelle entiteten og dens primære representasjon er så tett definert, blir spørsmålet når man skal opprette en ny pakke, og når man skal opprette en ny representasjon.
+Definisjonen av pakkeomfang legger føringer for om man skal lage flere representasjoner eller flere pakker.
+Enkelt forklart er en ny representasjon i vårt regelsett en **alternativ teknisk versjon** av den primære representasjonen.
+Hvis det intellektuelle omfanget i en pakke er ett bestemt eksemplar, vil representasjonene være ulike digitale versjoner av **dette** eksemplaret.
 
-Helt enkelt forklart, er en ny representasjon i vårt regelsett en **teknisk formatvariant** av den primære representasjonen.
-Hvis det intellektuelle omfanget i en pakke er ett eksemplar, er representasjonene forskjellige varianter av **dette spesifikke** eksemplaret.
+I Nasjonalbiblioteket opprettes det typisk en ny pakke når et nytt digitalt eksemplar opprettes i metadatasystemene og tildeles en URN. URN-en identifiserer eksemplaret i metadatasystemet og pakken i DPS. Den primære representasjonen er typisk det som vil være beskrevet i et metadatasystem. 
 
-I Nasjonalbiblioteket opprettes det typisk en ny pakke, når et nytt digitalt eksemplar opprettes som en entitet i metadatasystemene og tildeles en URN.
-URN-en identifiserer den **intellektuelle entiteten** som definerer pakken, og dens primære representasjon.
-Ytterligere representasjoner, utover den primære, er formatvarianter som er utledet fra den primære representasjonen, men som ikke anses tilstrekkelig forskjellige til å beskrives som egne entiteter i metadatasystemene.
-Alle representasjonene i pakken identifiseres av den samme URN-en.
+Ytterligere representasjoner i samme pakke er tekniske varianter av den primære representasjonen. De er vanligvis ikke beskrevet i metadatasystemene. Alle representasjonene i pakken identifiseres av den samme URN-en. Hvis man bare har én URN for å beskrive et digitalt innhold, men ønsker å ta vare på flere varianter av dette, opprettes en ny representasjon i samme pakke som den primære digitale representasjonen.
 
-Internt er regelsettet:
-
-- Én URN = én enkelt pakke
-- Flere URN-er = flere pakker
-
-Hvis du bare har én URN for å beskrive materialet du har, men likevel ønsker å bevare ytterligere representasjoner i DPS, oppretter du en ny representasjon i samme pakke som den primære digitale representasjonen.
+> [!TIP]
+> Intern huskeregel:
+> - Én URN = én enkelt pakke
+> - Flere URN-er = flere pakker
 
 ## Eksempler på representasjoner
-De fleste av våre internt produserte informasjonspakker inneholder kun én enkelt representasjon. 
 
-Det produseres også andre representasjoner i Nasjonalbiblioteket, for eksempel til visning i nettbiblioteket, men kun et fåtall av disse lagres i DPS.  
+De fleste av våre internt produserte informasjonspakker inneholder kun én enkelt representasjon. Dette er fordi vi fraråder å bevare derivater som lett og maskinelt kan gjenskapes fra primærrepresentasjonen. Komprimerte tilgangsfiler og lignende bevares typisk ikke.
 
-Vi opererer med to typer representasjoner:
+Vi har to typer representasjoner:
  
 ### Primærrepresentasjon
-Den første og primære representasjonen er den som inneholder det digitale objektet som er beskrevet som en intellektuell entitet i det relevante metadatasystemet.
+Primærrepresentasjonen er den som inneholder det opprinnelige digitale objektet. Vanligvis det digitale eksemplaret som har definert pakken.
  
 ### Derivater av primærrepresentasjonen
-Opprettelse av flere representasjoner i en pakke er kun relevant hvis det er spesielt ønskelig å bevare både primærrepresentasjonen og noe som er utledet fra den, i samme informasjonspakke. 
-Dette kan være en tilgangskopi, prosessert, normalisert, formatmigrert eller reparert variant av primærrepresentasjonen. 
-Typisk for disse er at de ikke er representert som en egen IE i metadatasystemet.
-
-Et eksempel kan være der det primære digitale objektet er normalisert eller konvertert til et annet format for bevaring. 
-Vi kan da bevare både det primære digitale objektet og en antatt mer bestandig bevaringsrepresentasjon. 
+Opprettelse av flere representasjoner i en pakke er kun relevant hvis det er ønskelig å bevare både primærrepresentasjonen og noe som er utledet fra den, i samme informasjonspakke. 
+Dette kan være en prosessert, normalisert, formatmigrert eller reparert variant av primærrepresentasjonen. 
+Komprimerte tilgangsrepresentasjoner vil kun være aktuelle for forvaltning i DPS, hvis de er et resultat av betydelig arbeid og/eller ikke kan utledes maskinelt fra den primære representasjonen. Typisk for derivatrepresentasjoner er at de ikke er representert i metadatasystemene utenfor DPS.
 
 Formålet med et derivat, hvordan det er fremstilt, og hvilken relasjon det har til primærrepresentasjonen bør dokumenteres i bevaringsmetadata i pakken. 
 
 > [!IMPORTANT]
 > Vi fraråder å bevare derivater som lett og maskinelt kan gjenskapes fra primærrepresentasjonen. 
-
-Tilgangsrepresentasjoner vil for eksempel kun være aktuelle for forvaltning i DPS, hvis de er et resultat av betydelig arbeid og/eller ikke kan utledes maskinelt fra den primære representasjonen.  
 
 ### Eksempler:
 
@@ -171,15 +162,15 @@ Tilgangsrepresentasjoner vil for eksempel kun være aktuelle for forvaltning i D
 {{< figure src="1repsip.svg" alt="Pakke for filmdigitalisering med én representasjon" >}}
 
 #### Eksempel med to representasjoner
-Intern digitalisering av fotonegativer produserer per i dag, én stor TIFF-fil for bevaring og en invertert og tungt etterbehandlet JP2-fil for tilgang.
-Kun TIFF-fila er beskrevet ved hjelp av en *bærer* i metadatasystemet, men begge digitale objekter bevares i DPS.
+Ved intern digitalisering av fotonegativer produseres det i dag to filer. En stor TIFF-fil for bevaring og en invertert og etterbehandlet JP2-fil for tilgang.
+Kun TIFF-fila er beskrevet i metadatasystemet, men begge digitale objekter bevares i DPS.
 JP2-fila er resultatet av omfattende manuelt arbeid og kan ikke automatisk eller enkelt reproduseres fra den primære TIFF-fila.
 
-TIFF-fila ligger i den primære representasjonen i pakka, mens JP2-fila ligger i en tilgangsrepresentasjon.
+TIFF-fila ligger i den primære representasjonen i pakken, mens JP2-fila ligger i en tilgangsrepresentasjon.
 
-{{< figure src="tiffjp2.svg" alt="Pakke som inneholder digitalisering av fotonegative med to representasjoner" >}}
+{{< figure src="tiffjp2.svg" alt="Pakke som inneholder digitalisering av fotonegativer med to representasjoner" >}}
 
 #### Eksempel som viser tre representasjonstyper
 Et eksempel som viser en videomaster, med en tilgangsrepresentasjon og en bevaringsrepresentasjon som inneholder et digitalt objekt (som et resultat av en hypotetisk formatmigrering/normalisering av primærrepresentasjonen).
 
-{{< figure src="avsip.svg" alt="Ppakke for video master med tre representasjoner" >}}
+{{< figure src="avsip.svg" alt="Pakke for videomaster med tre representasjoner" >}}

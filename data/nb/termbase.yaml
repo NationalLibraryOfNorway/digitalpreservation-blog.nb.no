@@ -1,9 +1,48 @@
+- term: Informasjonspakke
+  forms: [informasjonspakken, informasjonspakka, informasjonspakker, informasjonspakkene, informasjonspakkens, informasjonspakkas, informasjonspakkenes]
+  definition: Digitalt innhold med tilhørende metadata og dokumentasjon, organisert som én enhet slik at det kan leveres, bevares og utleveres. Innleveringspakker (SIP), arkivpakker (AIP) og utleveringspakker (DIP) er typer informasjonspakker.
 - term: Innleveringspakke
   abbr: SIP
   definition: En pakke som leveres for bevaring, med innhold, dokumentasjon og metadata som trengs for langsiktig bevaring og tilgang.
 - term: Arkivpakke
   abbr: AIP
-  definition: En informasjonspakke slik den er lagret i bit-depotet. Den kan være identisk med SIP-en eller inneholde ytterligere bevaringsinformasjon.
+  definition: En informasjonspakke slik den er lagret i bit-lageret. Den kan være identisk med SIP-en eller inneholde ytterligere bevaringsinformasjon.
 - term: Utleveringspakke
   abbr: DIP
   definition: En informasjonspakke som utleveres fra bevaring. Den kan inneholde hele eller deler av en AIP.
+- term: Intellektuell entitet
+  abbr: IE
+  forms: [intellektuelle entiteten, intellektuelle entiteter, intellektuelle entitetene, intellectual entity, intellectual entities]
+  definition: Et avgrenset intellektuelt eller kunstnerisk innhold som behandles som én enhet i bevaringen, for eksempel en bestemt bok, et kart, et fotografi eller en database. Begrepet kommer fra PREMIS.
+- term: Representasjon
+  forms: [representasjonen, representasjonene, representasjoner]
+  definition: Settet av filer, med strukturelle metadata, som trengs for å gjengi en intellektuell entitet fullstendig og forståelig. En intellektuell entitet kan ha flere representasjoner, for eksempel i ulike formater.
+- term: Objekt
+  forms: [objektet, objekter, objektene]
+  definition: I PREMIS en avgrenset informasjonsenhet som er gjenstand for digital bevaring. Et objekt kan være en intellektuell entitet, en representasjon, en fil eller en bitstrøm.
+- term: Fil
+  forms: [filen, fila, filer, filene]
+  definition: En navngitt og ordnet sekvens av byte som et operativsystem kjenner til.
+- term: Event
+  forms: [eventen, eventer, eventene, hendelse, hendelsen, hendelser, hendelsene]
+  definition: I PREMIS en handling som involverer eller påvirker minst ett objekt eller én agent som bevaringssystemet kjenner til, for eksempel validering eller virusskanning.
+- term: Agent
+  forms: [agenten, agenter, agentene]
+  definition: I PREMIS en person, organisasjon, programvare eller maskinvare som har en rolle i eventer i et objekts levetid, eller i rettigheter knyttet til objektet.
+- term: Deskriptive metadata
+  forms: [deskriptive metadataene, beskrivende metadata, beskrivende metadataene]
+  definition: Metadata som beskriver det intellektuelle innholdet, slik at det kan identifiseres, gjenfinnes og forstås i sin sammenheng, for eksempel tittel, opphaver, type, emne, dato og identifikator.
+- term: Administrative metadata
+  forms: [administrative metadataene]
+  definition: Metadata som brukes til å forvalte, bevare og gi tilgang til objekter, til forskjell fra deskriptive metadata. Omfatter blant annet tekniske metadata, strukturelle metadata, rettighetsmetadata og proveniens.
+- term: Tekniske metadata
+  forms: [tekniske metadataene]
+  definition: Metadata om egenskapene til filer og bitstrømmer, ikke om det intellektuelle innholdet, for eksempel filformat, størrelse, sjekksum, codec, oppløsning og avhengigheter til programvare eller maskinvare.
+- term: Bevaringsmetadata
+  forms: [bevaringsmetadataene]
+  definition: Metadata som dokumenterer opphavet og historien til et objekt (digital proveniens), det vil si hvordan det er fremstilt, hvilke handlinger det har vært gjennom, hvem eller hva som utførte dem, og med hvilket resultat.
+- term: METS
+  definition: Metadata Encoding and Transmission Standard, en XML-standard forvaltet av Library of Congress. Et METS-dokument beskriver innholdet og strukturen i et digitalt objekt, med filene og deres tilhørende metadata. I en informasjonspakke ligger det i filen METS.xml.
+- term: Kildemetadata
+  forms: [kildemetadataene, kildematerialemetadata, kildematerialemetadataene]
+  definition: Metadata om kilden et digitalt objekt er utledet fra, for eksempel en bok, et fotografi eller en filmrull som er digitalisert, eller et annet digitalt objekt. De kan beskrive kilden deskriptivt, teknisk eller rettighetsmessig, inkludert tilstanden da den ble brukt.

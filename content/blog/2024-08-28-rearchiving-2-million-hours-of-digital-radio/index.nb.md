@@ -1,6 +1,6 @@
 ---  
 title: "Rearkivering av 2 millioner timer digital radio – en omfattende prosess"
-description: "Lær hvordan Nasjonalbiblioteket lyktes med å migrere 2,2 millioner timer med digitalt radioarkiv (1 petabyte) fra et bitlager fra 2007 til et moderne digitalt bevaringssystem – inkludert de tekniske utfordringene, forbedringene og erfaringene som ble gjort under dette omfattende bevaringsprosjektet."
+description: "Lær hvordan Nasjonalbiblioteket lyktes med å migrere 2,2 millioner timer med digitalt radioarkiv (1 petabyte) fra et bit-lager fra 2007 til et moderne digitalt bevaringssystem – inkludert de tekniske utfordringene, forbedringene og erfaringene som ble gjort under dette omfattende bevaringsprosjektet."
 date: 2024-08-28  
 tags: ["Digital Bevaring", "Radioarkiv", "Datamigrering", "HPSS", "DPS", "Oracle HSM", "Lydbevaring", "Kringkasting"]
 authors: 
@@ -10,7 +10,7 @@ images:
   - radio.jpg
 ---
 
-Nasjonalbiblioteket er i gang med å modernisere bitlageret sitt fra 2007 og erstatte det med et nytt, moderne system for digital bevaring. Den nye løsningen er basert på et egenutviklet system kalt DPS (Digital Preservation Services), som bruker IBM-HPSS som underliggende lagringssystem. Overgangen forventes å pågå i et par år, og er nødvendig for å sikre langtidsbevaring og tilgjengeliggjøring av Nasjonalbibliotekets digitale samling.
+Nasjonalbiblioteket er i gang med å modernisere bit-lageret sitt fra 2007 og erstatte det med et nytt, moderne system for digital bevaring. Den nye løsningen er basert på et egenutviklet system kalt DPS (Digital Preservation Services), som bruker IBM-HPSS som underliggende lagringssystem. Overgangen forventes å pågå i et par år, og er nødvendig for å sikre langtidsbevaring og tilgjengeliggjøring av Nasjonalbibliotekets digitale samling.
 
 ![Gammel radio](/radio.jpg)
 
@@ -22,11 +22,11 @@ I 2023 ble all ny tilvekst av data overført til den nye DPS-bevaringsløsningen
 
 Materialet som skal rearkiveres omfatter 2,2 millioner timer digital radio – det tilsvarer 2,5 millioner filer og totalt 1 petabyte data. Dette inkluderer både digitalt fødte- og digitaliserte radioprogrammer fra perioden 1993–2022.
 
-I 1993 var det fire radiokanaler som leverte 16 500 timer med radio. Innen 2022 hadde antallet kanaler økt til 30, som samlet leverte 150 000 timer radio. Med utfasing av det gamle bitlageret ble det nødvendig å flytte dette materialet over til den nye bevaringsløsningen.
+I 1993 var det fire radiokanaler som leverte 16 500 timer med radio. Innen 2022 hadde antallet kanaler økt til 30, som samlet leverte 150 000 timer radio. Med utfasing av det gamle bit-lageret ble det nødvendig å flytte dette materialet over til den nye bevaringsløsningen.
 
 ## DSM til DPS: En grundig prosess
 
-DSM (Digital Longterm Storage) har vært Nasjonalbibliotekets interne system for håndtering av pliktavlevert radio de siste 20 årene. Dataene har vært lagret i et Oracle HSM-bitlager i tre instanser (disk, tape, tape), og radiomaterialet ble hentet daglig fra ulike kringkastere. Noen sendinger var lagret som mp3- og wav-filer med tilhørende sjekksumfiler. Andre sendinger var kun lagret som mp3.
+DSM (Digital Longterm Storage) har vært Nasjonalbibliotekets interne system for håndtering av pliktavlevert radio de siste 20 årene. Dataene har vært lagret i et Oracle HSM-bit-lager i tre instanser (disk, tape, tape), og radiomaterialet ble hentet daglig fra ulike kringkastere. Noen sendinger var lagret som mp3- og wav-filer med tilhørende sjekksumfiler. Andre sendinger var kun lagret som mp3.
 
 Før rearkiveringsprosessen startet, ble det tatt en avgjørelse om å generere nye MP4-avspillingsfiler fra WAV-filene for å erstatte de varierende kvalitetsnivåene i de gamle MP3-filene. De nye MP4-filene skal ikke arkiveres i DPS, siden de er sikret på visningsplattformen Wowza. Det nye avspillingsformatet som ble valgt, var 160 kbit AAC i M4A-container (audio). Som kodek ble det brukt Fraunhofer FDK AAC (libfdk_aac).
 
@@ -42,7 +42,7 @@ Høsten 2023 ble det gjennomført forarbeid og kartlegging. I desember samme år
 
 ## Funn og erfaringer
 
-Under prosessen ble det funnet avvik i 577 av 2,2 millioner objekter. Ingen av feilene oppsto mens dataene var lagret i Oracle HSM-bitlageret. De fleste feil skyldtes mangelfulle kontrollrutiner ved første mottak og arkivering av materialet.
+Under prosessen ble det funnet avvik i 577 av 2,2 millioner objekter. Ingen av feilene oppsto mens dataene var lagret i Oracle HSM-bit-lageret. De fleste feil skyldtes mangelfulle kontrollrutiner ved første mottak og arkivering av materialet.
 
 ### Sjekksum-avvik (4 tilfeller)
 

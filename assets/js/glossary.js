@@ -2,7 +2,7 @@
   const entries = JSON.parse(document.currentScript.dataset.terms);
   const terms = new Map();
   for (const entry of entries) {
-    for (const alias of [entry.term, entry.abbr]) {
+    for (const alias of [entry.term, entry.abbr, ...(entry.forms || [])]) {
       if (alias) terms.set(alias.toLowerCase(), entry);
     }
   }

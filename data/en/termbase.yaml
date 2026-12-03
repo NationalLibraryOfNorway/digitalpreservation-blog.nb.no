@@ -1,3 +1,6 @@
+- term: Information package
+  forms: [information packages]
+  definition: Digital content with its associated metadata and documentation, organised as a single unit so that it can be submitted, preserved, and disseminated. Submission (SIP), Archival (AIP), and Dissemination Information Packages (DIP) are types of information package.
 - term: Submission Information Package
   abbr: SIP
   definition: A package submitted for preservation that contains the content, documentation, and metadata needed for long-term preservation and access.
@@ -7,3 +10,34 @@
 - term: Dissemination Information Package
   abbr: DIP
   definition: An information package delivered from preservation. It may contain all or part of an AIP.
+- term: Intellectual entity
+  abbr: IE
+  forms: [intellectual entities]
+  definition: A distinct intellectual or artistic creation treated as one unit in preservation, such as a particular book, map, photograph, or database. The term comes from PREMIS.
+- term: Representation
+  forms: [representations]
+  definition: The set of files, including structural metadata, needed for a complete and reasonable rendering of an intellectual entity. An intellectual entity can have several representations, for example in different formats.
+- term: Object
+  forms: [objects]
+  definition: In PREMIS, a discrete unit of information subject to digital preservation. An object can be an intellectual entity, a representation, a file, or a bitstream.
+- term: File
+  forms: [files]
+  definition: A named and ordered sequence of bytes that is known by an operating system.
+- term: Event
+  forms: [events]
+  definition: In PREMIS, an action that involves or affects at least one object or agent known to the preservation system, such as validation or virus scanning.
+- term: Agent
+  forms: [agents]
+  definition: In PREMIS, a person, organisation, software, or hardware with a role in events in the life of an object, or in rights attached to it.
+- term: Descriptive metadata
+  definition: Metadata describing the intellectual content so that it can be identified, discovered, and understood in context, such as title, creator, type, subject, date, and identifier.
+- term: Administrative metadata
+  definition: Metadata used to manage, preserve, and provide access to objects, as distinct from descriptive metadata. It includes technical, structural, rights, and provenance metadata.
+- term: Technical metadata
+  definition: Metadata about the characteristics of files and bitstreams rather than the intellectual content, such as file format, size, checksum, codec, resolution, and software or hardware dependencies.
+- term: Preservation metadata
+  definition: Metadata documenting the origin and history of an object (digital provenance), meaning how it was created, which actions it has undergone, who or what performed them, and with what result.
+- term: METS
+  definition: Metadata Encoding and Transmission Standard, an XML standard maintained by the Library of Congress. A METS document describes the content and structure of a digital object, with its files and associated metadata. In an information package it is held in the METS.xml file.
+- term: Source metadata
+  definition: Metadata about the source a digital object is derived from, such as a digitised book, photograph, or film reel, or another digital object. It can describe the source in descriptive, technical, or rights terms, including its condition when used.
