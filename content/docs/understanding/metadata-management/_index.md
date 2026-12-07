@@ -27,7 +27,7 @@ Metadata is a fundamental component of digital preservation and is established a
 
 ## Why metadata matters in DPS
 
-> [!TIP]
+> [!NOTE]
 > **In short:**
 > - The Producer who submits content is not necessarily the Consumer who retrieves it.
 > - Core metadata provides a common basis for searching across Producers, preservation agreements and catalogue systems.

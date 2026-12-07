@@ -34,7 +34,7 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 | Kardinalitet | 1..1                                                                                                                            | 
 
 
-> [!TIP]
+> [!NOTE]
 > Vi ønsker innspill på dette vokabularet. Det vil være muligheter for å få lagt til flere gyldige typer ved behov.
 > 
 

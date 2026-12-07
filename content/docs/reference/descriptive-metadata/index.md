@@ -35,7 +35,7 @@ Most metadata elements are optional, but it is strongly recommended to provide a
 | Cardinality | 1..1                                                                                                                                          | 
 
 
-> [!TIP]
+> [!NOTE]
 > We would like input and suggestions for any missing terms in this vocabulary. It is possible to request the addition of new types if needed.
 
 

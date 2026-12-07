@@ -35,7 +35,7 @@ Kjernemetadata i DPS er det felles settet med strukturerte opplysninger som DPS 
 
 Metadata har også en viktig funksjon utover søk og gjenfinning. De gjør det mulig å forstå et digitalt objekt også når de opprinnelige katalogene eller systemene ikke lenger finnes. Dette er i tråd med prinsippene i OAIS-modellen, hvor et bevaringsobjekt bør være mest mulig selvstendig. Informasjonen som er nødvendig for å forstå og tolke innholdet følger derfor objektet inn i bevaringsløsningen, i stedet for å være avhengig av eksterne systemer. 
 
-> [!TIP]
+> [!NOTE]
 > - Produsent og konsument av bevart materiale er ikke nødvendigvis de samme brukerne.
 > - Konsumenten har ikke nødvendigvis tilgang til produsentens metadatasystemer.
 > - Metadata i DPS gir et felles grunnlag for å søke på tvers av produsenter, bevaringsavtaler og metadatasystemer.
