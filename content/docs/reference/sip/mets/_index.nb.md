@@ -19,7 +19,7 @@ Informasjonspakker som avleveres til DPS, må inneholde en METS.xml i informasjo
 Begge METS.xml må validere på metskravene gitt av E-ARK-spesifikasjonene [CSIP1-119](https://earkcsip.dilcis.eu/#useofmets) og [SIP1-35](https://earksip.dilcis.eu/#e-arksipmetsprofile2.1requirements) i [E-ARK (C)SIP spesifikasjonene v2.2.0](https://dilcis.eu/specifications/), i tillegg til Nasjonalbibliotekets spesifiseringer av SIP-krav nedenfor (NBSIP).
 
 
-### Bruk av rotelementer i METS (`mets`)
+## Bruk av rotelementer i METS (`mets`)
 
 METS-dokumentets rotelement (`mets`) beskriver overordnet informasjonen som lagres og/eller utveksles.
 
@@ -51,7 +51,7 @@ METS-dokumentets rotelement (`mets`) beskriver overordnet informasjonen som lagr
 
 
 
-### Bruk av METS header (`metsHdr`) 
+## Bruk av METS header (`metsHdr`)
 
 Formålet med METS-headerseksjonen er å beskrive selve METS-dokumentet, for eksempel informasjon om oppretteren av informasjonspakken (IP).
 
@@ -75,7 +75,7 @@ Ingen krav utover [CSIP METS Header](https://earkcsip.dilcis.eu/#useofthemetshea
 
 
 
-### Bruk av deskriptive metadata i METS (`dmdSec`)
+## Bruk av deskriptive metadata i METS (`dmdSec`)
 
 Formålet med METS-seksjonen for deskriptive metadata er å referere til filer som inneholder denne typen metadata. 
 
@@ -113,7 +113,7 @@ Formålet med METS-seksjonen for deskriptive metadata er å referere til filer s
 
 
 
-### Bruk av administrative metadata i METS (`amdSec`)
+## Bruk av administrative metadata i METS (`amdSec`)
 
 E-ARK-spesifikasjonenen legger kun føringer for hvordan man refererer til digital proveniensmetadata (`digiprovMD`-seksjonen) og rettighetsmetadata (`rightsMD`-seksjonen) i METS. Digital proveniensmetadata er informasjon om hendelser i det digitale objektets livssyklus. Dette er data som typisk formateres i PREMIS. Merk at noen typer metadata i form av PREMIS-eventer anbefales avlevert i Submission API, se mer om det her: [Eventer/bevaringsmetadata](/nb/docs/reference/preservation-events/).  Rettighetsmetadata er informasjon om immaterielle rettigheter/intellektuell eiendomsrett (IPR) knyttet til de digitale objektene.
 
@@ -174,7 +174,7 @@ Spesifikasjonene åpner derimot også for å oppgi tekniske (`techMD`-seksjonen)
 
 
 
-### Bruk av METS filseksjon (`fileSec`)
+## Bruk av METS filseksjon (`fileSec`)
 
 `fileSec` skal beskrive alle komponenter i informasjonspakken (IP) som ikke allerede er beskrevet i elementene `amdSec` og `dmdSec`. For alle filoppføringer skal filplassering og sjekksumverdi oppgis.
 METS-filseksjonen fungerer som en innholdsfortegnelse som gjør det mulig å kontrollere at alle filer er til stede og at informasjonspakken er komplett. Den gjør det også mulig å verifisere filenes integritet ved hjelp av de registrerte sjekksumverdiene.
@@ -227,7 +227,7 @@ METS-filseksjonen fungerer som en innholdsfortegnelse som gjør det mulig å kon
 
 
 
-### Bruk av METS strukturkart (`structMap`)
+## Bruk av METS strukturkart (`structMap`)
 
 METS-elementet for strukturkart (`structMap`) gir en oversikt over komponentene som er beskrevet i METS-dokumentet. Det kan også knytte elementene i strukturen til tilhørende innholdsfiler og metadata.
 

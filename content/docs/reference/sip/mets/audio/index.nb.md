@@ -9,7 +9,7 @@ aliases:
 
 
 
-#### Krav til METS.xml utover generelle SIP-krav
+## Krav til METS.xml utover generelle SIP-krav
 Dette er en liste over krav til METS.xml for lydpakker som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/mets/). <br><br>
 
 | **ID** | **Navn, METS-element, beskrivelse** | **Krav** | **Kardinalitet** |
@@ -19,7 +19,7 @@ Dette er en liste over krav til METS.xml for lydpakker som leveres til Nasjonalb
 | **NBAUDIOSIP3** | **Other Content Information Type Specification**<br>`mets[@csip:CONTENTINFORMATIONTYPE='OTHER']/@csip:OTHERCONTENTINFORMATIONTYPE`<br> <br>Når `mets/@csip:CONTENTINFORMATIONTYPE` har verdien `OTHER`, **MÅ** `mets/@csip:OTHERCONTENTINFORMATIONTYPE` oppgi type innholdsinformasjon.<br> <br>OTHERCONTENTINFORMATIONTYPE for lyd **MÅ** være `NB-SIP-AUDIO-PROFILE-1.0`. <br><br>Dette er en spesifisering av [CSIP5](https://earkcsip.dilcis.eu/#CSIP5). | **MÅ** | **1..1** |
 
 
-### Eksempel
+## Eksempel
 ```xml
 <mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" 
     xmlns:mets="http://www.loc.gov/METS/" 

@@ -8,7 +8,7 @@ aliases:
 ---
 
 ---
-#### Krav til METS.xml utover generelle SIP-krav
+## Krav til METS.xml utover generelle SIP-krav
 Dette er en liste over krav til METS.xml for levende bilder-pakker som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/mets/). <br><br>
 
 | **ID** | **Navn, METS-element, beskrivelse** | **Krav** | **Kardinalitet** |
@@ -20,7 +20,7 @@ Dette er en liste over krav til METS.xml for levende bilder-pakker som leveres t
 
 
 
-### Eksempel: 
+## Eksempel:
 
 
 ```XML

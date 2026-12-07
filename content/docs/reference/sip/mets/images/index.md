@@ -8,7 +8,7 @@ aliases:
 ---
 
 
-#### Requirements for METS.xml beyond the general SIP requirements
+## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for image packages delivered to the National Library of Norway. These are additional requirements beyond what is defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
 
 | **ID** | **Name, METS Element, Description** | **Requirement** | **Cardinality** |
@@ -18,7 +18,7 @@ This is a list of requirements for the METS.xml file for image packages delivere
 | **NBIMAGESIP3** | **Other Content Information Type Specification**<br>`mets[@csip:CONTENTINFORMATIONTYPE='OTHER']/@csip:OTHERCONTENTINFORMATIONTYPE`<br> <br>When the value of `mets/@csip:CONTENTINFORMATIONTYPE` is `OTHER`, the `mets/@csip:OTHERCONTENTINFORMATIONTYPE` **MUST** specify the type of content information.<br> <br>For images the value of OTHERCONTENTINFORMATIONTYPE **MUST** be: `NB-SIP-IMAGES-PROFILE-1.0`.<br><br>This is a specification of [CSIP5](https://earkcsip.dilcis.eu/#CSIP5). | **MUST** | **1..1** |
 
 
-### Example
+## Example
 ```xml
 <mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" 
     xmlns:mets="http://www.loc.gov/METS/" 

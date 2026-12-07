@@ -7,7 +7,7 @@ aliases:
   - /docs/dps/reference/sip/mets/moving-images/
 ---
 
-#### Requirements for METS.xml beyond the general SIP requirements
+## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for moving image packages delivered to the National Library of Norway. These are additional requirements beyond what is defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
 
 | **ID** | **Name, METS Element, description** | **Requirement** | **Cardinality** |
@@ -18,7 +18,7 @@ This is a list of requirements for the METS.xml file for moving image packages d
 | **NBMOVINGIMAGESIP4** | **Other Content Information Type Specification**<br>`mets[@csip:CONTENTINFORMATIONTYPE='OTHER']/@csip:OTHERCONTENTINFORMATIONTYPE`<br> <br>When `mets/@csip:CONTENTINFORMATIONTYPE` uses the value `OTHER`, `mets/@csip:OTHERCONTENTINFORMATIONTYPE` **MUST** be used to specify the type of content information.<br> <br>OTHERCONTENTINFORMATIONTYPE for moving images **MUST** be set to `NB-SIP-MOVINGIMAGES-PROFILE-1.0`. <br><br>This is a spesification of [CSIP5](https://earkcsip.dilcis.eu/#CSIP5). |**MUST**  | **1..1** |
 
 
-### Example:
+## Example:
 ```XML
 <mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" 
     xmlns:mets="http://www.loc.gov/METS/" 

@@ -6,7 +6,7 @@ aliases:
   - /docs/dps/reference/sip/mets/datasets/
 ---
 
-#### Requirements for METS.xml beyond the general SIP requirements
+## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for packages containing datasets and databases to be delivered to the National Library of Norway.
 These requirements are in addition to those defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
 
@@ -20,7 +20,7 @@ These requirements are in addition to those defined in [METS.xml requirements](/
 | **NBDATASETSIP3** | **Other Content Information Type Specification**<br>`mets[@csip:CONTENTINFORMATIONTYPE='OTHER']/@csip:OTHERCONTENTINFORMATIONTYPE`<br> <br>When `mets/@csip:CONTENTINFORMATIONTYPE` has the value `OTHER`, the attribute `mets/@csip:OTHERCONTENTINFORMATIONTYPE` **MUST** specify the type of content information.<br> <br>OTHERCONTENTINFORMATIONTYPE for datasets and databases **MUST** be `NB-SIP-DATASETS-PROFILE-1.0`. <br><br>This is a specification of [CSIP5](https://earkcsip.dilcis.eu/#CSIP5). | **MUST** | **1..1** |
 
 
-### Example
+## Example
 ```xml
 <mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
   xmlns:mets="http://www.loc.gov/METS/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
