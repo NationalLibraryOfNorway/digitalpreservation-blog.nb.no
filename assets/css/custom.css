@@ -144,12 +144,28 @@ h1,
   --tw-shadow-color: var(--hx-color-dark);
 }
 
-/* Smaller headings: Bureau Sans semibold, as on nb.no. */
-.content h3,
+/* Bureau Sans for subheadings, with a stronger break at level 3. */
 .content h4,
 .content h5,
 .content h6 {
   font-weight: 600;
+}
+
+.content :where(h3):not(:where(.not-prose, .not-prose *)) {
+  font-weight: 700;
+}
+
+.content :where(h4):not(:where(.not-prose, .not-prose *)) {
+  font-size: 1.1875rem;
+  margin-block-start: 1.5rem;
+}
+
+.content :where(h3 + h4):not(:where(.not-prose, .not-prose *)) {
+  margin-block-start: 1rem;
+}
+
+.content :where(h4 + p):not(:where(.not-prose, .not-prose *)) {
+  margin-block-start: 1rem;
 }
 
 /* Code blocks on nb.no's neutral greys instead of a tinted primary. */
