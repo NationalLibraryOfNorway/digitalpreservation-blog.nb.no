@@ -17,15 +17,20 @@
 - term: Representation
   forms: [representations]
   definition: The set of files, including structural metadata, needed for a complete and reasonable rendering of an intellectual entity. An intellectual entity can have several representations, for example in different formats.
-- term: Object
-  forms: [objects]
-  definition: In PREMIS, a discrete unit of information subject to digital preservation. An object can be an intellectual entity, a representation, a file, or a bitstream.
+- term: Digital object
+  forms: [digital objects]
+  definition: Digital material treated as one unit for preservation. It can consist of one file or several related files, such as the page images of a digitised book.
+- term: PREMIS
+  definition: Preservation Metadata Implementation Strategies, an international standard for metadata that supports the long-term preservation of digital material. Its data model describes Objects, Events, Agents, and Rights.
+- term: PREMIS Object
+  forms: [PREMIS Objects]
+  definition: An entity in the PREMIS data model that represents a discrete unit of information subject to digital preservation. PREMIS defines four Object categories — intellectual entity, representation, file, and bitstream.
 - term: File
   forms: [files]
   definition: A named and ordered sequence of bytes that is known by an operating system.
 - term: Event
   forms: [events]
-  definition: In PREMIS, an action that involves or affects at least one object or agent known to the preservation system, such as validation or virus scanning.
+  definition: In PREMIS, an action that involves or affects at least one PREMIS Object or agent known to the preservation system, such as validation or virus scanning.
 - term: Agent
   forms: [agents]
   definition: In PREMIS, a person, organisation, software, or hardware with a role in events in the life of an object, or in rights attached to it.

@@ -17,15 +17,20 @@
 - term: Representasjon
   forms: [representasjonen, representasjonene, representasjoner]
   definition: Settet av filer, med strukturelle metadata, som trengs for å gjengi en intellektuell entitet fullstendig og forståelig. En intellektuell entitet kan ha flere representasjoner, for eksempel i ulike formater.
-- term: Objekt
-  forms: [objektet, objekter, objektene]
-  definition: I PREMIS en avgrenset informasjonsenhet som er gjenstand for digital bevaring. Et objekt kan være en intellektuell entitet, en representasjon, en fil eller en bitstrøm.
+- term: Digitalt objekt
+  forms: [det digitale objektet, digitale objektet, digitale objekter, de digitale objektene, digitale objektene]
+  definition: Digitalt materiale som behandles som én enhet i bevaringen. Det kan bestå av én fil eller flere filer som hører sammen, for eksempel sidebildene i en digitalisert bok.
+- term: PREMIS
+  definition: Preservation Metadata Implementation Strategies, en internasjonal standard for metadata som støtter langtidsbevaring av digitalt materiale. Datamodellen beskriver objekter, eventer, agenter og rettigheter.
+- term: PREMIS-objekt
+  forms: [PREMIS-objektet, PREMIS-objekter, PREMIS-objektene]
+  definition: En entitet i PREMIS-datamodellen som representerer en avgrenset informasjonsenhet som er gjenstand for digital bevaring. PREMIS definerer fire objektkategorier – intellektuell entitet, representasjon, fil og bitstrøm.
 - term: Fil
   forms: [filen, fila, filer, filene]
   definition: En navngitt og ordnet sekvens av byte som et operativsystem kjenner til.
 - term: Event
   forms: [eventen, eventer, eventene, hendelse, hendelsen, hendelser, hendelsene]
-  definition: I PREMIS en handling som involverer eller påvirker minst ett objekt eller én agent som bevaringssystemet kjenner til, for eksempel validering eller virusskanning.
+  definition: I PREMIS en handling som involverer eller påvirker minst ett PREMIS-objekt eller én agent som bevaringssystemet kjenner til, for eksempel validering eller virusskanning.
 - term: Agent
   forms: [agenten, agenter, agentene]
   definition: I PREMIS en person, organisasjon, programvare eller maskinvare som har en rolle i eventer i et objekts levetid, eller i rettigheter knyttet til objektet.
