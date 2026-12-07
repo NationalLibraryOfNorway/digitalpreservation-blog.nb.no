@@ -16,7 +16,7 @@ Den maskinlesbare OpenAPI-spesifikasjonen (JSON) er tilgjengelig på <https://ap
 
 Med API-et kan du:
 - [**Levere materiale til bevaring**](../../how-to/submit-content/): levere digitale objekter til bevaring.
-- [**Legge til bevaringseventer**](../../how-to/add-preservation-events/): legge til bevaringseventer i en innlevering.
+- [**Legge til PREMIS-eventer**](../../how-to/add-preservation-events/): legge til PREMIS-eventer i en innlevering.
 - [**Bestille utlevering av bevart materiale**](../../how-to/retrieve-content/): bestille bevarte digitale objekter.
 - [**Motta varsler**](../../how-to/receive-notifications/): få automatiske statusoppdateringer i dine systemer via webhooks.
 
@@ -122,11 +122,11 @@ Endepunkter for innlevering av materiale. En trinnvis gjennomgang finnes under [
 | GET    | `/v1/contracts/{contractId}/submissions/{submissionId}/files/{fileId}` | Hent fil                              |
 | DELETE | `/v1/contracts/{contractId}/submissions/{submissionId}/files/{fileId}` | Slett fil                             |
 | POST   | `/v1/contracts/{contractId}/submissions/{submissionId}/finalize`       | Fullfør submission                    |
-| POST   | `/v1/contracts/{contractId}/submissions/{submissionId}/events`         | Send inn event, se [Bevaringseventer](/nb/docs/reference/preservation-events/) |
+| POST   | `/v1/contracts/{contractId}/submissions/{submissionId}/events`         | Send inn event, se [PREMIS-eventer](/nb/docs/reference/preservation-events/) |
 | GET    | `/v1/contracts/{contractId}/submissions/{submissionId}/events`         | Hent eventer                          |
 
 - **Liste over submissions:** Sortert etter når de ble opprettet, og paginert med `page` (nullbasert, standard `0`) og `size` (standard `10`). Filtrer med `objectId` og/eller `archiveId` (eksakt treff; flere filtre kombineres med OG). Hvis ingenting treffer, er responsen en tom side.
-- **Hent submission:** Bruk query-parameteren `include` for å ta med relaterte data i responsen: `FILES` (registrerte filer), `DESCRIPTIVE_METADATA` (metadataene fra forespørselen) og `EVENTS` (bevaringshendelser), f.eks. `?include=FILES&include=EVENTS`.
+- **Hent submission:** Bruk query-parameteren `include` for å ta med relaterte data i responsen: `FILES` (registrerte filer), `DESCRIPTIVE_METADATA` (metadataene fra forespørselen) og `EVENTS` (PREMIS-eventer), f.eks. `?include=FILES&include=EVENTS`.
 - **Slett submission:** Bare tillatt mens submissionen har status `REGISTERED` og ikke har registrerte filer. Slett filene først; en submission som fortsatt har filer, gir `409 Conflict`.
 - **Slett fil:** Bare tillatt mens submissionen har status `REGISTERED`; ellers svarer API-et med `409 Conflict`. Som standard slettes bare filregistreringen. Legg til `deleteFromS3=true` for også å slette den opplastede filen fra S3.
 - **Fullfør submission:** Submissionen må ha minst én registrert fil som ikke er tom, og alle registrerte filer må ligge i S3; ellers svarer API-et med `422 Unprocessable Entity`. En submission kan bare fullføres én gang; et nytt kall gir `409 Conflict`.

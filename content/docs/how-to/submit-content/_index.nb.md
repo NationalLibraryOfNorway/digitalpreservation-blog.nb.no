@@ -226,9 +226,9 @@ s3 cp path/to/my_big_movie_file.mov s3://examplebucket/clientId/contract/submiss
 
 {{% /details %}}
 
-### Legg til bevaringseventer (valgfritt)
+### Legg til PREMIS-eventer (valgfritt) {#legg-til-bevaringseventer-valgfritt}
 
-Hvis du har dokumentert bevaringseventer før innlevering, for eksempel digitalisering eller validering, legger du dem til nå. Eventer kan bare legges til før submissionen er fullført. Se [Legge til bevaringseventer](/nb/docs/how-to/add-preservation-events/).
+Hvis du har dokumentert PREMIS-eventer før innlevering, for eksempel digitalisering eller validering, legger du dem til nå. Eventer kan bare legges til før submissionen er fullført. Se [Legge til PREMIS-eventer](/nb/docs/how-to/add-preservation-events/).
 
 ### Fullfør submissionen
 

@@ -1,5 +1,5 @@
 ---
-title: Bevaringseventer
+title: PREMIS-eventer
 weight: 4
 draft: false
 aliases:
@@ -7,7 +7,7 @@ aliases:
   - /docs/dps/reference/preservation-events/
 ---
 
-Denne siden spesifiserer elementene i en bevaringsevent og eventtypene som brukes i DPS. Hva eventer er og hvorfor de er viktige, er beskrevet under [Bevaringseventer](/nb/docs/understanding/metadata-management/preservation-events/). Hvordan du velger og leverer eventer, er beskrevet under [Legge til bevaringseventer](/nb/docs/how-to/add-preservation-events/).
+Denne siden spesifiserer elementene i en PREMIS-event og eventtypene som brukes i DPS. Hva eventer er og hvorfor de er viktige, er beskrevet under [PREMIS-eventer](/nb/docs/understanding/metadata-management/preservation-events/). Hvordan du velger og leverer eventer, er beskrevet under [Legge til PREMIS-eventer](/nb/docs/how-to/add-preservation-events/).
 
 ## Event-elementer
 
@@ -99,7 +99,7 @@ Event beskriver selve handlingen som ble utført på objektet.
 
 ### EventDateTime
 
-Tidspunktet hendelsen fant sted. Skal angis etter ISO 8601-standarden, med tidssone.
+Tidspunktet eventen fant sted. Skal angis etter ISO 8601-standarden, med tidssone.
 
 **Eksempel:**
 
@@ -107,12 +107,12 @@ Tidspunktet hendelsen fant sted. Skal angis etter ISO 8601-standarden, med tidss
 
 ### EventType
 
-Angir hvilken type handling som ble utført. Elementet beskriver hva slags prosess hendelsen representerer. Verdien skal være en kontrollert og konsekvent brukt
+Angir hvilken type handling som ble utført. Elementet beskriver hva slags prosess eventen representerer. Verdien skal være en kontrollert og konsekvent brukt
 betegnelse – se liste med tillatte typer nedenfor.
 
 ### EventDetail
 
-En presis beskrivelse av hva som ble gjort i hendelsen. 
+En presis beskrivelse av hva som ble gjort i eventen.
 Beskrivelsen bør angi hvilken operasjon som ble utført, på hvilket objekt, og eventuelt hvilken metode, standard eller prosess som ble brukt.
 
 **Eksempler:**
@@ -123,21 +123,21 @@ Beskrivelsen bør angi hvilken operasjon som ble utført, på hvilket objekt, og
 
 ### Outcome
 
-Overordnet resultat av hendelsen. 
-Dette elementet angir om hendelsen ble gjennomført som forventet, mislyktes eller ble fullført med avvik. 
-Verdien skal være konsistent og brukes likt for tilsvarende hendelser.
+Overordnet resultat av eventen.
+Dette elementet angir om eventen ble gjennomført som forventet, mislyktes eller ble fullført med avvik.
+Verdien skal være konsistent og brukes likt for tilsvarende eventer.
 Verdiene er hentet fra [Library of Congress sitt vokabular for eventOutcome](https://id.loc.gov/vocabulary/preservation/eventOutcome.html).
 
 **Tillatte verdier:**
 
-- "success" – hendelsen ga det tiltenkte resultatet.
-- "warning" – hendelsen ga en advarsel som må vurderes. Dette omfatter også delvis vellykkede hendelser, for eksempel en validering som rapporterer brudd på et BØR-krav.
-- "fail" – hendelsen ga ikke det tiltenkte resultatet.
+- "success" – eventen ga det tiltenkte resultatet.
+- "warning" – eventen ga en advarsel som må vurderes. Dette omfatter også delvis vellykkede eventer, for eksempel en validering som rapporterer brudd på et BØR-krav.
+- "fail" – eventen ga ikke det tiltenkte resultatet.
 
 ### OutcomeDetail
 
 Dette elementet brukes bare der det er behov for å dokumentere ytterligere informasjon om utfallet. I mange tilfeller er det tilstrekkelig å bruke «outcome»-elementet (success, warning, fail).
-"OutcomeDetail" er en konkret og presis beskrivelse av resultatet av hendelsen. 
+"OutcomeDetail" er en konkret og presis beskrivelse av resultatet av eventen.
 Feltet bør brukes når resultatet inneholder informasjon som er relevant for videre bruk, kontroll eller dokumentasjon. 
 Dette elementet skal dokumentere hva som faktisk ble oppnådd eller hvilke avvik som ble identifisert. 
 Beskrivelsen skal være kortfattet og forståelig. 

@@ -49,7 +49,7 @@ Legg innholdsfilene i `representations/primary_ÅÅÅÅMMDD/data/` ([NBSIPSTR11]
 
 Legg minst én fil med deskriptive metadata i `metadata/descriptive/` ([NBSIPSTR9](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR9)). Legg kilde-, tekniske og bevaringsmetadata i representasjonen de hører til. [Plassering av metadata i korte trekk](/nb/docs/reference/sip/structure-requirements/#plassering-av-metadata-i-korte-trekk) viser hvor hver type skal ligge.
 
-Bevaringseventer, for eksempel digitalisering eller validering, leveres heller via API-et enn som filer. Se [Legge til bevaringseventer](/nb/docs/how-to/add-preservation-events/).
+PREMIS-eventer, for eksempel digitalisering eller validering, leveres heller via API-et enn som filer. Se [Legge til PREMIS-eventer](/nb/docs/how-to/add-preservation-events/).
 
 ### Legg til skjemaer og dokumentasjon
 

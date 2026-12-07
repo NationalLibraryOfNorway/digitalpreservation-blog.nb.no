@@ -47,7 +47,7 @@ Veiledning og steg-for-steg-forklaringer for produsenter og konsumenter:
 {{< cards >}}
   {{< card link="how-to/prepare-content" title="Klargjøre materiale for levering" subtitle="Hvordan pakke materiale i henhold til krav" icon="archive" >}}
   {{< card link="how-to/submit-content" title="Levere materiale til bevaring" subtitle="Hvordan registrere og overføre materiale til DPS" icon="upload" >}}
-  {{< card link="how-to/add-preservation-events" title="Legge til bevaringseventer" subtitle="Hvordan legge til bevaringseventer i en innlevering" icon="collection" >}}
+  {{< card link="how-to/add-preservation-events" title="Legge til PREMIS-eventer" subtitle="Hvordan legge til PREMIS-eventer i en innlevering" icon="collection" >}}
   {{< card link="how-to/retrieve-content" title="Bestille utlevering av bevart materiale" subtitle="Hvordan bestille og hente ut materiale bevart i DPS" icon="download" >}}
   {{< card link="how-to/receive-notifications" title="Motta varsler" subtitle="Hvordan få statusoppdateringer fra DPS via webhooks" icon="bell" >}}
 {{< /cards >}}
@@ -62,5 +62,5 @@ Spesifikasjoner og API-referanse:
   {{< card link="reference/api" title="Programmeringsgrensesnitt (API)" subtitle="Autentisering, roller og feilhåndtering" icon="code" >}}
   {{< card link="reference/sip" title="SIP-spesifikasjoner" subtitle="E-ARK pakkestruktur, METS.xml-krav og eksempler" icon="archive" >}}
   {{< card link="reference/descriptive-metadata" title="Krav til metadata" subtitle="Metadataelementer som leveres med hver pakke" icon="tag" >}}
-  {{< card link="reference/preservation-events" title="Bevaringseventer" subtitle="Event-elementer, agenter og eventtyper" icon="collection" >}}
+  {{< card link="reference/preservation-events" title="PREMIS-eventer" subtitle="Event-elementer, agenter og eventtyper" icon="collection" >}}
 {{< /cards >}}

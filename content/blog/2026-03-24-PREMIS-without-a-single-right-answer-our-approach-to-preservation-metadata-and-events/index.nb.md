@@ -32,7 +32,7 @@ I tillegg til at vi anbefaler avlevering av bevaringsmetadata i form av eventer 
 
 🚀 Vi anser arbeidet vi har gjort som et utgangspunkt. Vi har valgt å dokumentere det vi vurderer som viktig nå, for å komme i gang, med en bevisst tilnærming om at vi kan justere kursen underveis. For oss er det viktigere å etablere en praksis som kan videreutvikles, enn å prøve å treffe en perfekt løsning fra start, der vi risikerer å bruke tiden på  endeløse diskusjoner - og lite praktiske løsninger. 
 
-Det er publisert dokumentasjon på bruk av event-elementer og event-typer her: [Eventer/bevaringsmetadata](/nb/docs/reference/preservation-events/).
+Det er publisert dokumentasjon på bruk av event-elementer og event-typer her: [PREMIS-eventer](/nb/docs/reference/preservation-events/).
 
 Mer teknisk informasjon finnes her: [Swagger DPS Submission Service API](https://digitalpreservation.no/swagger/).
 

@@ -64,7 +64,7 @@ Før rearkiveringen startet, ble innholdet i bit-lageret analysert. Dette førte
 - Alle filer som rearkiveres skal ha tilhørende sjekksummer[^6]. I det gamle systemet manglet de fleste dette.
 - Det skulle gjennomføres intern opprydding i eksisterende arkivpakker. Midlertidige filer og filer som var irrelevante i bevaringssammenheng ble fjernet.
 - Alle filer skulle identifiseres ved hjelp av verktøyet DROID[^7], basert på PRONOM-registeret[^8]. 
-- Alle prosesser som ble utført på filene skulle logges i DPS som hendelser basert på PREMIS-standarden[^9].
+- Alle prosesser som ble utført på filene skulle logges i DPS som PREMIS-eventer[^9].
 - Data som var overført og bekreftet lagret i DPS skulle slettes fra det gamle bit-lageret.
 
 ## Tidslinje for rearkiveringen

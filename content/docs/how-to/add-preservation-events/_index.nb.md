@@ -1,12 +1,12 @@
 ---
-title: Legge til bevaringseventer i en innlevering
-linkTitle: Legge til bevaringseventer
+title: Legge til PREMIS-eventer i en innlevering
+linkTitle: Legge til PREMIS-eventer
 weight: 3
 aliases:
   - /docs/dps/how-to/add-preservation-events/
 ---
 
-Denne veiledningen viser hvordan du velger hvilke eventer du skal dokumentere for din arbeidsflyt, og hvordan du leverer dem via API-et som en del av en innlevering. Hva eventer er og hvorfor de er viktige, er beskrevet under [Bevaringseventer](/nb/docs/understanding/metadata-management/preservation-events/). Betydning og tillatte verdier for hvert element finnes i [referansen for bevaringseventer](/nb/docs/reference/preservation-events/).
+Denne veiledningen viser hvordan du velger hvilke eventer du skal dokumentere for din arbeidsflyt, og hvordan du leverer dem via API-et som en del av en innlevering. Hva eventer er og hvorfor de er viktige, er beskrevet under [PREMIS-eventer](/nb/docs/understanding/metadata-management/preservation-events/). Betydning og tillatte verdier for hvert element finnes i [referansen for PREMIS-eventer](/nb/docs/reference/preservation-events/).
 
 ## Før du starter
 
@@ -15,7 +15,7 @@ Denne veiledningen viser hvordan du velger hvilke eventer du skal dokumentere fo
 
 ## Eventtyper du kan levere
 
-API-et godtar følgende verdier for `eventType`. Forespørsler med andre verdier blir avvist. [Referansen for bevaringseventer](/nb/docs/reference/preservation-events/) beskriver hver type med retningslinjer og eksempler. Den omfatter også eventtyper som DPS registrerer selv, og som ikke kan leveres. [Swagger-dokumentasjonen](/swagger/) er den autoritative kilden for hvilke verdier API-et godtar.
+API-et godtar følgende verdier for `eventType`. Forespørsler med andre verdier blir avvist. [Referansen for PREMIS-eventer](/nb/docs/reference/preservation-events/) beskriver hver type med retningslinjer og eksempler. Den omfatter også eventtyper som DPS registrerer selv, og som ikke kan leveres. [Swagger-dokumentasjonen](/swagger/) er den autoritative kilden for hvilke verdier API-et godtar.
 
 - [`capture`](/nb/docs/reference/preservation-events/#capture)
 - [`creation`](/nb/docs/reference/preservation-events/#creation)
