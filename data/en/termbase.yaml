@@ -29,7 +29,7 @@
   forms: [files]
   definition: A named and ordered sequence of bytes that is known by an operating system.
 - term: Event
-  forms: [events]
+  forms: [events, PREMIS event, PREMIS events]
   definition: In PREMIS, an action that involves or affects at least one PREMIS Object or agent known to the preservation system, such as validation or virus scanning.
 - term: Agent
   forms: [agents]

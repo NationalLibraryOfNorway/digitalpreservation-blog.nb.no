@@ -29,7 +29,7 @@
   forms: [filen, fila, filer, filene]
   definition: En navngitt og ordnet sekvens av byte som et operativsystem kjenner til.
 - term: Event
-  forms: [eventen, eventer, eventene, hendelse, hendelsen, hendelser, hendelsene]
+  forms: [eventen, eventer, eventene, hendelse, hendelsen, hendelser, hendelsene, PREMIS-event, PREMIS-eventen, PREMIS-eventer, PREMIS-eventene, PREMIS-events]
   definition: I PREMIS en handling som involverer eller påvirker minst ett PREMIS-objekt eller én agent som bevaringssystemet kjenner til, for eksempel validering eller virusskanning.
 - term: Agent
   forms: [agenten, agenter, agentene]
