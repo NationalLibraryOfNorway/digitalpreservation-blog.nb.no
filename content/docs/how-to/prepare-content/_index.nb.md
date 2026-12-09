@@ -5,7 +5,7 @@ aliases:
   - /docs/dps/how-to/prepare-content/
 ---
 
-Denne veiledningen viser hvordan du pakker materiale som en innleveringspakke (SIP) som DPS godtar. Hvert steg lenker til kravene det dekker; kravsidene er normative, og denne veiledningen gjentar dem ikke. Hva en pakke inneholder, og hvorfor, er forklart under [Informasjonspakker](/nb/docs/understanding/information-packages/).
+Slik klargjør du en innleveringspakke (SIP) for DPS. Pakken må oppfylle både [E-ARK-spesifikasjonene](https://dilcis.eu/specifications) og [Nasjonalbibliotekets tilleggskrav](/nb/docs/reference/sip/). Se [Informasjonspakker](/nb/docs/understanding/information-packages/) for en forklaring på hva pakken inneholder.
 
 ## Før du starter
 
@@ -13,6 +13,14 @@ Denne veiledningen viser hvordan du pakker materiale som en innleveringspakke (S
 - **Deskriptive metadata** for materialet, for eksempel en eksport av en katalogpost.
 - **En identifikator for pakken.** Den brukes som navn på pakkens rotmappe.
 - **Medietypen** til materialet: bilder, lyd, levende bilder, tekst, nettarkiv eller datasett. Hver av dem har egne [krav til METS.xml](/nb/docs/reference/sip/mets/).
+- **ID-en til bevaringsavtalen** med Nasjonalbiblioteket (`contractId`). Avtalen må være på plass før du leverer. Se [Bevaringsavtaler](/nb/docs/understanding/access-and-agreements/#bevaringsavtaler-submission-agreement).
+
+## Verktøy for E-ARK-pakker
+
+Verktøyene nedenfor kan hjelpe deg med å sette sammen og kontrollere pakken slik stegene beskriver. Se dokumentasjonen for verktøyet du bruker.
+
+- [DPS E-ARK SIP Generator](https://github.com/NationalLibraryOfNorway/dps-eark-generator) er Nasjonalbibliotekets kommandolinjeverktøy for å lage og validere E-ARK-pakker. Det krever Java 21 eller nyere.
+- [Commons IP](https://github.com/keeps/commons-ip) er Java-biblioteket som generatoren bygger på. Det har også et eget kommandolinjeverktøy for å lage og validere E-ARK-pakker.
 
 ## Steg
 
@@ -59,15 +67,24 @@ Legg alle XML-skjemaer for de strukturerte metadataene i pakken i `schemas/` ([N
 
 Skriv en `METS.xml` i rotmappa ([NBSIPSTR4](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) og én i hver representasjonsmappe ([NBSIPSTR14](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). De må oppfylle [kravene til METS.xml](/nb/docs/reference/sip/mets/) og tilleggskravene for medietypen din, som blant annet angir innholdskategori og hvilken profil som skal oppgis.
 
-Nasjonalbibliotekets [DPS E-ARK SIP Generator](https://github.com/NationalLibraryOfNorway/dps-eark-generator) kan generere METS-filene og legge til XML-skjemaene ut fra en mappestruktur som den over. Den er bygget på [commons-ip](https://github.com/keeps/commons-ip), et åpent bibliotek og kommandolinjeverktøy for å lage og validere E-ARK-informasjonspakker. Kontroller at resultatet oppfyller kravene for medietypen, for eksempel profilen som oppgis.
-
 ### Beregn sjekksummer
 
 Beregn en MD5-sjekksum for hver fil i pakken. Du registrerer hver fil med sjekksummen når du leverer, og DPS verifiserer sjekksummene ved mottak. Kontroller sjekksummene på nytt rett før du leverer, for å sikre at filene ikke er endret.
 
 ### Kontroller pakken
 
-Kontroller pakken mot kravene før du leverer den. [commons-ip](https://github.com/keeps/commons-ip) og handlingen `validate` i [DPS E-ARK SIP Generator](https://github.com/NationalLibraryOfNorway/dps-eark-generator) kontrollerer pakken mot E-ARK-spesifikasjonene, men ikke mot Nasjonalbibliotekets tilleggskrav. DPS validerer pakken mot både E-ARK-kravene og Nasjonalbibliotekets krav etter at den er overført; hvis den ikke oppfyller dem, avvises innleveringen med en liste over årsaker.
+Kontroller at pakken oppfyller både E-ARK-kravene og Nasjonalbibliotekets tilleggskrav før du leverer. DPS kontrollerer begge kravsettene etter overføring. Hvis pakken blir avvist, får du en liste over årsakene.
+
+{{% details title="Valider mot E-ARK med DPS E-ARK SIP Generator" closed="true" %}}
+
+Kommandoen `validate` kontrollerer en pakkemappe eller ZIP-fil mot E-ARK og lagrer resultatet i en JSON-rapport. Bytt ut `VERSJON` med versjonen i JAR-filnavnet. Kontroller Nasjonalbibliotekets tilleggskrav separat.
+
+```bash
+java -jar dps-eark-generator-VERSJON-jar-with-dependencies.jar validate \
+  "/sti/til/pakke" "/sti/til/valideringsrapport.json"
+```
+
+{{% /details %}}
 
 {{% /steps %}}
 

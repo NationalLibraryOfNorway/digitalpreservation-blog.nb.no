@@ -5,7 +5,7 @@ aliases:
   - /docs/dps/how-to/prepare-content/
 ---
 
-This guide shows how to package content as a Submission Information Package (SIP) that DPS accepts. Each step links to the requirements it covers; the requirement pages are normative, and this guide does not repeat them. What a package contains, and why, is explained in [Information packages](/docs/understanding/information-packages/).
+To submit content to DPS, assemble it as a Submission Information Package (SIP). The package must meet both the [E-ARK specifications](https://dilcis.eu/specifications) and the [National Library’s additional requirements](/docs/reference/sip/). See [Information packages](/docs/understanding/information-packages/) for an explanation of what a package contains.
 
 ## Before you start
 
@@ -13,6 +13,14 @@ This guide shows how to package content as a Submission Information Package (SIP
 - **Descriptive metadata** for the content, for example an export of a catalogue record.
 - **An identifier for the package.** It is used as the name of the package's root folder.
 - **The media type** of the content: images, audio, moving images, text, web archive, or datasets. Each has its own [METS.xml requirements](/docs/reference/sip/mets/).
+- **The ID of your preservation agreement** with the National Library (`contractId`). The agreement must be in place before you submit. See [Preservation agreement](/docs/understanding/access-and-agreements/#preservation-agreement).
+
+## Tools for E-ARK packages
+
+The tools below can help you assemble and check a package as described in the steps. See the documentation for the tool you use.
+
+- [DPS E-ARK SIP Generator](https://github.com/NationalLibraryOfNorway/dps-eark-generator) is the National Library’s command-line tool for creating and validating E-ARK packages. It requires Java 21 or later.
+- [Commons IP](https://github.com/keeps/commons-ip) is the Java library the generator uses. It also provides a command-line tool for creating and validating E-ARK packages.
 
 ## Steps
 
@@ -59,15 +67,24 @@ Put all XML schemas for the structured metadata in the package in `schemas/` ([N
 
 Write a `METS.xml` in the root folder ([NBSIPSTR4](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) and one in each representation folder ([NBSIPSTR14](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). They must meet the [METS.xml requirements](/docs/reference/sip/mets/) and the additional requirements for your media type, which include the content category and the profile to declare.
 
-The National Library's [DPS E-ARK SIP Generator](https://github.com/NationalLibraryOfNorway/dps-eark-generator) can generate the METS files and add the XML schemas from a folder structure like the one above. It is built on [commons-ip](https://github.com/keeps/commons-ip), an open-source library and command-line tool for creating and validating E-ARK information packages. Check that the result meets the media type requirements, such as the declared profile.
-
 ### Calculate checksums
 
 Calculate an MD5 checksum for every file in the package. You register each file with its checksum when you submit, and DPS verifies the checksums on ingest. Verify the checksums again just before you submit, to make sure the files have not changed.
 
 ### Check the package
 
-Check the package against the requirements before you submit it. [commons-ip](https://github.com/keeps/commons-ip) and the `validate` action in the [DPS E-ARK SIP Generator](https://github.com/NationalLibraryOfNorway/dps-eark-generator) check the package against the E-ARK specifications, but not against the National Library's additional requirements. DPS validates the package against both the E-ARK and the National Library's requirements after it has been transferred; if it does not meet them, the submission is rejected with a list of reasons.
+Before submitting, check the package against both E-ARK and the National Library’s additional requirements. DPS checks both sets of requirements after transfer. If DPS rejects the package, it reports the reasons.
+
+{{% details title="Validate against E-ARK with DPS E-ARK SIP Generator" closed="true" %}}
+
+The `validate` command checks a package folder or ZIP file against E-ARK and saves the results in a JSON report. Replace `VERSION` with the version in the JAR filename. Check the National Library’s additional requirements separately.
+
+```bash
+java -jar dps-eark-generator-VERSION-jar-with-dependencies.jar validate \
+  "/path/to/package" "/path/to/validation_report.json"
+```
+
+{{% /details %}}
 
 {{% /steps %}}
 

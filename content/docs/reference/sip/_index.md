@@ -12,6 +12,9 @@ Within E-ARK, the Common Specification for Information Packages (CSIP) is a core
 
 The applicable specifications for Submission Information Packages (SIP) at the National Library are based on E-ARK and include internal adaptations and clarifications. The documents in this specification define how information packages must be structured and described when delivered to the National Library.
 
+> [!NOTE]
+> You can create and validate packages with the National Library’s DPS E-ARK SIP Generator. The generator checks the package against E-ARK. Check the package against the National Library’s additional requirements as well. See [Tools for E-ARK packages](/docs/how-to/prepare-content/#tools-for-e-ark-packages).
+
 The specification consists of the requirements for package structure, the requirements for METS.xml (with additional requirements per media type), and examples. What a package contains and how to decide its scope is explained in [Information packages](/docs/understanding/information-packages/). For a step-by-step guide, see [Prepare content for submission](/docs/how-to/prepare-content/).
 
 {{< cards >}}
