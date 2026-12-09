@@ -1026,10 +1026,13 @@ h1.hx\:text-center {
 .content .glossary-term {
   color: inherit;
   font: inherit;
-  cursor: pointer;
+  cursor: help;
   text-align: inherit;
-  text-decoration: underline dotted;
-  text-underline-offset: 0.18em;
+  /* Set apart from links (solid underline in the text colour): a thicker,
+     muted dotted line further below the text. */
+  text-decoration: underline dotted var(--nb-code-muted);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
 }
 
 .content .glossary-term:hover,
