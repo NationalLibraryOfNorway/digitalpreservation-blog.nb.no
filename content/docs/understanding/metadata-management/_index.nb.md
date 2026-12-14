@@ -62,7 +62,7 @@ En slik kobling gjør det mulig å identifisere systemer som inneholder mer deta
 Det er et mål at kjernemetadataene på sikt skal kunne oppdateres etter avlevering.
 Dette vil gjøre det mulig å korrigere, supplere og berike metadataene over tid, uten at selve AIP-en eller det bevarte innholdet endres.
 
-Obligatoriske kjernemetadata omfatter `Type` fra et kontrollert vokabular (for eksempel `Bok`, `Film` eller `Bilde`), *Tittel* og minst én *Identifikator*. I utkastet til NB-SIP-1.1 kreves også digitalt opphav for alle ressurser og kildeopplysninger for digitaliserte ressurser.
+Obligatoriske kjernemetadata omfatter `Type` fra et kontrollert vokabular (for eksempel `Bok`, `Film` eller `Bilde`), *Tittel* og minst én *Identifikator*. I NB-SIP-1.1 kreves også digitalt opphav for alle ressurser og kildeopplysninger for digitaliserte ressurser.
 I tillegg kan det registreres valgfrie metadata som: *opphavspersoner, bidragsytere, utgivere, datoer, språk, geografisk dekning, emner, beskrivelser* og *relasjoner*.
 Flere av disse feltene kan knyttes til autoritetsregistre. Se [Metadatakrav](/nb/docs/reference/sip/1.1/descriptive-metadata/) for en fullstendig spesifikasjon.
 

@@ -7,9 +7,6 @@ aliases:
   - /docs/dps/reference/sip/examples/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/).
-
 Alle eksemplene bruker [felles METS-profil](/nb/docs/reference/sip/1.1/mets/#nb-sip-11). Oppgi [ressurstype](/nb/docs/reference/sip/1.1/descriptive-metadata/#type), [digitalt opphav](/nb/docs/reference/sip/1.1/descriptive-metadata/#digitalorigin) og [kilder](/nb/docs/reference/sip/1.1/descriptive-metadata/#source) når du oppretter innleveringen.
 
 {{< cards >}}

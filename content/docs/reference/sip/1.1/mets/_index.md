@@ -8,9 +8,6 @@ aliases:
   - /docs/dps/reference/sip/mets/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/mets/).
-
 METS.xml is an XML document that conforms to the [METS standard](https://www.loc.gov/standards/mets/) (Metadata Encoding and Transmission Standard). It is used to collect and structure metadata for a digital object within a single file. The file functions as a control and linking document that enables systems to understand, validate, and exchange complex digital objects in a standardized manner. 
 
 METS.xml describes: 

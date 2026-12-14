@@ -8,9 +8,6 @@ aliases:
   - /docs/dps/reference/sip/examples/audio/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/).
-
 Bruk [felles METS-profil](/nb/docs/reference/sip/1.1/mets/#nb-sip-11) i alle representasjonene. I [metadataene for innleveringen](/nb/docs/reference/sip/1.1/descriptive-metadata/) oppgir du `type`, `digitalOrigin` og én verdi i `medium` for hver kilde. For et radioprogram overført fra DAT bruker du `Radio`, `Digitalisert` og `Lydbånd`. En brukskopi i samme pakke endrer ikke klassifiseringen.
 
 ## Eksempel på SIP for lyd

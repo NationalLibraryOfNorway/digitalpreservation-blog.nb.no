@@ -5,9 +5,6 @@ aliases:
   - /docs/dps/how-to/prepare-content/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/how-to/prepare-content/).
-
 Slik klargjør du en innleveringspakke (SIP) for DPS. Pakken må oppfylle både [E-ARK-spesifikasjonene](https://dilcis.eu/specifications) og [Nasjonalbibliotekets tilleggskrav](/nb/docs/reference/sip/). Se [Informasjonspakker](/nb/docs/understanding/information-packages/) for en forklaring på hva pakken inneholder.
 
 ## Før du starter

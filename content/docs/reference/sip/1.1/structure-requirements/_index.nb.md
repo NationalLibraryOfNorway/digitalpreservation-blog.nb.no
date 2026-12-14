@@ -9,9 +9,6 @@ aliases:
   - /docs/dps/reference/sip/structure-requirements/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/structure-requirements/).
-
 Pakkestrukturen i E-ARK følger en standardisert oppbygging av mapper og filer i en informasjonspakke. Mapper er forhåndsdefinerte. Hver mappe har et definert formål for innhold og plassering av filer. Standardisert pakke- og mappestruktur sikrer at bevaringsmaterialet kan forstås, valideres, utveksles og bevares over tid, uavhengig av system og leverandør. 
 
 Strukturkrav for SIP i E-ARK er spesifisert i CSIPSTR [(E-ARK (C)SIP specification (v2.2.0))](https://dilcis.eu/specifications/). Nasjonalbiblioteket har tatt utgangspunkt i disse, men noen av kravene er avgrenset og strengere varianter av CSIP-kravene.  

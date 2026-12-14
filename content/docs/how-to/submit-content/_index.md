@@ -6,9 +6,6 @@ aliases:
   - /docs/dps/how-to/submit-content/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/how-to/submit-content/).
-
 This guide shows how to submit content to DPS through the API: from a prepared Submission Information Package (SIP) to a preserved object. Field names, limits, and status codes are listed in the [submissions reference](/docs/reference/api/#submissions).
 
 ## Before you start

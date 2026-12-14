@@ -10,9 +10,6 @@ aliases:
   - /docs/dps/reference/sip/structure-requirements/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/structure-requirements/).
-
 The package structure in E-ARK follows a standardized organization of folders and files within an information package. The folders are predefined, and each folder has a defined purpose regarding content and file placement. A standardized package and folder structure ensures that preservation materials can be understood, validated, exchanged, and preserved over time, regardless of system or vendor. 
 
 The structural requirements for SIPs in E-ARK are specified in CSIPSTR [(E-ARK (C)SIP specification (v2.2.0))](https://dilcis.eu/specifications/). The National Library has based its requirements on these specifications, but some of the requirements are more narrowly defined and represent stricter variants of the CSIP requirements. 

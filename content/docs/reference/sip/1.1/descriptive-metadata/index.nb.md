@@ -7,9 +7,6 @@ aliases:
   - /docs/dps/reference/descriptive-metadata/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/descriptive-metadata/).
-
 I tillegg til krav om avlevering av en metadatafil i informasjonspakkene (SIP), krever Nasjonalbiblioteket at et sett med metadata også leveres via submission-APIet. 
 Dette skal sikre at et minimum av metadata er knyttet til de avleverte representasjonene. 
 Disse metadataene er i tillegg de eneste som vil blir indeksert og søkbare i bevaringsomgivelsene. 
@@ -56,7 +53,7 @@ Oppgi ett `metadata`-objekt per innlevering. Ressursen må fortsatt ha en tittel
 > 
 
 
-DPS skal utlede medietypen fra `metadata.type`. Oppgi bare verdien i kolonnen Type. Forslaget beholder de 25 eksisterende ressurstypene og legger til `Fotografi`, `Podkast`, `Nettarkiv` og `Diskbilde`.
+DPS utleder medietypen fra `metadata.type`. Oppgi bare verdien i kolonnen Type. Versjon 1.1 beholder de 25 eksisterende ressurstypene og legger til `Fotografi`, `Podkast`, `Nettarkiv` og `Diskbilde`.
 
 Elementet `type` angir ressursens form eller sjanger. Nasjonalbiblioteket bruker et eget vokabular for tillatte typer. Hver ressurstype hører inn under én medietype. En bok som er skannet til TIFF, er fortsatt en `Bok` under Tekst. Ei TIFF-fil som inneholder ett bilde fra en filmskanning, kan inngå i en `Film` under Levende bilder.
 

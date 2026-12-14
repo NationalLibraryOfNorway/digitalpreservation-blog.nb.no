@@ -140,10 +140,7 @@ Endpoints for submitting content. For a step-by-step walkthrough, see [Submit co
 
 #### NB-SIP-1.1
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/api/).
-
-Under the proposal, DPS would check classification when you create the submission, before you upload files. Existing request checks would still apply.
+DPS validates the classification when you create a submission, before you upload files. These checks apply in addition to the other request requirements.
 
 | Rule | Check |
 |---|---|

@@ -6,9 +6,6 @@ aliases:
   - /docs/dps/how-to/submit-content/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/how-to/submit-content/).
-
 Denne veiledningen viser hvordan du leverer materiale til DPS via API-et: fra en ferdig innleveringspakke (SIP) til et bevart objekt. Feltnavn, begrensninger og statuskoder er listet i [referansen for innleveringer](/nb/docs/reference/api/#innleveringer).
 
 ## Før du starter

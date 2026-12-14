@@ -5,9 +5,6 @@ aliases:
   - /docs/dps/how-to/prepare-content/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/how-to/prepare-content/).
-
 To submit content to DPS, assemble it as a Submission Information Package (SIP). The package must meet both the [E-ARK specifications](https://dilcis.eu/specifications) and the [National Library’s additional requirements](/docs/reference/sip/). See [Information packages](/docs/understanding/information-packages/) for an explanation of what a package contains.
 
 ## Before you start

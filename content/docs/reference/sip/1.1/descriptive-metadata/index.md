@@ -7,9 +7,6 @@ aliases:
   - /docs/dps/reference/descriptive-metadata/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/descriptive-metadata/).
-
 In addition to requiring a metadata file within the Submission Information Packages (SIPs), the National Library of Norway also requires a set of metadata submitted via the submission API. 
 This ensures that a minimum level of metadata associated with the submitted representations is indexed and made searchable.
 
@@ -55,7 +52,7 @@ Supply one `metadata` object per submission. The resource still requires a title
 
 
 
-DPS would derive the media group from `metadata.type`. Supply only the Norwegian value in the first column. The proposal retains the 25 existing types and adds `Fotografi`, `Podkast`, `Nettarkiv` and `Diskbilde`.
+DPS derives the media group from `metadata.type`. Supply only the Norwegian value in the first column. Version 1.1 retains the 25 existing types and adds `Fotografi`, `Podkast`, `Nettarkiv` and `Diskbilde`.
 
 Choose the form or genre of the intellectual resource. Each term belongs to exactly one media group. For example, a book scanned to TIFF remains `Bok` under Tekst. A TIFF frame in a film scan belongs to a `Film` under Levende bilder.
 

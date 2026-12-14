@@ -7,9 +7,6 @@ aliases:
   - /docs/dps/reference/sip/mets/
 ---
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/mets/).
-
 METS.xml er et XML-dokument som følger [METS-standarden](https://www.loc.gov/standards/mets/) (Metadata Encoding and Transmission Standard). Den brukes til å samle og strukturere metadata for et digitalt objekt i én fil. Filen fungerer som et kontroll- og koblingsdokument som gjør det mulig for systemer å forstå, validere og utveksle komplekse digitale objekter på en standardisert måte. 
 
 METS.xml beskriver:

@@ -7,8 +7,8 @@ aliases:
 ---
 
 {{< cards >}}
-  {{< card link="1.0/" title="Versjon 1.0" subtitle="Gjeldende krav med seks mediespesifikke METS-profiler." icon="document-text" >}}
-  {{< card link="1.1/" title="Versjon 1.1 (utkast)" subtitle="Én felles METS-profil. Klassifisering i innleverings-API-et." icon="document-text" >}}
+  {{< card link="1.1/" title="Versjon 1.1" subtitle="Én felles METS-profil. Klassifisering i innleverings-API-et." icon="document-text" >}}
+  {{< card link="1.0/" title="Versjon 1.0" subtitle="Tidligere versjon med seks mediespesifikke METS-profiler." icon="document-text" >}}
 {{< /cards >}}
 
 [E-ARK-standarden](https://dilcis.eu/) er en felles europeisk spesifikasjon for strukturering, pakking og overføring av digitale objekter. Standarden bygger på etablerte rammeverk og standarder for digital bevaring, som OAIS-modellen, PREMIS og METS. E-ARK definerer felles krav til struktur, innhold og metadata for informasjonspakker (SIP, AIP og DIP), og legger til rette for samhandling mellom systemleverandører, dataprodusenter og bevaringsinstitusjoner.

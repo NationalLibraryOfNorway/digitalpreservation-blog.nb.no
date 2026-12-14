@@ -65,7 +65,7 @@ Core metadata is submitted together with the SIP. It is stored in the core metad
 
 The long-term goal is to allow core metadata to be updated after ingest. This will make it possible to correct, supplement, and enrich metadata over time without modifying either the AIP or the preserved content.
 
-Required core metadata fields include *Type* (using a controlled vocabulary such as `Bok`, `Film`, or `Bilde`), *Title*, and at least one *Identifier*. The NB-SIP-1.1 draft adds digital origin for every resource and source information for digitized resources. Optional elements include *creators, contributors, publishers, dates, languages, geographic coverage, subjects, descriptions*, and *relationships*. Several of these elements may be linked to authority records. See [Metadata Requirements](/docs/reference/sip/1.1/descriptive-metadata/) for the complete specification.
+Required core metadata fields include *Type* (using a controlled vocabulary such as `Bok`, `Film`, or `Bilde`), *Title*, and at least one *Identifier*. NB-SIP-1.1 requires digital origin for every resource and source information for digitized resources. Optional elements include *creators, contributors, publishers, dates, languages, geographic coverage, subjects, descriptions*, and *relationships*. Several of these elements may be linked to authority records. See [Metadata Requirements](/docs/reference/sip/1.1/descriptive-metadata/) for the complete specification.
 
 #### PREMIS events
 

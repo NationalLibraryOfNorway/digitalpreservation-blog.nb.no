@@ -144,10 +144,7 @@ Endepunkter for innlevering av materiale. En trinnvis gjennomgang finnes under [
 
 #### NB-SIP-1.1
 
-> [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/api/).
-
-Forslaget innebærer at DPS kontrollerer klassifiseringen når du oppretter innleveringen, før du laster opp filene. Kontrollene kommer i tillegg til dagens validering av forespørselen.
+DPS kontrollerer klassifiseringen når du oppretter innleveringen, før du laster opp filene. Kontrollene kommer i tillegg til den øvrige valideringen av forespørselen.
 
 | Regel | Kontroll |
 |---|---|

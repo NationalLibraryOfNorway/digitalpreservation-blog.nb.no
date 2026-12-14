@@ -7,9 +7,6 @@ aliases:
   - /docs/dps/reference/sip/examples/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/).
-
 Each example uses the [common METS profile](/docs/reference/sip/1.1/mets/#nb-sip-11). Submit [resource type](/docs/reference/sip/1.1/descriptive-metadata/#type), [digital origin](/docs/reference/sip/1.1/descriptive-metadata/#digitalorigin) and [sources](/docs/reference/sip/1.1/descriptive-metadata/#source) with the submission.
 
 {{< cards >}}

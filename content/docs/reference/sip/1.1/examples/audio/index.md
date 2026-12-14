@@ -8,9 +8,6 @@ aliases:
   - /docs/dps/reference/sip/examples/audio/
 ---
 
-> [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/).
-
 Use the [common METS profile](/docs/reference/sip/1.1/mets/#nb-sip-11) in every representation. In the [submission metadata](/docs/reference/sip/1.1/descriptive-metadata/), supply `type`, `digitalOrigin` and, for each source, `medium`. For a radio programme transferred from DAT, use `Radio`, `Digitalisert` and `Lydbånd`. Adding an access copy leaves the classification unchanged.
 
 ## Example of audio SIP
