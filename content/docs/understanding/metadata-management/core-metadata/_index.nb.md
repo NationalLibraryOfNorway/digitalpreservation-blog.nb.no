@@ -3,13 +3,15 @@ title: Kjernemetadata
 weight: 1
 ---
 
-Et bibliotek har to eksemplarer av samme bok i den digitale samlingen. Det ene kom fra forlaget som e-bok. Det andre skannet biblioteket fra en trykt bok. Et søk på tittelen kan gi treff på begge. Hvordan kan leseren se hvilket eksemplar som stammer fra den trykte boka?
+Et forlag pliktavleverer en e-bok til Nasjonalbiblioteket. Biblioteket skanner også et trykt eksemplar av samme verk. I DPS er dette **to digitale eksemplarer**. Hvert eksemplar er en egen intellektuell entitet med egen informasjonspakke, egen identifikator og egne kjernemetadata.
 
 **Kjernemetadata** gir DPS en felles måte å beskrive og identifisere ressurser på tvers av samlinger. Beskrivelsen som leveres gjennom API-et, gjør ressursen søkbar også for den som ikke har tilgang til den opprinnelige katalogen. En identifikator kan knytte ressursen til en mer detaljert beskrivelse i katalogen.
 
 ## Hva beskriver kjernemetadataene?
 
-De to eksemplarene har samme tittel og ressurstype. De har hver sin identifikator og beskrives i hver sin informasjonspakke. Det skannede eksemplaret kan bestå av flere hundre TIFF-filer, én for hver side. Til sammen utgjør filene en [representasjon av boka](/nb/docs/understanding/information-packages/#representasjoner). Kjernemetadataene beskriver boka som helhet.
+Kjernemetadataene beskriver det enkelte digitale eksemplaret. Et søk på tittelen kan gi treff på begge pakkene. Opplysningene om digitalt opphav viser hvilket eksemplar som er født digitalt, og hvilket som er resultatet av skanningen.
+
+Det skannede eksemplaret kan bestå av flere hundre TIFF-filer, én for hver side. Til sammen utgjør filene primærrepresentasjonen av dette eksemplaret. Hvis biblioteket også bevarer en PDF som er laget av de samme sidebildene, er PDF-en en [annen representasjon i samme pakke](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon). Begge representasjonene er tekniske varianter av det samme digitale eksemplaret og deler kjernemetadata.
 
 ## Ressurstyper og medietyper
 

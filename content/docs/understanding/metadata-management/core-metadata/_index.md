@@ -3,17 +3,19 @@ title: Core metadata
 weight: 1
 ---
 
-A library has two copies of the same book in its digital collection. One came from the publisher as an e-book. The library scanned the other from a printed copy. A search by title can find both. How can a reader tell which one came from the printed book?
+A publisher sends the National Library of Norway an e-book under legal deposit. The library also scans a printed copy of the same work. DPS treats these as **two digital exemplars**. Each exemplar is a separate intellectual entity with its own information package, identifier and core metadata.
 
 **Core metadata** gives DPS a common way to describe and identify resources across collections. The description submitted through the API makes each resource searchable, even when the reader has no access to the original catalogue. An identifier can link the resource back to a more detailed catalogue record.
 
 ## What does the description cover?
 
-The two copies have the same title and resource type, but each has its own identifier and production history. Each has its own information package. The scanned copy might consist of hundreds of TIFF files, one for each page. Together, those files form a [representation of the book](/docs/understanding/information-packages/#representations). The core metadata describes the book as a whole.
+Core metadata describes the individual digital exemplar. A title search can find both packages. The digital origin recorded for each exemplar tells the reader which was born digital and which came from scanning the printed copy.
+
+The scan might consist of hundreds of TIFF files, one per page. Together they form the primary representation of the scanned exemplar. If the library also preserves a PDF made from those same page images, the PDF is [another representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations are technical variants of the same digital exemplar and share its core metadata.
 
 ## Resource types and media groups
 
-DPS uses the resource type to determine the media group. Both copies are books (`Bok`) and belong to the text group (`Tekst`). A TIFF file could just as easily contain a frame from a film. In that case the resource is a film (`Film`) and belongs to the moving image group (`Levende bilder`).
+DPS uses the resource type to determine the media group. Both exemplars are books (`Bok`) and belong to the text group (`Tekst`). A TIFF file could just as easily contain a frame from a film. In that case the resource is a film (`Film`) and belongs to the moving image group (`Levende bilder`).
 
 The purpose of preservation matters, too. An ISO file might be a way to preserve a book published on CD-ROM. If the archive is preserving the structure and contents of the disc as a resource in its own right, the same file represents a disk image (`Diskbilde`).
 
