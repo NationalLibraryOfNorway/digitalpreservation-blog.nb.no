@@ -168,6 +168,11 @@ h1,
   margin-block-start: 1rem;
 }
 
+/* Keep inline code borders within the line when long values wrap. */
+.content code:not(pre code) {
+  padding-block: 0;
+}
+
 /* Code blocks on nb.no's neutral greys instead of a tinted primary. */
 .hextra-code-block pre {
   background-color: #f4f4f4;
