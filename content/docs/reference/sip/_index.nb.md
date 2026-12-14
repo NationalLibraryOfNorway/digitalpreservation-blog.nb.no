@@ -38,4 +38,5 @@ Se [eksempler på klassifisering](/nb/docs/reference/sip/examples/) og [kontroll
   {{< card link="structure-requirements" title="Krav til pakkestruktur" icon="document-text" >}}
   {{< card link="mets" title="Krav til METS.xml" icon="document-text" >}}
   {{< card link="examples" title="Eksempler" icon="document-text">}}
+  {{< card link="1.0" title="Versjon 1.0" icon="document-text" >}}
 {{< /cards >}}

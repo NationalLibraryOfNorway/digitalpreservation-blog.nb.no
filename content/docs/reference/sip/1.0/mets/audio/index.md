@@ -3,16 +3,17 @@ title: Requirements for audio
 draft: false
 weight: 4
 aliases:
+  - /docs/reference/sip/mets/audio/
   - /docs/dps/sip/mets/audio/
   - /docs/dps/reference/sip/mets/audio/
 ---
 
 > [!NOTE]
-> **Version 1.0.** These rules apply to the media-specific profile. The [NB-SIP-1.1 draft](/docs/reference/sip/mets/#nb-sip-11) uses a common profile for all media. Keep the original METS declarations in existing packages.
+> **[SIP version 1.0](/docs/reference/sip/1.0/).** These requirements apply to packages prepared under version 1.0. Keep the original METS declarations in existing packages.
 
 ## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for audio packages delivered to the National Library of Norway.
-These requirements are in addition to those defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
+These requirements are in addition to those defined in [METS.xml requirements](/docs/reference/sip/1.0/mets/). <br><br>
 
 | **ID** | **Name, METS element, description** | **Requirement** | **Cardinality** |
 |:---|:---|:---|:---|
@@ -23,15 +24,15 @@ These requirements are in addition to those defined in [METS.xml requirements](/
 
 ## Example
 ```xml
-<mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" 
-    xmlns:mets="http://www.loc.gov/METS/" 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-    xmlns:xlink="http://www.w3.org/1999/xlink" 
-    OBJID="no-nb_radio_NRKP2_199204081200" 
-    LABEL="no-nb_radio_NRKP2_199204081200" 
-    TYPE="Audio – On Tangible Medium (digital or analog)" 
-    csip:CONTENTINFORMATIONTYPE="OTHER" 
-    csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-AUDIO-PROFILE-1.0" 
-    PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml" 
+<mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
+    xmlns:mets="http://www.loc.gov/METS/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    OBJID="no-nb_radio_NRKP2_199204081200"
+    LABEL="no-nb_radio_NRKP2_199204081200"
+    TYPE="Audio – On Tangible Medium (digital or analog)"
+    csip:CONTENTINFORMATIONTYPE="OTHER"
+    csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-AUDIO-PROFILE-1.0"
+    PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml"
     xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.w3.org/1999/xlink http://www.loc.gov/standards/mets/xlink.xsd https://DILCIS.eu/XML/METS/CSIPExtensionMETS https://earkcsip.dilcis.eu/schema/DILCISExtensionMETS.xsd">
-</mets:mets> 
+</mets:mets>

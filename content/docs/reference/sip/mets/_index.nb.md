@@ -3,7 +3,6 @@ title: Krav til METS.xml
 weight: 4
 aliases:
   - /docs/dps/sip/mets/
-  - /docs/dps/sip/1.0/mets/
   - /docs/dps/reference/sip/mets/
 ---
 
@@ -64,9 +63,7 @@ I alternativ A i [eksempelet med diskbildet](/nb/docs/reference/sip/examples/#di
 
 DPS utleder medietypen fra [`metadata.type`](/nb/docs/reference/descriptive-metadata/#type) i innleveringen. Profilen angis i rotelementet i METS.
 
-### Profiler for versjon 1.0
-
-[Lyd](/nb/docs/reference/sip/mets/audio/) · [Bilder](/nb/docs/reference/sip/mets/images/) · [Levende bilder](/nb/docs/reference/sip/mets/moving-images/) · [Tekst](/nb/docs/reference/sip/mets/text/) · [Datasett](/nb/docs/reference/sip/mets/datasets/) · [Nettarkiv](/nb/docs/reference/sip/mets/webarchive/)
+For pakker laget etter versjon 1.0, se [generelle og mediespesifikke krav til METS.xml](/nb/docs/reference/sip/1.0/mets/).
 
 ## Bruk av METS header (`metsHdr`)
 

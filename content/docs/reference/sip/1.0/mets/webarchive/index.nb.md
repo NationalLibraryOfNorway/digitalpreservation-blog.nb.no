@@ -3,15 +3,16 @@ title: Krav for nettarkiv
 draft: false
 weight: 2
 aliases:
+  - /docs/reference/sip/mets/webarchive/
   - /docs/dps/sip/mets/webarchive/
   - /docs/dps/reference/sip/mets/webarchive/
 ---
 
 > [!NOTE]
-> **Versjon 1.0.** Disse kravene gjelder den mediespesifikke profilen. [Utkastet til NB-SIP-1.1](/nb/docs/reference/sip/mets/#nb-sip-11) bruker én felles profil for alle medietyper. Behold de opprinnelige METS-verdiene i eksisterende pakker.
+> **[SIP versjon 1.0](/nb/docs/reference/sip/1.0/).** Disse kravene gjelder pakker laget etter versjon 1.0. Behold de opprinnelige METS-verdiene i eksisterende pakker.
 
 ## Krav til METS.xml utover generelle SIP-krav
-Dette er en liste over krav til METS.xml for nettarkivpakker som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/mets/). <br><br>
+Dette er en liste over krav til METS.xml for nettarkivpakker som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/1.0/mets/). <br><br>
 
 | **ID** | **Navn, METS-element, beskrivelse** | **Krav** | **Kardinalitet** |
 |:---|:---|:---|:---|
@@ -22,15 +23,15 @@ Dette er en liste over krav til METS.xml for nettarkivpakker som leveres til Nas
 
 ## Eksempel
 ```xml
-<mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" 
-    xmlns:mets="http://www.loc.gov/METS/" 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-    xmlns:xlink="http://www.w3.org/1999/xlink" 
-    OBJID="no-nb_nettsider_1206202561053" 
-    LABEL="no-nb_nettsidesider_1206202561053" 
-    TYPE="Web archives" 
-    csip:CONTENTINFORMATIONTYPE="OTHER" 
-    csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-WEBARCHIVE-PROFILE-1.0" 
-    PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml" 
+<mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
+    xmlns:mets="http://www.loc.gov/METS/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    OBJID="no-nb_nettsider_1206202561053"
+    LABEL="no-nb_nettsidesider_1206202561053"
+    TYPE="Web archives"
+    csip:CONTENTINFORMATIONTYPE="OTHER"
+    csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-WEBARCHIVE-PROFILE-1.0"
+    PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml"
     xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.w3.org/1999/xlink http://www.loc.gov/standards/mets/xlink.xsd https://DILCIS.eu/XML/METS/CSIPExtensionMETS https://earkcsip.dilcis.eu/schema/DILCISExtensionMETS.xsd">
-</mets:mets> 
+</mets:mets>

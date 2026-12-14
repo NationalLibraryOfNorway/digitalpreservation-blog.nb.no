@@ -3,7 +3,6 @@ title: Krav til pakkestruktur
 weight: 3
 aliases:
   - /docs/dps/sip/structure-requirements/
-  - /docs/dps/sip/1.0/structure-requirements/
   - /docs/dps/sip/metadata/
   - /docs/dps/reference/sip/metadata/
   - /docs/dps/reference/sip/structure-requirements/

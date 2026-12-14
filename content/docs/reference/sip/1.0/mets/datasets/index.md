@@ -2,16 +2,17 @@
 title: Requirements for dataset
 weight: 5
 aliases:
+  - /docs/reference/sip/mets/datasets/
   - /docs/dps/sip/mets/datasets/
   - /docs/dps/reference/sip/mets/datasets/
 ---
 
 > [!NOTE]
-> **Version 1.0.** These rules apply to the media-specific profile. The [NB-SIP-1.1 draft](/docs/reference/sip/mets/#nb-sip-11) uses a common profile for all media. Keep the original METS declarations in existing packages.
+> **[SIP version 1.0](/docs/reference/sip/1.0/).** These requirements apply to packages prepared under version 1.0. Keep the original METS declarations in existing packages.
 
 ## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for packages containing datasets and databases to be delivered to the National Library of Norway.
-These requirements are in addition to those defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
+These requirements are in addition to those defined in [METS.xml requirements](/docs/reference/sip/1.0/mets/). <br><br>
 
 > [!NOTE]
 > E-ARK provides dedicated Content Information Type Specifications for [relational databases using SIARD (CITS SIARD)](https://dilcis.eu/content-types/cs-siard) and [geospatial data (CITS Geospatial)](https://dilcis.eu/content-types/cs-geospatial-data). The National Library of Norway has not yet fully assessed how these specifications align with its own SIP requirements. If you want to submit geodata or SIARD-structured data, please contact the digital preservation team before delivery.

@@ -8,6 +8,13 @@ enableEmoji: true
 
 # import hextra as module
 module:
+  # Keep the original SIP 1.0 JSON download URLs available.
+  mounts:
+  - source: static
+    target: static
+  - source: content/docs/reference/sip/1.0
+    target: static/docs/reference/sip
+    files: ["**/*.json"]
   imports:
   - path: github.com/imfing/hextra
 

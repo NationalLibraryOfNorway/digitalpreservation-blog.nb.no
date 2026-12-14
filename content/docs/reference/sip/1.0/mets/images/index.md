@@ -3,15 +3,16 @@ title: Requirements for images
 weight: 1
 draft: false
 aliases:
+  - /docs/reference/sip/mets/images/
   - /docs/dps/sip/mets/images/
   - /docs/dps/reference/sip/mets/images/
 ---
 
 > [!NOTE]
-> **Version 1.0.** These rules apply to the media-specific profile. The [NB-SIP-1.1 draft](/docs/reference/sip/mets/#nb-sip-11) uses a common profile for all media. Keep the original METS declarations in existing packages.
+> **[SIP version 1.0](/docs/reference/sip/1.0/).** These requirements apply to packages prepared under version 1.0. Keep the original METS declarations in existing packages.
 
 ## Requirements for METS.xml beyond the general SIP requirements
-This is a list of requirements for the METS.xml file for image packages delivered to the National Library of Norway. These are additional requirements beyond what is defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
+This is a list of requirements for the METS.xml file for image packages delivered to the National Library of Norway. These are additional requirements beyond what is defined in [METS.xml requirements](/docs/reference/sip/1.0/mets/). <br><br>
 
 | **ID** | **Name, METS Element, Description** | **Requirement** | **Cardinality** |
 |:---|:---|:---|:---|
@@ -22,15 +23,15 @@ This is a list of requirements for the METS.xml file for image packages delivere
 
 ## Example
 ```xml
-<mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" 
-    xmlns:mets="http://www.loc.gov/METS/" 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-    xmlns:xlink="http://www.w3.org/1999/xlink" 
-    OBJID="no-nb_digifoto_20170215_00280_NB_MIT_GNR_02053" 
-    LABEL="no-nb_digifoto_20170215_00280_NB_MIT_GNR_02053" 
-    TYPE="Photographs – Print" 
-    csip:CONTENTINFORMATIONTYPE="OTHER" 
-    csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-IMAGES-PROFILE-1.0" 
-    PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml" 
+<mets:mets xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
+    xmlns:mets="http://www.loc.gov/METS/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    OBJID="no-nb_digifoto_20170215_00280_NB_MIT_GNR_02053"
+    LABEL="no-nb_digifoto_20170215_00280_NB_MIT_GNR_02053"
+    TYPE="Photographs – Print"
+    csip:CONTENTINFORMATIONTYPE="OTHER"
+    csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-IMAGES-PROFILE-1.0"
+    PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml"
     xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.w3.org/1999/xlink http://www.loc.gov/standards/mets/xlink.xsd https://DILCIS.eu/XML/METS/CSIPExtensionMETS https://earkcsip.dilcis.eu/schema/DILCISExtensionMETS.xsd">
-</mets:mets> 
+</mets:mets>

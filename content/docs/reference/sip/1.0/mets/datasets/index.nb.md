@@ -2,15 +2,16 @@
 title: Krav for datasett
 weight: 5
 aliases:
+  - /docs/reference/sip/mets/datasets/
   - /docs/dps/sip/mets/datasets/
   - /docs/dps/reference/sip/mets/datasets/
 ---
 
 > [!NOTE]
-> **Versjon 1.0.** Disse kravene gjelder den mediespesifikke profilen. [Utkastet til NB-SIP-1.1](/nb/docs/reference/sip/mets/#nb-sip-11) bruker én felles profil for alle medietyper. Behold de opprinnelige METS-verdiene i eksisterende pakker.
+> **[SIP versjon 1.0](/nb/docs/reference/sip/1.0/).** Disse kravene gjelder pakker laget etter versjon 1.0. Behold de opprinnelige METS-verdiene i eksisterende pakker.
 
 ## Krav til METS.xml utover generelle SIP-krav
-Dette er en liste over krav til METS.xml for pakker med datasett og databaser som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/mets/). <br><br>
+Dette er en liste over krav til METS.xml for pakker med datasett og databaser som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/1.0/mets/). <br><br>
 
 > [!NOTE]
 > E-ARK har egne Content Information Type-spesifikasjoner for [relasjonsdatabaser i SIARD-format (CITS SIARD)](https://dilcis.eu/content-types/cs-siard) og [geodata (CITS Geospatial)](https://dilcis.eu/content-types/cs-geospatial-data). Nasjonalbiblioteket har ennå ikke full oversikt over hvorvidt disse spesifikasjonene er forenlige med våre øvrige SIP-krav. Ønsker du å avlevere geodata eller SIARD-strukturert data, ta kontakt med teamet for digital bevaring før leveranse.

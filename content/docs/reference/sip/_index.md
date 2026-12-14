@@ -38,4 +38,5 @@ See the [classification examples](/docs/reference/sip/examples/) and [checks bef
   {{< card link="structure-requirements" title="Requirements for SIP structure" icon="document-text" >}}
   {{< card link="mets" title="METS.xml requirements" icon="document-text" >}}
   {{< card link="examples" title="Examples" icon="document-text">}}
+  {{< card link="1.0" title="Version 1.0" icon="document-text" >}}
 {{< /cards >}}

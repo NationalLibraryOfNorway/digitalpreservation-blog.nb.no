@@ -4,7 +4,6 @@ draft: false
 weight: 4
 aliases:
   - /docs/dps/sip/mets/
-  - /docs/dps/sip/1.0/mets/
   - /docs/dps/reference/sip/mets/
 ---
 
@@ -66,9 +65,7 @@ In scenario A of the [disk image example](/docs/reference/sip/examples/#disk-ima
 
 DPS derives the media group from [`metadata.type`](/docs/reference/descriptive-metadata/#type) in the submission. The four attributes above are the same for every media group.
 
-### Version 1.0 profiles
-
-[Audio](/docs/reference/sip/mets/audio/) · [Images](/docs/reference/sip/mets/images/) · [Moving images](/docs/reference/sip/mets/moving-images/) · [Text](/docs/reference/sip/mets/text/) · [Datasets](/docs/reference/sip/mets/datasets/) · [Web archives](/docs/reference/sip/mets/webarchive/)
+For packages prepared under version 1.0, see the [general and media-specific METS requirements](/docs/reference/sip/1.0/mets/).
 
 ## Use of the METS header (`metsHdr`)
 
