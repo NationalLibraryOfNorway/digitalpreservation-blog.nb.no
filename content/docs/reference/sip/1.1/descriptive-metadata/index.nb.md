@@ -25,7 +25,7 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 
 ## Beskrivelse av ressursen {#metadataelementer}
 
-Når du oppretter en innlevering, må du oppgi ressurstype, tittel, minst én identifikator og digitalt opphav i feltet `metadata`. For digitaliserte ressurser må du også oppgi minst én kilde.
+Når du oppretter en innlevering, må du fylle ut disse fire feltene i `metadata` for alle ressurser.
 
 Skriv de norske verdiene slik de står i vokabularet. Se [validering ved innlevering](/nb/docs/reference/api/#nb-sip-11).
 
@@ -35,8 +35,18 @@ Skriv de norske verdiene slik de står i vokabularet. Se [validering ved innleve
 | `title` | MÅ | 1..1 | Ressursens tittel |
 | `identifier` | MÅ | 1..n | Identifikatorer for ressursen, hver med `type` og `value` |
 | `digitalOrigin` | MÅ | 1..1 | `Født digitalt` eller `Digitalisert` |
-| `source` | MÅ for `Digitalisert` | 1..n | Liste over kildeobjekter |
-| `source` | BØR for `Født digitalt` når det finnes et kildeobjekt | 0..n | Liste over kildeobjekter |
+
+**Når må du oppgi en kilde?**
+
+Kravet til `source` avhenger av verdien i `digitalOrigin`.
+
+- `Digitalisert` – Du MÅ oppgi minst én kilde.
+- `Født digitalt` – Det er valgfritt å oppgi en kilde. Du BØR oppgi kilden når det er relevant.
+
+Følgende krav gjelder for hver kilde du oppgir.
+
+| Felt | Krav | Kardinalitet | Beskrivelse |
+|---|---|---|---|
 | `source[].medium` | MÅ | 1..1 per kildeobjekt | Kildemedium |
 | `source[].identifier` | BØR når identifikator er tilgjengelig | 0..n per kildeobjekt | Liste over identifikatorer med `type` og `value` |
 | `source[].description` | KAN | 0..1 per kildeobjekt | Kort beskrivelse i fritekst |

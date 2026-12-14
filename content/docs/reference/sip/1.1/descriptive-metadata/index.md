@@ -24,7 +24,7 @@ Most metadata elements are optional, but it is strongly recommended to provide a
 
 ## Describing the resource {#metadata-elements}
 
-When you create a submission, you must provide the resource type, title, at least one identifier and digital origin in the `metadata` field. For digitized resources, you must also provide at least one source.
+When you create a submission, you must provide these four fields in `metadata` for every resource.
 
 Use the Norwegian vocabulary values exactly as shown. See [validation at submission creation](/docs/reference/api/#nb-sip-11).
 
@@ -34,8 +34,18 @@ Use the Norwegian vocabulary values exactly as shown. See [validation at submiss
 | `title` | MUST | 1..1 | Title of the resource |
 | `identifier` | MUST | 1..n | Resource identifiers, each with `type` and `value` |
 | `digitalOrigin` | MUST | 1..1 | `Født digitalt` or `Digitalisert` |
-| `source` | MUST for `Digitalisert` | 1..n | Array of source objects |
-| `source` | SHOULD for `Født digitalt` when a source is applicable | 0..n | Array of source objects |
+
+**When is a source required?**
+
+The requirement for `source` depends on the value of `digitalOrigin`.
+
+- `Digitalisert` – You MUST provide at least one source.
+- `Født digitalt` – A source is optional. You SHOULD provide one when applicable.
+
+The following requirements apply to each source you provide.
+
+| Field | Requirement | Cardinality | Form |
+|---|---|---|---|
 | `source[].medium` | MUST | 1..1 per source | Source medium string |
 | `source[].identifier` | SHOULD when available | 0..n per source | Array of identifiers, each with `type` and `value` |
 | `source[].description` | MAY | 0..1 per source | Free text |
