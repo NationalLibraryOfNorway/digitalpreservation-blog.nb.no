@@ -36,7 +36,7 @@ A source is an object used to produce the resource or an object the resource doc
 
 A born-digital resource can also have a physical source. A digital photograph documenting an audio cassette was created by the camera. The cassette is the source because it is the object being documented. Transferring the recording from that cassette would produce a different resource with a different digital origin.
 
-The role of a carrier can change. A USB drive used to deliver the publisher’s e-book is only a means of transport. If an archive preserves a disk image of the drive itself, the drive is the source of that image.
+The role of a carrier can change. When the publisher uses a USB drive solely to transfer the e-book, the drive is omitted from the source information. If an archive preserves a disk image of the drive itself, the drive is the source of that image.
 
 ## What changes when a new master is made?
 

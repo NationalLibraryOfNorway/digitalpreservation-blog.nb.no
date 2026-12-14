@@ -36,7 +36,7 @@ En kilde er et objekt som er brukt til å lage ressursen, eller som ressursen do
 
 Også en ressurs som er født digitalt, kan ha en fysisk kilde. Et digitalt fotografi som dokumenterer en lydkassett, ble til i kameraet. Kassetten er kilden fordi det er den fotografiet dokumenterer. En overføring av lydopptaket fra den samme kassetten ville gitt en annen ressurs med et annet digitalt opphav.
 
-En bærer kan ha ulike roller. En minnepinne som forlaget bruker til å levere e-boka, er bare et transportmiddel. Hvis et arkiv bevarer et diskbilde av selve minnepinnen, er minnepinnen kilden til diskbildet.
+En bærer kan ha ulike roller. Når forlaget bare bruker minnepinnen til å overføre e-boka, oppgis den ikke som kilde. Hvis et arkiv bevarer et diskbilde av selve minnepinnen, er minnepinnen kilden til diskbildet.
 
 ## Hva endrer seg når det lages en ny master?
 
