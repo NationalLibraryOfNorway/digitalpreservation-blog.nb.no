@@ -32,7 +32,7 @@ The METS document’s root element (`mets`) describes the container for the info
 
 ### NB-SIP-1.1
 
-The following values apply to the root element of **every** METS document in an NB-SIP-1.1 package, including each representation. They replace the media-specific category and content information type rules that SIP version 1.0 defined for audio, images, moving images, text, datasets and web archives.
+The following values apply to the root element of **every** METS document in an NB-SIP-1.1 package, including each representation. They replace the media-specific rules for *Content Category* and *Content Information Type* that SIP version 1.0 defined for audio, images, moving images, text, datasets and web archives.
 
 | Attribute on `mets:mets` | Value | Requirement | E-ARK rule |
 |---|---|---|---|
