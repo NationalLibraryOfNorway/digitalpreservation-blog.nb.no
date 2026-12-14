@@ -30,7 +30,7 @@ METS-dokumentets rotelement (`mets`) beskriver overordnet informasjonen som lagr
 
 ### NB-SIP-1.1
 
-Kravene nedenfor gjelder rotelementet i alle METS.xml-filer i en informasjonspakke som følger NB-SIP-1.1. De erstatter de mediespesifikke kravene til innholdskategori og innholdsinformasjonstype for lyd, bilder, levende bilder, tekst, datasett og nettarkiv.
+Kravene nedenfor gjelder rotelementet i alle METS.xml-filer i en informasjonspakke som følger NB-SIP-1.1. De erstatter de mediespesifikke kravene i versjon 1.0 til innholdskategori og innholdsinformasjonstype for lyd, bilder, levende bilder, tekst, datasett og nettarkiv.
 
 | Attributt på `mets:mets` | Verdi | Krav | Kardinalitet | Krav i E-ARK |
 |---|---|---|---|---|
