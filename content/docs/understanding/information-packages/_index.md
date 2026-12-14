@@ -133,6 +133,16 @@ Additional representations in the same package are technical variants of the pri
 > - A single URN = a single package
 > - Multiple URNs = multiple packages
 
+### One floppy disk, one package or four? {#one-floppy-disk}
+
+A personal archive contains a floppy disk with a letter and two manuscripts. The archive preserves a disk image and the three files extracted from it. The number of packages depends on what the archive describes and identifies independently.
+
+If the catalogue describes the disk as a whole, the disk image and the extracted files are two representations of one resource. The image preserves the disk layout, while the extracted files give direct access to the documents. Keeping both in **one package** can be worthwhile when recovering the files from an obsolete file system took specialist work.
+
+If the archive also catalogues the letter and each manuscript separately, each document has its own description and identifier. Together with the disk image, that makes **four packages**. The source information for each document links it back to the disk image.
+
+[Compare the two package structures and their metadata](/docs/reference/sip/1.1/examples/#disk-images-in-personal-archives).
+
 ## Examples of representations
 Most of our internally produced information packages contain only a single representation. This is because we advise against preserving derivatives that can easily be recreated by machine from the primary representation. Compressed access files and the like are typically not preserved.
 

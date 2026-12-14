@@ -136,6 +136,16 @@ Ytterligere representasjoner i samme pakke er tekniske varianter av den primære
 > - Én URN = én enkelt pakke
 > - Flere URN-er = flere pakker
 
+### Én diskett, én eller fire pakker? {#en-diskett}
+
+I et personarkiv finnes en diskett med et brev og to manuskripter. Arkivet bevarer et diskbilde og de tre filene som er hentet ut fra diskbildet. Antallet pakker avhenger av hva arkivet gir en egen beskrivelse og identifikator.
+
+Hvis katalogen beskriver disketten som en helhet, er diskbildet og de uthentede filene to representasjoner av én ressurs. Diskbildet bevarer strukturen på disketten, mens de uthentede filene gir direkte tilgang til dokumentene. Hvis det krevde spesialkompetanse å hente ut filene fra et eldre filsystem, kan det være god grunn til å bevare begge representasjonene i **én pakke**.
+
+Hvis arkivet også katalogiserer brevet og de to manuskriptene hver for seg, får hvert dokument en egen beskrivelse og identifikator. Sammen med diskbildet blir det **fire pakker**. Kildeopplysningene for hvert dokument viser tilbake til diskbildet.
+
+[Sammenlign pakkestrukturene og metadataene i de to eksemplene](/nb/docs/reference/sip/1.1/examples/#diskbilder-i-personarkiv).
+
 ## Eksempler på representasjoner
 
 De fleste av våre internt produserte informasjonspakker inneholder kun én enkelt representasjon. Dette er fordi vi fraråder å bevare derivater som lett og maskinelt kan gjenskapes fra primærrepresentasjonen. Komprimerte tilgangsfiler og lignende bevares typisk ikke.

@@ -61,6 +61,10 @@ Pakken kan bare inneholde mapper som kravene tillater ([NBSIPSTR20](/nb/docs/ref
 
 Legg innholdsfilene i `representations/primary_ÅÅÅÅMMDD/data/` ([NBSIPSTR11](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR11), [NBSIPSTR13](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR13)), der `ÅÅÅÅMMDD` er datoen mappen ble opprettet. Hvis pakken har mer enn én representasjon, får hver ekstra representasjon sin egen mappe, navngitt med et meningsfullt navn og datoen, for eksempel `processed_20251214` ([NBSIPSTR12](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR12)).
 
+Hvis du tar med filer som er hentet ut fra et diskbilde, beholder du de opprinnelige filstiene så langt det er mulig. Hvis du bare fikk hentet ut deler av filsystemet eller valgte ut enkelte filer, ber vi deg avklare med Nasjonalbiblioteket om uttrekket kan representere hele disken. Se [eksemplene på diskbilder i SIP versjon 1.1](/nb/docs/reference/sip/1.1/examples/#diskbilder-i-personarkiv).
+
+Har du hentet ut filer fra et diskbilde, dokumenterer du uttrekket i en [PREMIS-hendelse](/nb/docs/how-to/add-preservation-events/). Oppgi hvilket diskbilde filene ble hentet fra, og hvilke filer som ble hentet ut. Beskriv formålet med uttrekket, programvaren og versjonen du brukte, resultatet, eventuelle utelatelser og endringer i filstiene.
+
 ### Legg til metadatafilene
 
 Legg minst én fil med deskriptive metadata i `metadata/descriptive/` ([NBSIPSTR9](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR9)). Legg kilde-, tekniske og bevaringsmetadata i representasjonen de hører til. [Plassering av metadata i korte trekk](/nb/docs/reference/sip/1.1/structure-requirements/#plassering-av-metadata-i-korte-trekk) viser hvor hver type skal ligge.

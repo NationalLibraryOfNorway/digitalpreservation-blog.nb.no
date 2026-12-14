@@ -163,11 +163,11 @@ A restoration can use two distinct film reels and a separate soundtrack.
 
 ## Disk images in personal archives
 
-A floppy disk contains three WordPerfect files. Decide which objects need their own descriptions and identifiers. Follow the [package and representation guidance](/docs/understanding/information-packages/) and [NBSIPSTR1, NBSIPSTR11 and NBSIPSTR12](/docs/reference/sip/1.1/structure-requirements/). Dates in representation names indicate when the folders were created.
+Both examples show the same floppy disk and its three WordPerfect documents. See [One floppy disk, one package or four?](/docs/understanding/information-packages/#one-floppy-disk) for the reasoning behind each arrangement. The dates in the representation names indicate when the folders were created ([NBSIPSTR11 and NBSIPSTR12](/docs/reference/sip/1.1/structure-requirements/)).
 
 ### A. One disk image with extracted files
 
-Use one SIP when the disk and extracted filesystem form a single resource. Preserve the image as the primary representation. Include the extracted files as a derived representation when preservation warrants the extra copy, for example after specialist recovery on an obsolete filesystem. Avoid keeping derivatives that are easy to recreate automatically.
+One SIP contains two representations of the same resource. The disk image is the primary representation. The three extracted files together form a derived representation.
 
 {{< filetree/container legend=true >}}
   {{< filetree/folder name="diskett_001" required=true >}}
@@ -198,9 +198,9 @@ Use one SIP when the disk and extracted filesystem form a single resource. Prese
   {{< /filetree/folder >}}
 {{< /filetree/container >}}
 
-Supply the applicable schemas. Retain original paths where possible. Document the relationship, extraction purpose, software and version, outcome, omissions and changed paths in [PREMIS events](/docs/reference/preservation-events/). Discuss partial or selective recovery with NB before treating it as a representation of the whole disk.
+The diagram omits the contents of `schemas/`. See [Preparing extracted files for submission](/docs/how-to/prepare-content/#add-the-content-files).
 
-Use this disk metadata for A or for the first package in B.
+The following metadata describes the disk image in A and in the first package in B.
 
 ```json
 {
@@ -233,7 +233,7 @@ Use this disk metadata for A or for the first package in B.
 
 ### B. Disk image and three separately described documents
 
-Use separate SIPs when the archive identifies and manages each document independently. The four primary content paths below omit each package's required METS, metadata and schema folders for brevity.
+The disk image and each document have their own SIP, each with one primary representation. The diagram shows only the content paths and omits the required METS files, metadata and schemas.
 
 {{< filetree/container >}}
   {{< filetree/folder name="diskett_001" >}}
@@ -305,13 +305,11 @@ Each document points back to the preserved disk image. The disk's own Source ide
 }
 ```
 
-The catalogue identifies the other two files as manuscripts. Use these values in the same pattern, retaining the disk image source identifier.
+The other two documents are catalogued as manuscripts. Both use the same disk image identifier in `source` as the letter.
 
 | File | Type | Resource identifier | Title | Source description |
 |---|---|---|---|---|
 | MANUS.WPD | Manuskript | `urn:example:manus_001` | Romanutkast | Original path MANUS.WPD |
 | NOTATER.WPD | Manuskript | `urn:example:notater_001` | Arbeidsnotater | Original path NOTATER.WPD |
-
-Both arrangements preserve four content files from one floppy. A describes one resource with two representations. B describes four resources with one representation each.
 
 See the [common METS declarations](/docs/reference/sip/1.1/mets/#nb-sip-11) for the package and its representations.

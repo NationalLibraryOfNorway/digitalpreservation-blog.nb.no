@@ -61,6 +61,10 @@ The package may only contain folders that the requirements permit ([NBSIPSTR20](
 
 Put the content files in `representations/primary_YYYYMMDD/data/` ([NBSIPSTR11](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR11), [NBSIPSTR13](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR13)), where `YYYYMMDD` is the date the folder was created. If the package has more than one representation, give each additional representation its own folder, named with a meaningful name and the date, for example `processed_20251214` ([NBSIPSTR12](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR12)).
 
+If you include files extracted from a disk image, keep their original paths where possible. If you recovered only part of the file system or selected specific files, consult the National Library before using the extraction as a representation of the whole disk. See the [SIP 1.1 disk image examples](/docs/reference/sip/1.1/examples/#disk-images-in-personal-archives).
+
+If you extracted files from a disk image, record the extraction in a [PREMIS event](/docs/how-to/add-preservation-events/). Identify the disk image and the files extracted from it. Describe the purpose of the extraction, the software and version used, the outcome, any omissions and any changes to file paths.
+
 ### Add the metadata files
 
 Put at least one file with descriptive metadata in `metadata/descriptive/` ([NBSIPSTR9](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR9)). Add source, technical, and preservation metadata to the representation they belong to. [Metadata placement at a glance](/docs/reference/sip/1.1/structure-requirements/#metadata-placement-at-a-glance) shows where each kind goes.

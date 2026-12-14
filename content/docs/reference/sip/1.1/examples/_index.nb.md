@@ -163,11 +163,11 @@ Ved restaurering av en film kan kildene være to filmruller og et eget lydbånd.
 
 ## Diskbilder i personarkiv
 
-På en diskett ligger det tre WordPerfect-dokumenter. Hvilke objekter skal ha egen beskrivelse og identifikator? Se [pakke-, representasjons- og dataomfang](/nb/docs/understanding/information-packages/) og kravene [NBSIPSTR1, NBSIPSTR11 og NBSIPSTR12](/nb/docs/reference/sip/1.1/structure-requirements/). Datoen i navnet på representasjonsmappa angir når mappa ble opprettet.
+Begge eksemplene viser den samme disketten med tre WordPerfect-dokumenter. Se [Én diskett, én eller fire pakker?](/nb/docs/understanding/information-packages/#en-diskett) for en forklaring på de to alternativene. Datoene i navnene på representasjonsmappene viser når mappene ble opprettet ([NBSIPSTR11 og NBSIPSTR12](/nb/docs/reference/sip/1.1/structure-requirements/)).
 
 ### A. Diskbilde og uthentede filer i samme informasjonspakke
 
-Når diskbildet og filsystemet som er hentet ut, skal beskrives som én ressurs, brukes én SIP. Diskbildet er primærrepresentasjonen. De uthentede filene kan bevares som en avledet representasjon når det er grunn til å ta vare på begge. Det kan for eksempel være tilfelle når det har krevd spesialkompetanse å hente ut filer fra et eldre filsystem. Vi fraråder å bevare derivater som enkelt kan gjenskapes maskinelt.
+Én SIP inneholder to representasjoner av samme ressurs. Diskbildet er primærrepresentasjonen. De tre uthentede filene utgjør til sammen en avledet representasjon.
 
 {{< filetree/container legend=true >}}
   {{< filetree/folder name="diskett_001" required=true >}}
@@ -198,9 +198,9 @@ Når diskbildet og filsystemet som er hentet ut, skal beskrives som én ressurs,
   {{< /filetree/folder >}}
 {{< /filetree/container >}}
 
-Legg ved de aktuelle skjemaene. Behold opprinnelige filstier der det er mulig. Bruk [PREMIS-hendelser](/nb/docs/reference/preservation-events/) til å dokumentere forholdet mellom representasjonene, formålet med uttrekket, programvare og versjon, resultatet, eventuelle utelatelser og endrede filstier. Dersom bare deler av innholdet er hentet ut, ber vi om at dere avklarer med Nasjonalbiblioteket om uttrekket kan inngå som en representasjon av hele disketten.
+Diagrammet viser ikke innholdet i `schemas/`. Se [hvordan du klargjør uthentede filer for innlevering](/nb/docs/how-to/prepare-content/#legg-til-innholdsfilene).
 
-Følgende metadata brukes for diskbildet i alternativ A og for den første informasjonspakka i alternativ B.
+Følgende metadata beskriver diskbildet i alternativ A og i den første pakken i alternativ B.
 
 ```json
 {
@@ -233,7 +233,7 @@ Følgende metadata brukes for diskbildet i alternativ A og for den første infor
 
 ### B. Diskbilde og tre dokumenter som beskrives hver for seg
 
-Når arkivet identifiserer og forvalter dokumentene som selvstendige ressurser, avleveres de i hver sin SIP. Her viser vi bare filstiene til innholdsfilene i de fire primærrepresentasjonene. Hver pakke skal også inneholde de påkrevde METS-filene og mappene for metadata og skjemaer.
+Diskbildet og de tre dokumentene har hver sin SIP. Hver SIP har én primærrepresentasjon. Diagrammet viser bare filstiene til innholdsfilene. De påkrevde METS-filene og mappene for metadata og skjemaer er utelatt.
 
 {{< filetree/container >}}
   {{< filetree/folder name="diskett_001" >}}
@@ -305,13 +305,11 @@ Hvert dokument viser til det bevarte diskbildet. I `source` for diskbildet er de
 }
 ```
 
-I katalogen er de to andre filene beskrevet som manuskripter. Bruk verdiene nedenfor på samme måte som i eksempelet med brevet. Oppgi den samme identifikatoren for diskbildet i `source` for begge manuskriptene.
+De to andre dokumentene er katalogisert som manuskripter. Begge har samme identifikator for diskbildet i `source` som brevet.
 
 | Fil | Type | Identifikator for ressursen | Tittel | Beskrivelse av kilden |
 |---|---|---|---|---|
 | MANUS.WPD | Manuskript | `urn:example:manus_001` | Romanutkast | Opprinnelig filsti MANUS.WPD |
 | NOTATER.WPD | Manuskript | `urn:example:notater_001` | Arbeidsnotater | Opprinnelig filsti NOTATER.WPD |
-
-I begge alternativene bevares fire innholdsfiler fra én diskett. I A beskrives én ressurs med to representasjoner. I B beskrives fire ressurser med én representasjon hver.
 
 Se [felles krav til METS.xml](/nb/docs/reference/sip/1.1/mets/#nb-sip-11) for pakka og representasjonene.
