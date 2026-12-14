@@ -1,13 +1,14 @@
 ---
 title: Metadata Requirements
-weight: 3
+weight: 4
 aliases:
+  - /docs/reference/descriptive-metadata/
   - /docs/dps/api/submission/metadata/
   - /docs/dps/reference/descriptive-metadata/
 ---
 
 > [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/descriptive-metadata/).
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/descriptive-metadata/).
 
 In addition to requiring a metadata file within the Submission Information Packages (SIPs), the National Library of Norway also requires a set of metadata submitted via the submission API. 
 This ensures that a minimum level of metadata associated with the submitted representations is indexed and made searchable.
@@ -687,7 +688,7 @@ If you know the carrier was video but cannot identify the technology, use `Video
 - For visual documentation of an object, identify the documented object. Omit carriers used only for transport.
 - Use the actual carrier for a disk image. File characterization records ISO, IMG, BIN/CUE or other technical formats separately.
 
-See [classification and metadata examples](/docs/reference/sip/examples/).
+See [classification and metadata examples](/docs/reference/sip/1.1/examples/).
 
 **Examples:**
 

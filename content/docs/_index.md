@@ -53,6 +53,6 @@ Specifications and API reference:
 {{< cards >}}
   {{< card link="reference/api" title="Application Programming Interface" subtitle="Authentication, roles, and error handling" icon="code" >}}
   {{< card link="reference/sip" title="SIP specifications" subtitle="E-ARK package structure, METS.xml requirements, and examples" icon="archive" >}}
-  {{< card link="reference/descriptive-metadata" title="Metadata Requirements" subtitle="Dublin Core elements submitted with each package" icon="tag" >}}
+  {{< card link="reference/sip/1.1/descriptive-metadata" title="Metadata Requirements" subtitle="Dublin Core elements submitted with each package" icon="tag" >}}
   {{< card link="reference/preservation-events" title="Preservation events" subtitle="Event elements, agents, and event types" icon="collection" >}}
 {{< /cards >}}

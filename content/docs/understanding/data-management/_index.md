@@ -34,7 +34,7 @@ The submission workflow consists of the following steps:
 
 Create a submission → Register the files that make up the SIP → Upload the file contents → Finalize the submission to start processing in DPS.  
 
-A submission is accepted for preservation only if it complies with the [SIP structure requirements](/docs/reference/sip/structure-requirements/), the [METS.xml requirements](/docs/reference/sip/mets/), and the [API requirements](/docs/reference/api/#submissions). Submissions that do not meet these requirements are rejected.
+A submission is accepted for preservation only if it complies with the [SIP structure requirements](/docs/reference/sip/1.1/structure-requirements/), the [METS.xml requirements](/docs/reference/sip/1.1/mets/), and the [API requirements](/docs/reference/api/#submissions). Submissions that do not meet these requirements are rejected.
 
 ## How data is preserved in the DPS
 

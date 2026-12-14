@@ -23,9 +23,9 @@ The National Library uses a subset of the Library of Congress list of [event typ
 
 Events submitted through the API are stored in the preservation metadata database. This makes it possible to add new events throughout the lifetime of an object. Events submitted by the Producer are preserved in the same way as the events DPS records itself, so the complete history of an object is available in one place when it is retrieved.
 
-The SIP can also contain preservation metadata in other forms, such as documentation from digitisation. The [SIP specifications](/docs/reference/sip/structure-requirements/#metadata-placement-at-a-glance) shows where to place these files. Such files are preserved as part of the package, but they are not available as events through the API. Relevant events should be submitted through the API. If practical or technical constraints prevent this, it is still better to include the information in the SIP than to leave it out.
+The SIP can also contain preservation metadata in other forms, such as documentation from digitisation. The [SIP specifications](/docs/reference/sip/1.1/structure-requirements/#metadata-placement-at-a-glance) shows where to place these files. Such files are preserved as part of the package, but they are not available as events through the API. Relevant events should be submitted through the API. If practical or technical constraints prevent this, it is still better to include the information in the SIP than to leave it out.
 
-Provenance information can be recorded in the [Provenance](/docs/reference/descriptive-metadata/#provenance) field in the core metadata.
+Provenance information can be recorded in the [Provenance](/docs/reference/sip/1.1/descriptive-metadata/#provenance) field in the core metadata.
 
 ## What to document {#documenting-deliberately}
 

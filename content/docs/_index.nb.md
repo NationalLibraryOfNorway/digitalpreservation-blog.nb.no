@@ -61,6 +61,6 @@ Spesifikasjoner og API-referanse:
 {{< cards >}}
   {{< card link="reference/api" title="Programmeringsgrensesnitt (API)" subtitle="Autentisering, roller og feilhåndtering" icon="code" >}}
   {{< card link="reference/sip" title="SIP-spesifikasjoner" subtitle="E-ARK pakkestruktur, METS.xml-krav og eksempler" icon="archive" >}}
-  {{< card link="reference/descriptive-metadata" title="Krav til metadata" subtitle="Metadataelementer som leveres med hver pakke" icon="tag" >}}
+  {{< card link="reference/sip/1.1/descriptive-metadata" title="Krav til metadata" subtitle="Metadataelementer som leveres med hver pakke" icon="tag" >}}
   {{< card link="reference/preservation-events" title="PREMIS-eventer" subtitle="Event-elementer, agenter og eventtyper" icon="collection" >}}
 {{< /cards >}}

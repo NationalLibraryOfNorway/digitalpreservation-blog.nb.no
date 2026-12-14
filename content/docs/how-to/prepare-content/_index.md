@@ -15,7 +15,7 @@ To submit content to DPS, assemble it as a Submission Information Package (SIP).
 - **The content files**, preferably in one of the [preferred file formats](/policies/formats/).
 - **Descriptive metadata** for the content, for example an export of a catalogue record.
 - **An identifier for the package.** It is used as the name of the package's root folder.
-- **The [resource type](/docs/reference/descriptive-metadata/#type) and [digital origin](/docs/reference/descriptive-metadata/#digitalorigin)** of the resource. For digitized material, identify at least one [source](/docs/reference/descriptive-metadata/#source) and its medium.
+- **The [resource type](/docs/reference/sip/1.1/descriptive-metadata/#type) and [digital origin](/docs/reference/sip/1.1/descriptive-metadata/#digitalorigin)** of the resource. For digitized material, identify at least one [source](/docs/reference/sip/1.1/descriptive-metadata/#source) and its medium.
 - **The ID of your preservation agreement** with the National Library (`contractId`). The agreement must be in place before you submit. See [Preservation agreement](/docs/understanding/access-and-agreements/#preservation-agreement).
 
 ## Tools for E-ARK packages
@@ -31,11 +31,11 @@ The tools below can help you assemble and check a package as described in the st
 
 ### Decide the scope of the package
 
-A package describes exactly one intellectual entity ([NBSIPSTR1](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR1)). We recommend limiting a package to one particular digital exemplar, such as one scan of a photograph or one digitization of a book. A technical variant of the same exemplar, such as a derived access format, is a new representation in the same package, not a new package. See [New package or new representation?](/docs/understanding/information-packages/#new-package-or-new-representation)
+A package describes exactly one intellectual entity ([NBSIPSTR1](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR1)). We recommend limiting a package to one particular digital exemplar, such as one scan of a photograph or one digitization of a book. A technical variant of the same exemplar, such as a derived access format, is a new representation in the same package, not a new package. See [New package or new representation?](/docs/understanding/information-packages/#new-package-or-new-representation)
 
 ### Create the folder structure
 
-Create a root folder named after the package identifier, using only the letters `A–Z`, `a–z`, digits, `-` and `_`. The same identifier is used as `@OBJID` in the root `METS.xml` ([NBSIPSTR2](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR2)). Give it this structure:
+Create a root folder named after the package identifier, using only the letters `A–Z`, `a–z`, digits, `-` and `_`. The same identifier is used as `@OBJID` in the root `METS.xml` ([NBSIPSTR2](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR2)). Give it this structure:
 
 ```text
 <package identifier>/
@@ -50,25 +50,25 @@ Create a root folder named after the package identifier, using only the letters 
 └── schemas/
 ```
 
-The package may only contain folders that the requirements permit ([NBSIPSTR20](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR20)). The [anatomy of a package](/docs/understanding/information-packages/#what-a-package-contains) explains what each folder is for.
+The package may only contain folders that the requirements permit ([NBSIPSTR20](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR20)). The [anatomy of a package](/docs/understanding/information-packages/#what-a-package-contains) explains what each folder is for.
 
 ### Add the content files
 
-Put the content files in `representations/primary_YYYYMMDD/data/` ([NBSIPSTR11](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR11), [NBSIPSTR13](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR13)), where `YYYYMMDD` is the date the folder was created. If the package has more than one representation, give each additional representation its own folder, named with a meaningful name and the date, for example `processed_20251214` ([NBSIPSTR12](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR12)).
+Put the content files in `representations/primary_YYYYMMDD/data/` ([NBSIPSTR11](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR11), [NBSIPSTR13](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR13)), where `YYYYMMDD` is the date the folder was created. If the package has more than one representation, give each additional representation its own folder, named with a meaningful name and the date, for example `processed_20251214` ([NBSIPSTR12](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR12)).
 
 ### Add the metadata files
 
-Put at least one file with descriptive metadata in `metadata/descriptive/` ([NBSIPSTR9](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR9)). Add source, technical, and preservation metadata to the representation they belong to. [Metadata placement at a glance](/docs/reference/sip/structure-requirements/#metadata-placement-at-a-glance) shows where each kind goes.
+Put at least one file with descriptive metadata in `metadata/descriptive/` ([NBSIPSTR9](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR9)). Add source, technical, and preservation metadata to the representation they belong to. [Metadata placement at a glance](/docs/reference/sip/1.1/structure-requirements/#metadata-placement-at-a-glance) shows where each kind goes.
 
 Preservation events, such as digitization or validation, are better submitted through the API than as files. See [Add preservation events](/docs/how-to/add-preservation-events/).
 
 ### Add schemas and documentation
 
-Put all XML schemas for the structured metadata in the package in `schemas/` ([NBSIPSTR18](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR18)). If additional documentation is needed to make use of the content, add it in `documentation/` ([NBSIPSTR19](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR19)).
+Put all XML schemas for the structured metadata in the package in `schemas/` ([NBSIPSTR18](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR18)). If additional documentation is needed to make use of the content, add it in `documentation/` ([NBSIPSTR19](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR19)).
 
 ### Write the METS files
 
-Write a `METS.xml` in the root folder ([NBSIPSTR4](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) and one in each representation folder ([NBSIPSTR14](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). Use the [common NB-SIP-1.1 declarations](/docs/reference/sip/mets/#nb-sip-11) in every METS file. Set `OBJID` to the name of the folder containing that file.
+Write a `METS.xml` in the root folder ([NBSIPSTR4](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR4)) and one in each representation folder ([NBSIPSTR14](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR14)). Use the [common NB-SIP-1.1 declarations](/docs/reference/sip/1.1/mets/#nb-sip-11) in every METS file. Set `OBJID` to the name of the folder containing that file.
 
 ### Calculate checksums
 
@@ -94,4 +94,4 @@ java -jar dps-eark-generator-VERSION-jar-with-dependencies.jar validate \
 ## Next steps
 
 - [Submit content for preservation](/docs/how-to/submit-content/) through the API.
-- See the [examples](/docs/reference/sip/examples/) of complete packages for different media types.
+- See the [examples](/docs/reference/sip/1.1/examples/) of complete packages for different media types.

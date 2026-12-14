@@ -32,7 +32,7 @@ Data overføres til DPS som informasjonspakker (SIP-er) gjennom API-et. Før en 
 
 Avleveringsflyten er: opprett en avlevering → registrer filene som utgjør SIP-en → last opp filinnholdet → fullfør avleveringen for å starte behandling i DPS. 
 
-Filene bevares dersom de validerer mot [krav til SIP-struktur](/nb/docs/reference/sip/structure-requirements/), [krav til METS.xml](/nb/docs/reference/sip/mets/) og krav til [API-et](/nb/docs/reference/api/#innleveringer). Avleveringer som ikke oppfyller kravene vil bli avvist.
+Filene bevares dersom de validerer mot [krav til SIP-struktur](/nb/docs/reference/sip/1.1/structure-requirements/), [krav til METS.xml](/nb/docs/reference/sip/1.1/mets/) og krav til [API-et](/nb/docs/reference/api/#innleveringer). Avleveringer som ikke oppfyller kravene vil bli avvist.
 
 ## Hvordan data bevares i DPS
 

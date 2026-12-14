@@ -62,9 +62,9 @@ En slik kobling gjør det mulig å identifisere systemer som inneholder mer deta
 Det er et mål at kjernemetadataene på sikt skal kunne oppdateres etter avlevering.
 Dette vil gjøre det mulig å korrigere, supplere og berike metadataene over tid, uten at selve AIP-en eller det bevarte innholdet endres.
 
-Obligatoriske kjernemetadata omfatter `Type` fra et kontrollert vokabular (for eksempel `Bok`, `Film` eller `Bilde`), *Tittel* og minst én *Identifikator*.
+Obligatoriske kjernemetadata omfatter `Type` fra et kontrollert vokabular (for eksempel `Bok`, `Film` eller `Bilde`), *Tittel* og minst én *Identifikator*. I utkastet til NB-SIP-1.1 kreves også digitalt opphav for alle ressurser og kildeopplysninger for digitaliserte ressurser.
 I tillegg kan det registreres valgfrie metadata som: *opphavspersoner, bidragsytere, utgivere, datoer, språk, geografisk dekning, emner, beskrivelser* og *relasjoner*.
-Flere av disse feltene kan knyttes til autoritetsregistre. Se [Metadatakrav](/nb/docs/reference/descriptive-metadata/) for en fullstendig spesifikasjon.
+Flere av disse feltene kan knyttes til autoritetsregistre. Se [Metadatakrav](/nb/docs/reference/sip/1.1/descriptive-metadata/) for en fullstendig spesifikasjon.
 
 #### PREMIS-eventer
 PREMIS-eventer kan registreres som en del av avleveringen. Eventer brukes for å dokumentere bevaringsrelaterte aktiviteter utenfor DPS. Eksempler på slike eventer er overføring, opprettelse, digitalisering, validering eller virusskanning.
@@ -73,10 +73,10 @@ En event kan knyttes til informasjonspakken som helhet eller til én spesifikk f
 
 ### Som metadatafiler i informasjonspakker (SIP)
 
-Metadata kan også avleveres som filer direkte i informasjonspakken (SIP). Noen filer som inneholder metadata er påkrevede i SIP-en, se våre [krav til pakkestruktur](/nb/docs/reference/sip/structure-requirements/).
+Metadata kan også avleveres som filer direkte i informasjonspakken (SIP). Noen filer som inneholder metadata er påkrevede i SIP-en, se våre [krav til pakkestruktur](/nb/docs/reference/sip/1.1/structure-requirements/).
 
 #### METS.xml-filer
-METS-filene er obligatoriske både i pakkens rotmappe og i hver representasjonsmappe. DPS analyserer METS.xml-filene ved avlevering og henter ut informasjon som brukes til å berike informasjonspakken med metadata om innhold, struktur og filer. Se [krav til METS.xml](/nb/docs/reference/sip/mets/) for full spesifikasjon.
+METS-filene er obligatoriske både i pakkens rotmappe og i hver representasjonsmappe. DPS analyserer METS.xml-filene ved avlevering og henter ut informasjon som brukes til å berike informasjonspakken med metadata om innhold, struktur og filer. Se [krav til METS.xml](/nb/docs/reference/sip/1.1/mets/) for full spesifikasjon.
 
 
 #### Andre metadatafiler

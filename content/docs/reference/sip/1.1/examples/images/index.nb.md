@@ -1,18 +1,18 @@
 ---
-title: Images
+title: Bilder
 weight: 1
-draft: false
 aliases:
+  - /docs/reference/sip/examples/images/
   - /docs/dps/sip/examples/images/
   - /docs/dps/reference/sip/examples/images/
 ---
 
 > [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/examples/images/).
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/).
 
-Use the [common METS profile](/docs/reference/sip/mets/#nb-sip-11) in every representation. In the [submission metadata](/docs/reference/descriptive-metadata/), supply `type`, `digitalOrigin` and, for each source, `medium`. For a TIFF scan of a glass negative, use `Fotografi`, `Digitalisert` and `Fotografisk negativ`. A new digital photograph documenting the condition of the negative would instead be `Referansemateriale` with origin `Født digitalt`.
+Bruk [felles METS-profil](/nb/docs/reference/sip/1.1/mets/#nb-sip-11) i alle representasjonene. I [metadataene for innleveringen](/nb/docs/reference/sip/1.1/descriptive-metadata/) oppgir du `type`, `digitalOrigin` og én verdi i `medium` for hver kilde. For en TIFF-fil fra skanning av et glassnegativ bruker du `Fotografi`, `Digitalisert` og `Fotografisk negativ`. Et nytt digitalt fotografi som dokumenterer negativets tilstand, får typen `Referansemateriale` og opphavet `Født digitalt`.
 
-## Example SIP for images
+## Eksempel på SIP for bilder
 {{< filetree/container >}}
   {{< filetree/folder name="URN_bilde_1" >}}
     {{< filetree/folder name="metadata" state="closed" >}}
@@ -55,6 +55,8 @@ Use the [common METS profile](/docs/reference/sip/mets/#nb-sip-11) in every repr
   {{< /filetree/folder >}}
 {{< /filetree/container >}}
 
-## Example SIP for images
+## Eksempel på SIP for bilder
 
-{{< figure src="imagesip.nb.svg" caption="Red frames indicate MUST-requirements in the package structure" alt="Red frames indicate MUST-requirements in the package structure" >}}
+{{< figure src="imagesip.nb.svg" caption="Røde rammer gjenspeiler MÅ-krav i pakkestrukturen" alt="Røde rammer gjenspeiler MÅ-krav i pakkestrukturen" >}}
+
+---

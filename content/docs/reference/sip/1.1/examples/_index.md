@@ -2,14 +2,15 @@
 title: Examples
 weight: 5
 aliases:
+  - /docs/reference/sip/examples/
   - /docs/dps/sip/examples/
   - /docs/dps/reference/sip/examples/
 ---
 
 > [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/examples/).
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](/docs/reference/sip/1.0/).
 
-Each example uses the [common METS profile](/docs/reference/sip/mets/#nb-sip-11). Submit [resource type](/docs/reference/descriptive-metadata/#type), [digital origin](/docs/reference/descriptive-metadata/#digitalorigin) and [sources](/docs/reference/descriptive-metadata/#source) with the submission.
+Each example uses the [common METS profile](/docs/reference/sip/1.1/mets/#nb-sip-11). Submit [resource type](/docs/reference/sip/1.1/descriptive-metadata/#type), [digital origin](/docs/reference/sip/1.1/descriptive-metadata/#digitalorigin) and [sources](/docs/reference/sip/1.1/descriptive-metadata/#source) with the submission.
 
 {{< cards >}}
   {{< card link="images" title="Images" icon="document-text" >}} 
@@ -165,7 +166,7 @@ A restoration can use two distinct film reels and a separate soundtrack.
 
 ## Disk images in personal archives
 
-A floppy disk contains three WordPerfect files. Decide which objects need their own descriptions and identifiers. Follow the [package and representation guidance](/docs/understanding/information-packages/) and [NBSIPSTR1, NBSIPSTR11 and NBSIPSTR12](/docs/reference/sip/structure-requirements/). Dates in representation names indicate when the folders were created.
+A floppy disk contains three WordPerfect files. Decide which objects need their own descriptions and identifiers. Follow the [package and representation guidance](/docs/understanding/information-packages/) and [NBSIPSTR1, NBSIPSTR11 and NBSIPSTR12](/docs/reference/sip/1.1/structure-requirements/). Dates in representation names indicate when the folders were created.
 
 ### A. One disk image with extracted files
 
@@ -272,4 +273,4 @@ The catalogue identifies the other two files as manuscripts. Use these values in
 
 Both arrangements preserve four content files from one floppy. A describes one resource with two representations. B describes four resources with one representation each.
 
-See the [common METS declarations](/docs/reference/sip/mets/#nb-sip-11) for the package and its representations.
+See the [common METS declarations](/docs/reference/sip/1.1/mets/#nb-sip-11) for the package and its representations.

@@ -1,13 +1,14 @@
 ---
 title: Krav til metadata
-weight: 3
+weight: 4
 aliases:
+  - /docs/reference/descriptive-metadata/
   - /docs/dps/api/submission/metadata/
   - /docs/dps/reference/descriptive-metadata/
 ---
 
 > [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/descriptive-metadata/).
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/descriptive-metadata/).
 
 I tillegg til krav om avlevering av en metadatafil i informasjonspakkene (SIP), krever Nasjonalbiblioteket at et sett med metadata også leveres via submission-APIet. 
 Dette skal sikre at et minimum av metadata er knyttet til de avleverte representasjonene. 
@@ -688,7 +689,7 @@ Hvis det bare er kjent at kilden er en videobærer, brukes `Video`. Hvis vi vet 
 - Ved fotografering av en bærer for dokumentasjonsformål oppgis bæreren som kilde. Bærere som bare brukes til transport, utelates.
 - For diskbilder oppgis den opprinnelige bæreren. ISO, IMG, BIN/CUE og andre tekniske formater registreres separat ved filkarakterisering.
 
-Se [eksempler på klassifisering og metadata](/nb/docs/reference/sip/examples/).
+Se [eksempler på klassifisering og metadata](/nb/docs/reference/sip/1.1/examples/).
 
 **Eksempler:**
 

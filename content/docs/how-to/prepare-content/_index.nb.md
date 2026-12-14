@@ -15,7 +15,7 @@ Slik klargjør du en innleveringspakke (SIP) for DPS. Pakken må oppfylle både 
 - **Innholdsfilene**, helst i et av de [foretrukne filformatene](/nb/policies/formats/).
 - **Deskriptive metadata** for materialet, for eksempel en eksport av en katalogpost.
 - **En identifikator for pakken.** Den brukes som navn på pakkens rotmappe.
-- **[Ressurstype](/nb/docs/reference/descriptive-metadata/#type) og [digitalt opphav](/nb/docs/reference/descriptive-metadata/#digitalorigin)** for ressursen. For digitalisert materiale må du oppgi minst én [kilde](/nb/docs/reference/descriptive-metadata/#source) med kildemedium.
+- **[Ressurstype](/nb/docs/reference/sip/1.1/descriptive-metadata/#type) og [digitalt opphav](/nb/docs/reference/sip/1.1/descriptive-metadata/#digitalorigin)** for ressursen. For digitalisert materiale må du oppgi minst én [kilde](/nb/docs/reference/sip/1.1/descriptive-metadata/#source) med kildemedium.
 - **ID-en til bevaringsavtalen** med Nasjonalbiblioteket (`contractId`). Avtalen må være på plass før du leverer. Se [Bevaringsavtaler](/nb/docs/understanding/access-and-agreements/#bevaringsavtaler-submission-agreement).
 
 ## Verktøy for E-ARK-pakker
@@ -31,11 +31,11 @@ Verktøyene nedenfor kan hjelpe deg med å sette sammen og kontrollere pakken sl
 
 ### Avgjør pakkens omfang
 
-En pakke beskriver nøyaktig én intellektuell entitet ([NBSIPSTR1](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR1)). Vi anbefaler å avgrense en pakke til ett bestemt digitalt eksemplar, for eksempel én skanning av et fotografi eller én digitalisering av en bok. En teknisk variant av det samme eksemplaret, for eksempel et avledet visningsformat, er en ny representasjon i samme pakke, ikke en ny pakke. Se [Ny pakke eller ny representasjon?](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon)
+En pakke beskriver nøyaktig én intellektuell entitet ([NBSIPSTR1](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR1)). Vi anbefaler å avgrense en pakke til ett bestemt digitalt eksemplar, for eksempel én skanning av et fotografi eller én digitalisering av en bok. En teknisk variant av det samme eksemplaret, for eksempel et avledet visningsformat, er en ny representasjon i samme pakke, ikke en ny pakke. Se [Ny pakke eller ny representasjon?](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon)
 
 ### Lag mappestrukturen
 
-Lag en rotmappe med pakkens identifikator som navn, med bare bokstavene `A–Z`, `a–z`, sifre, `-` og `_`. Den samme identifikatoren brukes som `@OBJID` i rot-`METS.xml` ([NBSIPSTR2](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR2)). Gi den denne strukturen:
+Lag en rotmappe med pakkens identifikator som navn, med bare bokstavene `A–Z`, `a–z`, sifre, `-` og `_`. Den samme identifikatoren brukes som `@OBJID` i rot-`METS.xml` ([NBSIPSTR2](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR2)). Gi den denne strukturen:
 
 ```text
 <pakkeidentifikator>/
@@ -50,25 +50,25 @@ Lag en rotmappe med pakkens identifikator som navn, med bare bokstavene `A–Z`,
 └── schemas/
 ```
 
-Pakken kan bare inneholde mapper som kravene tillater ([NBSIPSTR20](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR20)). [Hva en pakke inneholder](/nb/docs/understanding/information-packages/#hva-en-pakke-inneholder) forklarer hva hver mappe er til.
+Pakken kan bare inneholde mapper som kravene tillater ([NBSIPSTR20](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR20)). [Hva en pakke inneholder](/nb/docs/understanding/information-packages/#hva-en-pakke-inneholder) forklarer hva hver mappe er til.
 
 ### Legg til innholdsfilene
 
-Legg innholdsfilene i `representations/primary_ÅÅÅÅMMDD/data/` ([NBSIPSTR11](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR11), [NBSIPSTR13](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR13)), der `ÅÅÅÅMMDD` er datoen mappen ble opprettet. Hvis pakken har mer enn én representasjon, får hver ekstra representasjon sin egen mappe, navngitt med et meningsfullt navn og datoen, for eksempel `processed_20251214` ([NBSIPSTR12](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR12)).
+Legg innholdsfilene i `representations/primary_ÅÅÅÅMMDD/data/` ([NBSIPSTR11](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR11), [NBSIPSTR13](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR13)), der `ÅÅÅÅMMDD` er datoen mappen ble opprettet. Hvis pakken har mer enn én representasjon, får hver ekstra representasjon sin egen mappe, navngitt med et meningsfullt navn og datoen, for eksempel `processed_20251214` ([NBSIPSTR12](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR12)).
 
 ### Legg til metadatafilene
 
-Legg minst én fil med deskriptive metadata i `metadata/descriptive/` ([NBSIPSTR9](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR9)). Legg kilde-, tekniske og bevaringsmetadata i representasjonen de hører til. [Plassering av metadata i korte trekk](/nb/docs/reference/sip/structure-requirements/#plassering-av-metadata-i-korte-trekk) viser hvor hver type skal ligge.
+Legg minst én fil med deskriptive metadata i `metadata/descriptive/` ([NBSIPSTR9](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR9)). Legg kilde-, tekniske og bevaringsmetadata i representasjonen de hører til. [Plassering av metadata i korte trekk](/nb/docs/reference/sip/1.1/structure-requirements/#plassering-av-metadata-i-korte-trekk) viser hvor hver type skal ligge.
 
 PREMIS-eventer, for eksempel digitalisering eller validering, leveres heller via API-et enn som filer. Se [Legge til PREMIS-eventer](/nb/docs/how-to/add-preservation-events/).
 
 ### Legg til skjemaer og dokumentasjon
 
-Legg alle XML-skjemaer for de strukturerte metadataene i pakken i `schemas/` ([NBSIPSTR18](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR18)). Hvis det trengs tilleggsdokumentasjon for å nyttiggjøre seg innholdet, legger du den i `documentation/` ([NBSIPSTR19](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR19)).
+Legg alle XML-skjemaer for de strukturerte metadataene i pakken i `schemas/` ([NBSIPSTR18](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR18)). Hvis det trengs tilleggsdokumentasjon for å nyttiggjøre seg innholdet, legger du den i `documentation/` ([NBSIPSTR19](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR19)).
 
 ### Skriv METS-filene
 
-Skriv en `METS.xml` i rotmappa ([NBSIPSTR4](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) og én i hver representasjonsmappe ([NBSIPSTR14](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). Bruk [de felles verdiene for NB-SIP-1.1](/nb/docs/reference/sip/mets/#nb-sip-11) i alle METS-filene. Sett `OBJID` til navnet på mappa som inneholder fila.
+Skriv en `METS.xml` i rotmappa ([NBSIPSTR4](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR4)) og én i hver representasjonsmappe ([NBSIPSTR14](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR14)). Bruk [de felles verdiene for NB-SIP-1.1](/nb/docs/reference/sip/1.1/mets/#nb-sip-11) i alle METS-filene. Sett `OBJID` til navnet på mappa som inneholder fila.
 
 ### Beregn sjekksummer
 
@@ -94,4 +94,4 @@ java -jar dps-eark-generator-VERSJON-jar-with-dependencies.jar validate \
 ## Neste steg
 
 - [Levere materiale til bevaring](/nb/docs/how-to/submit-content/) via API-et.
-- Se [eksemplene](/nb/docs/reference/sip/examples/) på komplette pakker for ulike medietyper.
+- Se [eksemplene](/nb/docs/reference/sip/1.1/examples/) på komplette pakker for ulike medietyper.

@@ -56,7 +56,7 @@ A Submission Information Package (SIP) has a fixed structure, based on the [E-AR
 - **`schemas/`** holds the XML schemas for the structured metadata in the package.
 - **`documentation/`** holds any additional documentation necessary to understand and/or make use of the content of the package.
 
-The exact requirements are listed in [Requirements for SIP structure](/docs/reference/sip/structure-requirements/) and [METS.xml requirements](/docs/reference/sip/mets/).
+The exact requirements are listed in [Requirements for SIP structure](/docs/reference/sip/1.1/structure-requirements/) and [METS.xml requirements](/docs/reference/sip/1.1/mets/).
 
 ## Kinds of metadata
 
@@ -76,7 +76,7 @@ A package contains four kinds of metadata, which describe different aspects of t
 > When the representation is derived from a source:
 > - **Source metadata:** metadata about the source object, physical or digital
 
-Where each kind of metadata is placed, and which METS element refers to it, is summarized in [Metadata placement at a glance](/docs/reference/sip/structure-requirements/#metadata-placement-at-a-glance).
+Where each kind of metadata is placed, and which METS element refers to it, is summarized in [Metadata placement at a glance](/docs/reference/sip/1.1/structure-requirements/#metadata-placement-at-a-glance).
 
 ## Representations
 The representation concept is defined in PREMIS:

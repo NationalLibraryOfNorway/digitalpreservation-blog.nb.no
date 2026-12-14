@@ -136,7 +136,7 @@ Endpoints for submitting content. For a step-by-step walkthrough, see [Submit co
 |------------|---------|----------|-------------|
 | `objectId` | string  | Yes      | The client's identifier for the submission object – typically an ID from the source system (e.g. a database ID or URN fragment). Links DPS events such as webhooks back to the object in your system. Must be unique per contract (the combination of `contractId` + `objectId` must be unique). Cannot be changed after the submission has been delivered to DPS. Must be 3–200 characters and may only contain `a-z`, `A-Z`, `0-9`, `-` and `_`. |
 | `priority` | integer | No       | Priority for processing in the queue. Valid values: `1` (highest) to `100` (lowest). Default is `50` (normal priority), which is what should be used in most cases. Values above `50` indicate lower priority and are used e.g. for re-archiving. |
-| `metadata` | object  | Yes      | Descriptive metadata about the content. See [Metadata Requirements](/docs/reference/descriptive-metadata/) for the available elements. |
+| `metadata` | object  | Yes      | Descriptive metadata about the content. See [Metadata Requirements](/docs/reference/sip/1.1/descriptive-metadata/) for the available elements. |
 
 #### NB-SIP-1.1
 
@@ -190,7 +190,7 @@ The following is an example request body for `POST /v1/contracts/{contractId}/su
 }
 ```
 
-See [metadata requirements](/docs/reference/descriptive-metadata/#type) and [examples](/docs/reference/sip/examples/).
+See [metadata requirements](/docs/reference/sip/1.1/descriptive-metadata/#type) and [examples](/docs/reference/sip/1.1/examples/).
 
 #### Register file
 

@@ -27,7 +27,7 @@ Package the content as a SIP, with an MD5 checksum for every file. See [Prepare 
 
 ### Create a submission
 
-A submission represents one information package. Create it with your identifier for the object (`objectId`) and the descriptive metadata. See [Metadata Requirements](/docs/reference/descriptive-metadata/) for the metadata elements.
+A submission represents one information package. Create it with your identifier for the object (`objectId`) and the descriptive metadata. See [Metadata Requirements](/docs/reference/sip/1.1/descriptive-metadata/) for the metadata elements.
 
 This example describes a newspaper scanned from paper. Supply its resource type, digital origin and source medium when creating the submission. The inventory number of the paper copy is unknown, so the source has no identifier. See [checks before upload](/docs/reference/api/#nb-sip-11).
 

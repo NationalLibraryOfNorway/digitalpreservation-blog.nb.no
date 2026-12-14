@@ -23,9 +23,9 @@ Nasjonalbibliotekets eventtyper er hentet fra Library of Congress sin liste over
 
 Eventer avlevert i API-et lagres i databasen for bevaringsmetadata. Det gjør det mulig å legge til nye eventer gjennom hele levetiden til et objekt. Eventer som produsenten leverer, bevares på lik linje med eventene DPS registrerer selv, slik at hele historikken til et objekt er samlet på ett sted når det hentes ut.
 
-SIP-en kan også inneholde bevaringsmetadata i andre former, for eksempel dokumentasjon fra digitalisering. [SIP-spesifikasjonene](/nb/docs/reference/sip/structure-requirements/#plassering-av-metadata-i-korte-trekk) viser hvor slike filer skal ligge. Slike filer bevares som en del av pakken, men de er ikke tilgjengelige som eventer gjennom API-et. Relevante eventer bør leveres via API-et. Hvis praktiske eller tekniske grunner gjør det umulig, er det likevel bedre å legge informasjonen i SIP-en enn å utelate den.
+SIP-en kan også inneholde bevaringsmetadata i andre former, for eksempel dokumentasjon fra digitalisering. [SIP-spesifikasjonene](/nb/docs/reference/sip/1.1/structure-requirements/#plassering-av-metadata-i-korte-trekk) viser hvor slike filer skal ligge. Slike filer bevares som en del av pakken, men de er ikke tilgjengelige som eventer gjennom API-et. Relevante eventer bør leveres via API-et. Hvis praktiske eller tekniske grunner gjør det umulig, er det likevel bedre å legge informasjonen i SIP-en enn å utelate den.
 
-Opplysninger om proveniens kan oppgis i feltet [Provenance](/nb/docs/reference/descriptive-metadata/#provenance) i kjernemetadataene.
+Opplysninger om proveniens kan oppgis i feltet [Provenance](/nb/docs/reference/sip/1.1/descriptive-metadata/#provenance) i kjernemetadataene.
 
 ## Hva bør dokumenteres
 

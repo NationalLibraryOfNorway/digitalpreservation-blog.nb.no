@@ -1,22 +1,22 @@
 ---
-title: Audio
+title: Lyd
 draft: false
 weight: 3
 aliases:
+  - /docs/reference/sip/examples/audio/
   - /docs/dps/sip/examples/audio/
   - /docs/dps/reference/sip/examples/audio/
 ---
 
 > [!IMPORTANT]
-> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/examples/audio/).
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/).
 
-Use the [common METS profile](/docs/reference/sip/mets/#nb-sip-11) in every representation. In the [submission metadata](/docs/reference/descriptive-metadata/), supply `type`, `digitalOrigin` and, for each source, `medium`. For a radio programme transferred from DAT, use `Radio`, `Digitalisert` and `Lydbånd`. Adding an access copy leaves the classification unchanged.
+Bruk [felles METS-profil](/nb/docs/reference/sip/1.1/mets/#nb-sip-11) i alle representasjonene. I [metadataene for innleveringen](/nb/docs/reference/sip/1.1/descriptive-metadata/) oppgir du `type`, `digitalOrigin` og én verdi i `medium` for hver kilde. For et radioprogram overført fra DAT bruker du `Radio`, `Digitalisert` og `Lydbånd`. En brukskopi i samme pakke endrer ikke klassifiseringen.
 
-## Example of audio SIP
+## Eksempel på SIP for lyd
 
 
-## Radio
-### Normal use-case
+## Radio med én representasjon
 ```
 no-nb_nrk_RAK202303190100
 ├── metadata
@@ -46,7 +46,7 @@ no-nb_nrk_RAK202303190100
     └── xlink.xsd
 ```
 
-### Option: access representation stored alongside primary representation
+## Radio med brukskopi i samme pakke
 ```
 no-nb_nrk_RAK202303190100
 ├── metadata
@@ -88,12 +88,11 @@ no-nb_nrk_RAK202303190100
 ```
 
 
+### Eksempel på SIP for lyd: 
 
-### Eksample of audio SIP:
+![Eksempel SIP lyd](eksempel_lydpakke.png)
 
-![Example SIP audio](eksempel_lydpakke.png)
-
-**Explanation of symbols:**
-- **Blue boxes:** Folders
-- **Yellow boxes:** Files
-- **Red borders:** Indicate elements subject to mandatory (MUST) requirements in the package structure. 
+**Forklaring av symboler:**
+- **Blå ruter:** Mapper
+- **Gule ruter:** Filer
+- **Røde rammer:** Viser elementer som er omfattet av MÅ-krav i pakkestrukturen.

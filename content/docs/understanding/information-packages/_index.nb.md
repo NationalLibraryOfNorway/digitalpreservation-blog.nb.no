@@ -56,7 +56,7 @@ En innleveringspakke (SIP) har en fast struktur, basert på [E-ARK-spesifikasjon
 - **`schemas/`** inneholder XML-skjemaene til de strukturerte metadataene i pakken.
 - **`documentation/`** inneholder eventuell tilleggsdokumentasjon som er nødvendig for å forstå og/eller nyttiggjøre seg av innholdet i pakken.
 
-De nøyaktige kravene er listet i [Krav til SIP-struktur](/nb/docs/reference/sip/structure-requirements/) og [Krav til METS.xml](/nb/docs/reference/sip/mets/).
+De nøyaktige kravene er listet i [Krav til SIP-struktur](/nb/docs/reference/sip/1.1/structure-requirements/) og [Krav til METS.xml](/nb/docs/reference/sip/1.1/mets/).
 
 ## Typer metadata
 
@@ -76,7 +76,7 @@ En pakke inneholder fire typer metadata, som beskriver ulike aspekter ved innhol
 > Når representasjonen er utledet fra en kilde:
 >  - **Kildemetadata:** metadata om kildeobjektet, fysisk eller digitalt
 
-Hvor hver type metadata plasseres, og hvilket METS-element som refererer til den, er oppsummert i [Plassering av metadata i korte trekk](/nb/docs/reference/sip/structure-requirements/#plassering-av-metadata-i-korte-trekk).
+Hvor hver type metadata plasseres, og hvilket METS-element som refererer til den, er oppsummert i [Plassering av metadata i korte trekk](/nb/docs/reference/sip/1.1/structure-requirements/#plassering-av-metadata-i-korte-trekk).
 
 ## Representasjoner
 

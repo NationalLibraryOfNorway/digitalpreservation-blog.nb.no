@@ -140,7 +140,7 @@ Endepunkter for innlevering av materiale. En trinnvis gjennomgang finnes under [
 |------------|---------|---------|-------------|
 | `objectId` | string  | Ja      | Klientens identifikator for innleveringsobjektet – vanligvis en ID fra kildesystemet (f.eks. en database-ID eller URN-fragment). Kobler DPS-hendelser som webhooks tilbake til objektet i ditt system. Må være unik per kontrakt (kombinasjonen `contractId` + `objectId` må være unik). Kan ikke endres etter at innleveringen er levert til DPS. Må være 3–200 tegn og kan bare inneholde `a-z`, `A-Z`, `0-9`, `-` og `_`. |
 | `priority` | integer | Nei     | Prioritet for behandling i køen. Gyldige verdier: `1` (høyest) til `100` (lavest). Standard er `50` (normal prioritet), og er det som vanligvis skal brukes. Verdier over `50` angir lavere prioritet og brukes f.eks. ved rearkivering. |
-| `metadata` | object  | Ja      | Beskrivende metadata om innholdet. Se [Krav til metadata](/nb/docs/reference/descriptive-metadata/) for tilgjengelige elementer. |
+| `metadata` | object  | Ja      | Beskrivende metadata om innholdet. Se [Krav til metadata](/nb/docs/reference/sip/1.1/descriptive-metadata/) for tilgjengelige elementer. |
 
 #### NB-SIP-1.1
 
@@ -194,7 +194,7 @@ Eksempel på en forespørsel til `POST /v1/contracts/{contractId}/submissions`. 
 }
 ```
 
-Se [krav til metadata](/nb/docs/reference/descriptive-metadata/#type) og [eksempler](/nb/docs/reference/sip/examples/).
+Se [krav til metadata](/nb/docs/reference/sip/1.1/descriptive-metadata/#type) og [eksempler](/nb/docs/reference/sip/1.1/examples/).
 
 #### Registrer fil
 

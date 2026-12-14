@@ -27,7 +27,7 @@ Pakk materialet som en SIP, med en MD5-sjekksum for hver fil. Se [Klargjøre mat
 
 ### Opprett en submission
 
-En submission representerer én informasjonspakke. Opprett den med din identifikator for objektet (`objectId`) og de deskriptive metadataene. Se [Krav til metadata](/nb/docs/reference/descriptive-metadata/) for metadataelementene.
+En submission representerer én informasjonspakke. Opprett den med din identifikator for objektet (`objectId`) og de deskriptive metadataene. Se [Krav til metadata](/nb/docs/reference/sip/1.1/descriptive-metadata/) for metadataelementene.
 
 Eksempelet gjelder en avis skannet fra papir. Oppgi ressurstype, digitalt opphav og kildemedium når du oppretter innleveringen. Inventarnummeret til papirutgaven er ukjent, så kildeidentifikatoren er utelatt. Se [kontroller før opplasting](/nb/docs/reference/api/#nb-sip-11).
 

@@ -2,14 +2,15 @@
 title: Eksempler
 weight: 5
 aliases:
+  - /docs/reference/sip/examples/
   - /docs/dps/sip/examples/
   - /docs/dps/reference/sip/examples/
 ---
 
 > [!IMPORTANT]
-> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/sip/examples/).
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](/nb/docs/reference/sip/1.0/).
 
-Alle eksemplene bruker [felles METS-profil](/nb/docs/reference/sip/mets/#nb-sip-11). Oppgi [ressurstype](/nb/docs/reference/descriptive-metadata/#type), [digitalt opphav](/nb/docs/reference/descriptive-metadata/#digitalorigin) og [kilder](/nb/docs/reference/descriptive-metadata/#source) når du oppretter innleveringen.
+Alle eksemplene bruker [felles METS-profil](/nb/docs/reference/sip/1.1/mets/#nb-sip-11). Oppgi [ressurstype](/nb/docs/reference/sip/1.1/descriptive-metadata/#type), [digitalt opphav](/nb/docs/reference/sip/1.1/descriptive-metadata/#digitalorigin) og [kilder](/nb/docs/reference/sip/1.1/descriptive-metadata/#source) når du oppretter innleveringen.
 
 {{< cards >}}
   {{< card link="images" title="Bilder" icon="document-text" >}}
@@ -165,7 +166,7 @@ Ved restaurering av en film kan kildene være to filmruller og et eget lydbånd.
 
 ## Diskbilder i personarkiv
 
-På en diskett ligger det tre WordPerfect-dokumenter. Hvilke objekter skal ha egen beskrivelse og identifikator? Se [pakke-, representasjons- og dataomfang](/nb/docs/understanding/information-packages/) og kravene [NBSIPSTR1, NBSIPSTR11 og NBSIPSTR12](/nb/docs/reference/sip/structure-requirements/). Datoen i navnet på representasjonsmappa angir når mappa ble opprettet.
+På en diskett ligger det tre WordPerfect-dokumenter. Hvilke objekter skal ha egen beskrivelse og identifikator? Se [pakke-, representasjons- og dataomfang](/nb/docs/understanding/information-packages/) og kravene [NBSIPSTR1, NBSIPSTR11 og NBSIPSTR12](/nb/docs/reference/sip/1.1/structure-requirements/). Datoen i navnet på representasjonsmappa angir når mappa ble opprettet.
 
 ### A. Diskbilde og uthentede filer i samme informasjonspakke
 
@@ -272,4 +273,4 @@ I katalogen er de to andre filene beskrevet som manuskripter. Bruk verdiene nede
 
 I begge alternativene bevares fire innholdsfiler fra én diskett. I A beskrives én ressurs med to representasjoner. I B beskrives fire ressurser med én representasjon hver.
 
-Se [felles krav til METS.xml](/nb/docs/reference/sip/mets/#nb-sip-11) for pakka og representasjonene.
+Se [felles krav til METS.xml](/nb/docs/reference/sip/1.1/mets/#nb-sip-11) for pakka og representasjonene.
