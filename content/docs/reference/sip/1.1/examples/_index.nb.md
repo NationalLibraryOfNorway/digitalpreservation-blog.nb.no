@@ -31,11 +31,11 @@ En tankestrek betyr at `source` er utelatt. Siste kolonne viser kildemediet, ogs
 | Musikk avlevert som filer | Musikk | Født digitalt | — |
 | Radioopptak overført fra DAT | Radio | Digitalisert | Lydbånd |
 | Fjernsynsopptak overført fra Digital Betacam | Fjernsyn | Digitalisert | Videobånd |
-| Spillefilm på DVD-Video avbildet som ISO | Film | Digitalisert | Videoplate |
+| Spillefilm på DVD-Video lagret som et diskbilde (ISO) | Film | Digitalisert | Videoplate |
 | Master produsert fra midlertidige skanninger av 35 mm film | Film | Digitalisert | Film |
 | Restaurering basert på bevarte filmskanninger | Film | Digitalisert | Digitalt objekt |
 | Restaurering basert på en bevart film som er født digitalt | Film | Født digitalt | Digitalt objekt |
-| CD-ROM avbildet som ISO eller BIN/CUE | Diskbilde | Født digitalt | Optisk dataplate |
+| CD-ROM lagret som et diskbilde (ISO eller BIN/CUE) | Diskbilde | Født digitalt | Optisk dataplate |
 | Bitvis kopi av en harddisk fra et personarkiv | Diskbilde | Født digitalt | Harddisk |
 | Minnepinne bevart som diskbilde | Diskbilde | Født digitalt | Flashminne |
 | Digitalt skapt database hentet ut fra databånd | Database | Født digitalt | Databånd |

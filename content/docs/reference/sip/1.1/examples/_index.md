@@ -31,11 +31,11 @@ A dash indicates that Source is omitted. Values in the last column refer to sour
 | Music delivered as files | Musikk | Født digitalt | — |
 | Radio transferred from DAT | Radio | Digitalisert | Lydbånd |
 | Television transferred from Digital Betacam | Fjernsyn | Digitalisert | Videobånd |
-| Feature film on DVD-Video captured as ISO | Film | Digitalisert | Videoplate |
+| Feature film on DVD-Video saved as a disk image (ISO) | Film | Digitalisert | Videoplate |
 | Master made from temporary 35 mm scans | Film | Digitalisert | Film |
 | Restoration from preserved film scans | Film | Digitalisert | Digitalt objekt |
 | Restoration from a preserved born-digital film | Film | Født digitalt | Digitalt objekt |
-| CD-ROM imaged as ISO or BIN/CUE | Diskbilde | Født digitalt | Optisk dataplate |
+| CD-ROM saved as a disk image (ISO or BIN/CUE) | Diskbilde | Født digitalt | Optisk dataplate |
 | Forensic image of a personal hard drive | Diskbilde | Født digitalt | Harddisk |
 | USB flash drive preserved as an image | Diskbilde | Født digitalt | Flashminne |
 | Born-digital database recovered from data tape | Database | Født digitalt | Databånd |
