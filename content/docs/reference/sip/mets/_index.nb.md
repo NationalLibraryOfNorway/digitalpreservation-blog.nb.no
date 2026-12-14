@@ -7,6 +7,9 @@ aliases:
   - /docs/dps/reference/sip/mets/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/sip/mets/).
+
 METS.xml er et XML-dokument som følger [METS-standarden](https://www.loc.gov/standards/mets/) (Metadata Encoding and Transmission Standard). Den brukes til å samle og strukturere metadata for et digitalt objekt i én fil. Filen fungerer som et kontroll- og koblingsdokument som gjør det mulig for systemer å forstå, validere og utveksle komplekse digitale objekter på en standardisert måte. 
 
 METS.xml beskriver:
@@ -28,28 +31,42 @@ METS-dokumentets rotelement (`mets`) beskriver overordnet informasjonen som lagr
 | **NBSIP1** | **Pakkeidentifikator**<br>`mets/@OBJID`<br><br>Attributten `mets/@OBJID` er obligatorisk, verdien er en strengidentifikator for METS-fila. I METS-fila i pakkas rotmappe **MÅ** denne identifikatoren være det samme som navnet på pakkas rotmappe (se [NBSIPSTR2](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR2) for formatering). I METS-fil på de individuelle representasjonene **MÅ** denne identifikatoren være det samme som navnet på den relevante representasjonsmappa (se [NBSIPSTR11](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR11) og [NBSIPSTR12](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR12) for formatering). <br><br>Dette er en strengere, SIP-spesifikk variant av [CSIP1](https://earkcsip.dilcis.eu/#CSIP1) | **MÅ**   | **1..1**         |
 | **NBSIP2** | **Pakkenavn**<br>`mets/@LABEL`<br><br>En kort tekst som oppgir tittelen eller beskrivelsen av innholdet i informasjonspakka. `mets/@LABEL` **BØR** være det samme som "title" i API-kall (se [krav til metadata](/nb/docs/reference/descriptive-metadata/)).<br><br>Dette er en strengere variant av [SIP1](https://earksip.dilcis.eu/#SIP1)                                                                                                                                                                                                                                                                                                                                                                                                                                     | **BØR**  | **1..1**         |
 
-> [!IMPORTANT]
-> I tillegg til disse kravene til rotelementene i METS, er det også et par **mediespesifikke** krav som må følges. 
-> Disse kan finnes på undersidene til denne sida.
+### NB-SIP-1.1
 
-**Eksempel:**
+Kravene nedenfor gjelder rotelementet i alle METS.xml-filer i en informasjonspakke som følger NB-SIP-1.1. De erstatter de mediespesifikke kravene til innholdskategori og innholdsinformasjonstype for lyd, bilder, levende bilder, tekst, datasett og nettarkiv.
 
+| Attributt på `mets:mets` | Verdi | Krav | Kardinalitet | Krav i E-ARK |
+|---|---|---|---|---|
+| `TYPE` | `OTHER` | MÅ | 1..1 | CSIP2 |
+| `csip:OTHERTYPE` | `OTHER` | MÅ | 1..1 | CSIP3 |
+| `csip:CONTENTINFORMATIONTYPE` | `OTHER` | MÅ | 1..1 | CSIP4 |
+| `csip:OTHERCONTENTINFORMATIONTYPE` | `NB-SIP-1.1` | MÅ | 1..1 | CSIP5 |
+
+I `PROFILE` oppgis fortsatt URI-en til SIP-profilen i E-ARK. Identifikatoren for Nasjonalbibliotekets spesifikasjon oppgis i `csip:OTHERCONTENTINFORMATIONTYPE`. Eksempelet viser bare rotelementet.
 
 ```xml
-<mets xmlns="http://www.loc.gov/METS/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xmlns:sip="https://DILCIS.eu/XML/METS/SIPExtensionMETS"
-  xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
-  xmlns:xlink="http://www.w3.org/1999/xlink" OBJID="no-nb_radio_NRKP2_199204081200"
-  LABEL="no-nb_radio_NRKP2_199204081200" TYPE="Audio – On Tangible Medium (digital or analog)"
-  csip:CONTENTINFORMATIONTYPE="OTHER"
-  csip:OTHERCONTENTINFORMATIONTYPE="NB-METS-AUDIO-PROFILE-1.0"
-  PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml"
-  xsi:schemaLocation="http://www.loc.gov/METS/ schemas/mets1_12.xsd http://www.w3.org/1999/xlink schemas/xlink.xsd https://dilcis.eu/XML/METS/CSIPExtensionMETS schemas/DILCISExtensionMETS.xsd https://dilcis.eu/XML/METS/SIPExtensionMETS schemas/DILCISExtensionSIPMETS.xsd"
-  />
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
+           OBJID="diskett_001"
+           LABEL="Diskett 001"
+           TYPE="OTHER"
+           csip:OTHERTYPE="OTHER"
+           csip:CONTENTINFORMATIONTYPE="OTHER"
+           csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-1.1"
+           PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml">
+  <!-- Øvrig påkrevd innhold i METS-fila er utelatt. -->
+</mets:mets>
 ```
 
+Øvrige [krav til strukturen i en SIP](/nb/docs/reference/sip/structure-requirements/) gjelder fortsatt. Verdien i `OBJID` MÅ være lik navnet på mappa som METS-fila ligger i. METS-fila i rotmappa skal vise til representasjonene. Deskriptive metadatafiler skal ligge på pakkenivå. Kravet om disse filene gjelder også når metadata leveres via API-et. Se [CSIP2–6](https://earkcsip.dilcis.eu/#CSIP2) og [SIP-spesifikasjonen fra E-ARK](https://earksip.dilcis.eu/).
 
+I alternativ A i [eksempelet med diskbildet](/nb/docs/reference/sip/examples/#diskbilder-i-personarkiv) har de tre METS-filene ulike verdier i `OBJID`. Bruk `diskett_001` på pakkenivå, `primary_20270115` for diskbildet og `extracted_20270115` for de uthentede filene. Alle tre bruker de samme fire verdiene i tabellen ovenfor.
 
+DPS utleder medietypen fra [`metadata.type`](/nb/docs/reference/descriptive-metadata/#type) i innleveringen. Profilen angis i rotelementet i METS.
+
+### Profiler for versjon 1.0
+
+[Lyd](/nb/docs/reference/sip/mets/audio/) · [Bilder](/nb/docs/reference/sip/mets/images/) · [Levende bilder](/nb/docs/reference/sip/mets/moving-images/) · [Tekst](/nb/docs/reference/sip/mets/text/) · [Datasett](/nb/docs/reference/sip/mets/datasets/) · [Nettarkiv](/nb/docs/reference/sip/mets/webarchive/)
 
 ## Bruk av METS header (`metsHdr`)
 

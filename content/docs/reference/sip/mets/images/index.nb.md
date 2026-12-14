@@ -6,6 +6,8 @@ aliases:
   - /docs/dps/reference/sip/mets/images/
 ---
 
+> [!NOTE]
+> **Versjon 1.0.** Disse kravene gjelder den mediespesifikke profilen. [Utkastet til NB-SIP-1.1](/nb/docs/reference/sip/mets/#nb-sip-11) bruker én felles profil for alle medietyper. Behold de opprinnelige METS-verdiene i eksisterende pakker.
 
 ## Krav til METS.xml utover generelle SIP-krav
 Dette er en liste over krav til METS.xml for bildepakker som leveres til Nasjonalbiblioteket. Dette er krav utover det som er definert i [Krav til METS.xml](/nb/docs/reference/sip/mets/). <br><br>

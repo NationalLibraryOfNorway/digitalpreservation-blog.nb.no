@@ -6,6 +6,9 @@ aliases:
   - /docs/dps/reference/descriptive-metadata/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/descriptive-metadata/).
+
 I tillegg til krav om avlevering av en metadatafil i informasjonspakkene (SIP), krever Nasjonalbiblioteket at et sett med metadata også leveres via submission-APIet. 
 Dette skal sikre at et minimum av metadata er knyttet til de avleverte representasjonene. 
 Disse metadataene er i tillegg de eneste som vil blir indeksert og søkbare i bevaringsomgivelsene. 
@@ -25,6 +28,19 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 
 ## Metadataelementer
 
+Oppgi ett `metadata`-objekt per innlevering. Ressursen må fortsatt ha en tittel og minst én identifikator med `type` og `value`. Oppgi kildeidentifikatorer når de finnes. Skriv de norske verdiene slik de står i vokabularet. Se [validering ved innlevering](/nb/docs/reference/api/#nb-sip-11).
+
+| Metadataelement | Krav | Kardinalitet | Beskrivelse |
+|---|---|---|---|
+| `type` | MÅ | 1..1 | Ressurstype |
+| `digitalOrigin` | MÅ | 1..1 | `Født digitalt` eller `Digitalisert` |
+| `source` | MÅ for `Digitalisert` | 1..n | Liste over kildeobjekter |
+| `source` | BØR for `Født digitalt` når det finnes et kildeobjekt | 0..n | Liste over kildeobjekter |
+| `source[].medium` | MÅ | 1..1 per kildeobjekt | Kildemedium |
+| `source[].identifier` | BØR når identifikator er tilgjengelig | 0..n per kildeobjekt | Liste over identifikatorer med `type` og `value` |
+| `source[].description` | KAN | 0..1 per kildeobjekt | Kort beskrivelse i fritekst |
+| `source[].uri` | KAN | 0..1 per kildeobjekt | Lenke til mer informasjon om kildeobjektet |
+
 ### Type
 
 | Navn         | **Type**                                                                                                                        |
@@ -39,68 +55,90 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 > 
 
 
-**Retningslinjer for bruk:**
+DPS skal utlede medietypen fra `metadata.type`. Oppgi bare verdien i kolonnen Type. Forslaget beholder de 25 eksisterende ressurstypene og legger til `Fotografi`, `Podkast`, `Nettarkiv` og `Diskbilde`.
 
-Tillatte typer for å beskrive ressursen sortert på medietype: 
+Elementet `type` angir ressursens form eller sjanger. Nasjonalbiblioteket bruker et eget vokabular for tillatte typer. Hver ressurstype hører inn under én medietype. En bok som er skannet til TIFF, er fortsatt en `Bok` under Tekst. Ei TIFF-fil som inneholder ett bilde fra en filmskanning, kan inngå i en `Film` under Levende bilder.
 
+#### Tekst
 
-
-**Tekst:**
 | Type | Beskrivelse |
 |---|---|
-| `Bok` | Selvstendig, sammenhengende tekst publisert som én enhet. |
+| `Bok` | Selvstendig, sammenhengende tekst publisert som én enhet. Omfatter også e-bøker. |
 | `Avis` | Periodisk publikasjon med nyhets- og aktualitetsstoff. |
 | `Tidsskrift` | Periodisk publikasjon med faglig eller tematisk innhold. |
 | `Artikkel` | Selvstendig tekst publisert som del av en større publikasjon. |
-| `Småtrykk` | Kort trykksak uten periodisitet eller bokstruktur. |
+| `Småtrykk` | Kort trykksak uten periodisitet eller bokstruktur. Omfatter også tilsvarende materiale som er født digitalt. |
 | `Brev` | Individuell skriftlig kommunikasjon mellom avsender og mottaker. |
-| `Epost` | Elektronisk skriftlig kommunikasjon sendt via e-postsystem. |
-| `Manuskript` | Uferdig eller upublisert tekst ment for videre bearbeiding. |
-| `Musikkmanuskript` | Manuskript som primært består av musikalsk notasjon. |
-| `Noter` | Ferdig musikalsk notasjon beregnet for fremføring. |
+| `Epost` | Elektronisk skriftlig kommunikasjon sendt via e-postsystem. Brukes om enkeltmeldinger og samlinger av meldinger som bevares som én ressurs, med eventuelle vedlegg. |
+| `Manuskript` | Utkast eller ferdig manuskript. Omfatter også manuskriptet til et verk som senere er utgitt. |
+| `Musikkmanuskript` | Manuskript som primært består av musikalsk notasjon. Omfatter også ferdige håndskrevne partiturer. |
+| `Noter` | Musikalsk notasjon utgitt som noter eller partitur beregnet for framføring. |
 | `Programrapport` | Rapport som beskriver innhold eller gjennomføring av program. |
-| `Programstatistikk` | Statistisk materiale knyttet til programproduksjon eller -bruk. |
+| `Programstatistikk` | Dokument med statistisk materiale knyttet til programproduksjon eller -bruk. |
 
+Bruk `Programstatistikk` for en skannet rapport med programstatistikk. Avleveres datagrunnlaget for rapporten som et selvstendig datasett, brukes `Datasett`.
 
-**Bilder:**
-| Type 	| Beskrivelse 	|
-|---	|---	|
-| `Bilde` 	| Visuell fremstilling av et motiv, uten kartografisk eller tekstlig hovedfunksjon. 	|
-| `Kart` 	| Grafisk fremstilling av et geografisk område i målestokk.  	|
-| `Plakat` 	| Visuell fremstilling beregnet for oppslag og/eller annonsering. 	|
-| `Postkort` 	| En trykksak eller digital fremstilling med bilde, beregnet for kort melding og forsendelse. 	|
-| `Referansemateriale` 	| Visuelt materiale brukt som støtte eller dokumentasjon. 	|
+#### Bilder
 
-
-**Lyd:**
-| Type 	| Beskrivelse 	|
-|---	|---	|
-| `Lydbok` 	| Innlesning eller lydteknisk versjon av et litterært verk. 	|
-| `Musikk` 	| Lydopptak med primært musikalsk innhold. 	|
-| `Radio` 	| Lydinnhold produsert for radiosending eller -distribusjon. 	|
-| `Dokumentasjonslyd` 	| Autentiske lydopptak gjort for å bevare og dokumentere virkelige hendelser, fenomener, miljøer eller ytringer.	|
-
-
-
-**Levende bilder:**
-| Type 	| Beskrivelse 	|
-|---	|---	|
-| `Film` 	| Audiovisuelt verk produsert som selvstendig film. 	|
-| `Fjernsyn` 	| Audiovisuelt innhold produsert for fjernsynsdistribusjon. 	|
-
-
-**Datasett:**
 | Type | Beskrivelse |
 |---|---|
-| `Datasett` | Data kodet i en definert struktur, f.eks. datadumper og dataeksporter i formater som CSV, JSON, XML eller Parquet. |
-| `Database` | Et komplett sett av innholdet i en database, f.eks. databasedumper eller eksporter. |
+| `Bilde` | Visuell framstilling, for eksempel en tegning, illustrasjon eller et maleri, som ikke dekkes av en mer spesifikk type. |
+| `Fotografi` | Stillbilde framstilt ved en analog eller digital fotografisk prosess, der det er selve fotografiet som skal bevares. |
+| `Kart` | Grafisk framstilling av geografiske områder eller romlige forhold. |
+| `Plakat` | Visuell framstilling beregnet for oppslag, formidling eller annonsering. |
+| `Postkort` | Trykt eller digitalt postkort, vanligvis med bilde og plass til en kort melding. |
+| `Referansemateriale` | Visuelt materiale brukt som støtte eller dokumentasjon. |
 
+Hvilken type som skal brukes for et fotografi av et maleri, avhenger av hva som skal bevares. Bruk `Bilde` ved digitalisering av maleriet, `Fotografi` når fotografiet skal bevares som et selvstendig verk, og `Referansemateriale` når bildet dokumenterer maleriets tilstand. Et postkort med et fotografi registreres som `Postkort` når det er postkortet som skal bevares.
 
+#### Lyd
 
-**Merk:** I kravene til [METS.xml](/nb/docs/reference/sip/mets/) har vi et påkrevd attributt som heter Content category `@TYPE`. Content category angir medietype på overordnet nivå.
- 
+| Type | Beskrivelse |
+|---|---|
+| `Lydbok` | Innlesning eller lydteknisk versjon av et litterært verk. |
+| `Musikk` | Lydopptak med primært musikalsk innhold. |
+| `Radio` | Lydinnhold produsert for radiosending eller -distribusjon. Omfatter enkeltprogrammer, originale programproduksjoner og sammenhengende opptak av sendinger. |
+| `Dokumentasjonslyd` | Lydopptak som dokumenterer hendelser, personer, ytringer, fenomener eller miljøer. Brukes også for andre taleopptak og lydopptak der innholdet ikke er vurdert og en mer spesifikk type ikke kan angis. |
+| `Podkast` | Enkeltepisode eller serie produsert for distribusjon som podkast. |
 
-  
+Når vi vet at et program opprinnelig er produsert for radio, brukes `Radio` også når programmet senere distribueres som podkast.
+
+#### Levende bilder
+
+| Type | Beskrivelse |
+|---|---|
+| `Film` | Spillefilm, kortfilm, dokumentarfilm, amatørfilm og annet materiale med levende bilder. Brukes også når innholdet ikke er vurdert og en mer spesifikk type ikke kan angis. |
+| `Fjernsyn` | Audiovisuelt innhold produsert for fjernsynsdistribusjon. Omfatter enkeltprogrammer, originale programproduksjoner og sammenhengende opptak av sendinger. |
+
+En enkeltvideo fra nettet hører under Levende bilder også når kommentarer og undertekster følger med. Bruk `Fjernsyn` for kjente fjernsynsproduksjoner og `Film` når det ikke finnes en mer spesifikk type. Ved innhøsting der også nettsidene rundt videoen skal bevares som del av nettkonteksten, brukes `Nettarkiv`.
+
+#### Strukturerte data
+
+| Type | Beskrivelse |
+|---|---|
+| `Datasett` | Systematisk organisert samling av data for bearbeiding, utveksling, analyse eller gjenfinning. Omfatter strukturerte og semistrukturerte data. |
+| `Database` | Det samlede innholdet i en database som skal bevares som en helhet, med struktur og relasjoner der det er relevant. |
+
+Et uttrekk fra en katalog som skal bevares som et selvstendig forskningsdatasett, registreres som `Datasett`. Skal hele databasen bevares, brukes `Database`. Dette gjelder selv om begge leveres som CSV-filer. Et forskningskorpus kan defineres ved hjelp av utvalgskriterier, annotasjoner og varige identifikatorer som viser til ressurser som bevares hver for seg.
+
+#### Nettarkiv
+
+| Type | Beskrivelse |
+|---|---|
+| `Nettarkiv` | Nettressurser som er høstet inn sammen med konteksten de inngår i på nettet. Omfatter blant annet domeneinnhøsting, selektiv innhøsting og innhøsting knyttet til temaer eller hendelser. |
+
+For en avis eller et datasett som er hentet enkeltvis fra et nettsted, brukes henholdsvis `Avis` og `Datasett`.
+
+#### Sammensatt digitalt materiale
+
+Medietypen omfatter materiale som bevares samlet fordi den opprinnelige organiseringen, sammenhengen eller relasjonene mellom delene har betydning. Innholdet kan være sammensatt eller ennå ikke vurdert.
+
+| Type | Beskrivelse |
+|---|---|
+| `Diskbilde` | Digital avbildning av den logiske eller fysiske strukturen og innholdet på en databærer, bevart som en selvstendig ressurs. |
+
+Når en CD-ROM skal bevares som en avbildning av bæreren, kan `Diskbilde` brukes. Når det er en utgitt bok som skal bevares og ISO-fila er den tekniske representasjonen av boka, brukes `Bok`.
+
 **Eksempel:**
 ```json
 {
@@ -598,23 +636,59 @@ Attributt `uri` brukes for å angi lenke til relatert ressurs (katalogpost, nett
 ```
 
 
+### digitalOrigin
+
+Du MÅ oppgi nøyaktig én verdi i `digitalOrigin` for hovedressursen. Nasjonalbiblioteket bruker feltet som en utvidelse av Dublin Core.
+
+| Verdi | Beskrivelse |
+|---|---|
+| Født digitalt | Ressursen er opprinnelig skapt digitalt. Omfatter også nye mastere produsert på grunnlag av materiale som er født digitalt. |
+| Digitalisert | Ressursen er framstilt ved digitalisering av fysisk materiale eller overføring av innhold fra en bærer beregnet på avspilling. Dette omfatter også digitale bærere som lyd-CD og DAT. Nye mastere produsert på grunnlag av digitalisert materiale beholder samme opphav. |
+
+Ved eksterne avleveringer av digitale ressurser legger vi til grunn at materialet er `Født digitalt` hvis det ikke foreligger andre opplysninger. Avleverer trenger ikke å undersøke produksjonshistorikk som ikke er dokumentert. Vet vi at materialet er skannet eksternt, brukes `Digitalisert` selv om den opprinnelige bæreren ikke kan identifiseres.
+
+**Retningslinjer for bruk**
+
+- Når en ressurs inneholder materiale med ulikt opphav, tas det utgangspunkt i hovedressursen og formålet med produksjonen. En restaurert, digitalisert film med nytt lydspor er fortsatt `Digitalisert`. En podkast som er født digitalt og inneholder arkivopptak, er fortsatt `Født digitalt`.
+- Ompakking, migrering, kopiering og rearkivering endrer ikke digitalt opphav. Det har heller ingen betydning om mellomfiler fra produksjonen tas vare på.
+- Filer som hentes ut fra en databærer, beholder sitt opprinnelige opphav. En harddisk som bare brukes til transport, har ingen betydning for klassifiseringen.
+- Et digitalt fotografi som dokumenterer en kassett, er født digitalt. En skannet kopi av et eksisterende papirfotografi er digitalisert.
+
 ### Source
 
-| Navn         | **Source** |
-|:-------------|:-----------|
-| Beskrivelse  | Det fysiske eller digitale objektet ressursen er utledet fra. Typiske bruksområder inkluderer: digitisert innhold fra analoge medier (for eksempel en videostrøm tatt opp fra et bånd), digital dokumentasjon av et fysisk objekt (for eksempel fotografier av en fysisk mediebærer og dens etiketter), og digitale objekter utledet fra andre digitale objekter. |
-| Krav         | BØR |
-| Kardinalitet | 0..n |
+For `Digitalisert` MÅ `source` inneholde minst ett kildeobjekt. For `Født digitalt` BØR du oppgi kilder når det er relevant. Hvert kildeobjekt MÅ ha én verdi i `medium`. Du KAN legge til en beskrivelse og en URI til en katalogpost.
 
-**Retningslinjer for bruk:**
+#### Kildemedium
 
-Dette elementet beskriver objektet eller objektene den beskrevne ressursen ble utledet fra. Det gir en søkbar, maskinlesbar kobling til kildeobjektet og er avgjørende for å spore opphavet til innhold som er digitalisert, migrert eller på andre måter utledet fra andre objekter.
+I `source` beskrives det fysiske eller digitale objektet som ressursen er utledet fra, eller som ressursen dokumenterer. I `medium` oppgis materialet eller bæreren til kildeobjektet. Nasjonalbiblioteket har utvidet bruken av [Medium i Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/medium/) til også å omfatte digitale kildeobjekter (`Digitalt objekt`) og tilfeller der kildemediet ikke er kjent (`Ukjent`).
 
-- `identifier` – (Påkrevd) Én eller flere identifikatorer for kildeobjektet, hver med `type` og `value` (samme struktur som toppnivåelementet `identifier`). Bruk dette for å registrere unike identifikatorer for kildeobjektene, for eksempel strekkoder, URN-er eller andre identifikatorer som er relevante for kilden.
-- `description` – (Valgfri) En kort fritekstnotis om kildeobjektet, for eksempel dets navn/tittel eller fysiske form.
-- `uri` – (Valgfri) En direkte lenke til en katalogpost eller annen ressurs med ytterligere informasjon om kildeobjektet.
+For en avis skannet fra mikrofilm og lagret som TIFF oppgis `Mikrofilm` i `medium`. Filformatet TIFF registreres separat ved filkarakterisering.
 
-Når den beskrevne ressursen er utledet fra **flere** kilder, listes hver kilde som et separat objekt i `source`-listen.
+Den mest spesifikke termen som kan angis ut fra tilgjengelige opplysninger, BØR brukes. Både overordnede og underordnede termer er gyldige. Det MÅ oppgis nøyaktig én verdi per kildeobjekt. DPS kan gruppere underordnede termer under den overordnede termen.
+
+| Overordnet term | Underordnede termer og eksempler |
+|---|---|
+| Lyd | `Lydbånd` for spolebånd, kassetter og DAT. `Lydplate` for vinyl, skjellakkplater, lyd-CD og MiniDisc. `Lydsylinder` for blant annet voksruller. |
+| Video | `Videobånd` for VHS, U-matic og Digital Betacam. `Videoplate` for DVD-Video, Blu-ray Video og LaserDisc. |
+| Film | Film i blant annet formatene 8, 16, 35 og 70 mm. |
+| Papir | Bøker, aviser, manuskripter, kart, plakater og noter på papir. Papirfotografier hører under Fotografisk materiale. |
+| Fotografisk materiale | `Fotografisk positivkopi` for blant annet papirfotografier. `Fotografisk negativ` for negativer på film eller glass. `Dias` for positive gjennomsiktsbilder. Bruk overordnet term for andre fotografiske prosesser. |
+| Mikroform | `Mikrofilm` og `Mikrofiche`. |
+| Databærer | `Diskett`, `Optisk dataplate` for CD-ROM og DVD-ROM, `Databånd`, `Harddisk` og `Flashminne` for blant annet minnekort og minnepinner. |
+| Digitalt objekt | Eksisterende digital ressurs som brukes i en ny produksjon, for eksempel en tidligere bevart skanning, master eller et diskbilde. |
+| Ukjent | MÅ bare brukes når det ikke er mulig å fastslå kildemediet. |
+
+Hvis det bare er kjent at kilden er en videobærer, brukes `Video`. Hvis vi vet at en avis er skannet, men ikke om den er skannet fra papir eller mikrofilm, brukes `Ukjent`. Dersom kildemediet er kjent og ingen av termene passer, ber vi om at dere tar kontakt med Nasjonalbiblioteket for å få lagt til en ny term. `Annet` er ikke en tillatt verdi.
+
+#### Identifisering av kildeobjekter
+
+- Før opp hvert kildeobjekt for seg, også når flere har samme kildemedium. Flere identifikatorer for samme objekt oppgis i samme `identifier`-liste.
+- Oppgi varig identifikator eller inventarnummer når det finnes. Vi anbefaler å etablere identifikatorer for kildeobjektene i nye produksjonslinjer. Utelat identifikatoren hvis den mangler. Ikke bruk fiktive verdier.
+- Se bort fra midlertidige filer i produksjonen. For en master produsert fra midlertidige filmskanninger oppgis filmen som kilde. For en ny master produsert fra en skanning som er bevart som en selvstendig ressurs, brukes `Digitalt objekt` og identifikatoren til skanningen.
+- Ved fotografering av en bærer for dokumentasjonsformål oppgis bæreren som kilde. Bærere som bare brukes til transport, utelates.
+- For diskbilder oppgis den opprinnelige bæreren. ISO, IMG, BIN/CUE og andre tekniske formater registreres separat ved filkarakterisering.
+
+Se [eksempler på klassifisering og metadata](/nb/docs/reference/sip/examples/).
 
 **Eksempler:**
 
@@ -624,6 +698,7 @@ Når den beskrevne ressursen er utledet fra **flere** kilder, listes hver kilde 
 {
   "source": [
     {
+      "medium": "Videobånd",
       "description": "Hjelp vi flyr, U-matic HB videobånd",
       "identifier": [
         {
@@ -643,6 +718,7 @@ Når den beskrevne ressursen er utledet fra **flere** kilder, listes hver kilde 
 {
   "source": [
     {
+      "medium": "Fotografisk negativ",
       "description": "Negativ 120, bilderute 7.",
       "identifier": [
         {
@@ -652,6 +728,7 @@ Når den beskrevne ressursen er utledet fra **flere** kilder, listes hver kilde 
       ]
     },
     {
+      "medium": "Fotografisk negativ",
       "description": "Negativ 120, bilderute 8.",
       "identifier": [
         {
@@ -792,160 +869,110 @@ Språkkode må angis (lang-attributt).
 
 ## Eksempel som inneholder alle metadataelementene
 
+Arkivet har skannet et papirfotografi fra et album. Bildet har en håndskrevet tekst på norsk. Ressursen har en egen URN i `metadata.identifier`. Inventarnummeret i `metadata.source[0].identifier` viser til papirfotografiet. Eksempelet bruker fiktive opplysninger.
+
 ```json
 {
-  "objectId": "av_6e8bc430-9c3a11d9",
+  "objectId": "foto_001",
   "priority": 50,
   "metadata": {
-    "type": "Bilde",
+    "type": "Fotografi",
+    "digitalOrigin": "Digitalisert",
     "identifier": [
       {
         "type": "URN",
-        "value": "URN:NBN:no-nb_digifoto_20220311_00191_NB_PE_VM_M_05_09_01_036"
-      },
-      {
-        "type": "bilde-id",
-        "value": "NB_PE_VM_M_05_09_01_036"
-      },
-      {
-        "type": "strekkode",
-        "value": "POEL00003975"
+        "value": "urn:example:foto_001"
       }
     ],
     "title": {
-      "value": "Ola og Kari på fisketur i Rondane",
-      "lang": "nor"
+      "value": "Fisketur i Rondane",
+      "lang": "nob"
     },
     "alternative": [
       {
-        "type": "originaltittel",
-        "value": "Ola and Kari on fishing trip in Rondane",
+        "type": "translated title",
+        "value": "Fishing in Rondane",
         "lang": "eng"
       }
     ],
     "creator": [
       {
-        "name": "Marek, Václav",
+        "name": "Nordmann, Kari",
         "type": "person",
-        "role": "fotograf",
-        "authority": {
-          "source": "Felles autoritetsregister (BARE)",
-          "code": "90362181",
-          "uri": "https://bibsys-almaprimo.hosted.exlibrisgroup.com/permalink/f/nelpa2/AUTREG90362181"
-        }
+        "role": "Photographer"
       }
     ],
     "contributor": [
       {
-        "role": "avbildet",
+        "name": "Nordmann, Ola",
         "type": "person",
-        "name": "Nordmann, Ola"
-      },
-      {
-        "role": "avbildet",
-        "type": "person",
-        "name": "Solberg, Erna",
-        "authority": {
-          "source": "Kulturnav",
-          "code": "e762d909-5cce-4d2b-892b-258272514fde",
-          "uri": "https://kulturnav.org/e762d909-5cce-4d2b-892b-258272514fde"
-        }
+        "role": "depicted"
       }
     ],
     "publisher": [
       {
-        "name": "Nasjonalbiblioteket",
-        "type": "korporasjon",
-        "authority": {
-          "source": "Felles autoritetsregister (BARE)",
-          "code": "90362181",
-          "uri": "https://bibsys-almaprimo.hosted.exlibrisgroup.com/permalink/f/nelpa2/AUTREG90362181"
-        }
+        "name": "Eksempelarkivet",
+        "type": "korporasjon"
       }
     ],
     "spatial": [
       {
-        "name": "Norge (NO);Innlandet;Stor-Elvdal;Rondane gjestegård",
-        "type": "Avbildet sted",
-        "authority": {
-          "source": "Kulturnav",
-          "code": "1031636c-0717-4d12-8895-fb88a7d4e952",
-          "uri": "http://kulturnav.org/1031636c-0717-4d12-8895-fb88a7d4e952"
-        },
-        "coordinateReferenceSystem": "EPSG:4326",
-        "latitude": 61.788453,
-        "longitude": 10.224725
-      },
-      {
-        "name": "Norge (NO);Innlandet;Lillehammer;Lillehammer"
+        "name": "Rondane",
+        "type": "Depicted location"
       }
     ],
     "date": [
       {
-        "type": "motivdato",
+        "type": "Content date",
         "value": "1938"
       },
       {
-        "type": "digitalisert",
-        "value": "2022-03-05T14:28:12+02:00"
-      },
-      {
-        "type": "publisert",
-        "value": "2022-03-12"
+        "type": "digitized",
+        "value": "2022-03-05"
       }
     ],
     "language": [
       {
-        "type": "undertekster",
-        "value": "nor"
+        "type": "written language",
+        "value": "nob"
       }
     ],
     "relation": [
       {
-        "title": "Norge på langs med Ola og Kari",
         "type": "isPartOf",
-        "id": "987654321",
-        "uri": "https://www.nb.no/items/eb57e3c314894b0120cf631104065e74?page",
-        "lang": "nor"
+        "title": "Fjellturer i Norge",
+        "lang": "nob",
+        "id": "album_001"
       }
     ],
     "source": [
       {
-        "description": "Negativ 120, rute 7.",
+        "medium": "Fotografisk positivkopi",
         "identifier": [
           {
             "type": "inventory number",
-            "value": "PHOTO_120_007"
+            "value": "FOTO-001"
           }
-        ]
+        ],
+        "description": "Papirfotografi med håndskrevet tekst",
+        "uri": "https://example.org/catalogue/FOTO-001"
       }
     ],
     "provenance": [
       {
-        "value": "Samlingen ble donert til Nasjonalbiblioteket av Václav Marek 1979-05-12",
-        "lang": "nor"
+        "value": "Fotografen ga albumet til Eksempelarkivet i 1979.",
+        "lang": "nob"
       }
     ],
     "subject": [
       {
-        "value": "rondane"
-      },
-      {
-        "value": "fisketur"
-      },
-      {
-        "value": "natur",
-        "authority": {
-          "source": "Kulturnav",
-          "code": "1031536c-0717-4d12-8895-fb88a7d4e952",
-          "uri": "http://kulturnav.org/1031636c-0717-4d32-8895-fb88a7d4e952"
-        }
+        "value": "fiske"
       }
     ],
     "description": [
       {
-        "value": "Bildet er en del av samlingen etter Václav Marek, der han fulgte Ola og Kari Nordmann Norge på langs. Václav Marek var en engelskmann som var interessert i Norge og norsk natur.",
-        "lang": "nor"
+        "value": "Ola fisker i Rondane. Sted og årstall er skrevet på bildet.",
+        "lang": "nob"
       }
     ]
   }

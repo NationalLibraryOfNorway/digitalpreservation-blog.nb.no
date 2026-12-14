@@ -6,6 +6,9 @@ aliases:
   - /docs/dps/how-to/submit-content/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/how-to/submit-content/).
+
 Denne veiledningen viser hvordan du leverer materiale til DPS via API-et: fra en ferdig innleveringspakke (SIP) til et bevart objekt. Feltnavn, begrensninger og statuskoder er listet i [referansen for innleveringer](/nb/docs/reference/api/#innleveringer).
 
 ## Før du starter
@@ -26,6 +29,8 @@ Pakk materialet som en SIP, med en MD5-sjekksum for hver fil. Se [Klargjøre mat
 
 En submission representerer én informasjonspakke. Opprett den med din identifikator for objektet (`objectId`) og de deskriptive metadataene. Se [Krav til metadata](/nb/docs/reference/descriptive-metadata/) for metadataelementene.
 
+Eksempelet gjelder en avis skannet fra papir. Oppgi ressurstype, digitalt opphav og kildemedium når du oppretter innleveringen. Inventarnummeret til papirutgaven er ukjent, så kildeidentifikatoren er utelatt. Se [kontroller før opplasting](/nb/docs/reference/api/#nb-sip-11).
+
 **Forespørsel**
 ```http
 POST /dps-submission/v1/contracts/1234/submissions HTTP/1.1
@@ -37,107 +42,21 @@ Authorization: Bearer eyJhbGciOxxxxxxx
   "objectId": "digavis_aabcc",
   "priority": 50,
   "metadata": {
-    "type": "Artikkel",
+    "type": "Avis",
+    "digitalOrigin": "Digitalisert",
     "identifier": [
       {
         "type": "URN",
-        "value": "URN:NBN:no-nb_plfut_00001"
+        "value": "urn:example:digavis_aabcc"
       }
     ],
     "title": {
-      "value": "My Book Title",
-      "lang": "eng"
+      "value": "Rana Blad, 15. februar 2025",
+      "lang": "nob"
     },
-    "alternative": [
+    "source": [
       {
-        "type": "Original title",
-        "value": "My Alternative Book Title",
-        "lang": "eng"
-      }
-    ],
-    "creator": [
-      {
-        "name": "Marek, Václav",
-        "type": "person",
-        "role": "Fotograf",
-        "authority": {
-          "source": "Example authority",
-          "code": "198097",
-          "uri": "https://example.com/198097"
-        }
-      }
-    ],
-    "contributor": [
-      {
-        "name": "Nordmann, Ola",
-        "type": "person",
-        "role": "Avbildet",
-        "authority": {
-          "source": "Example authority",
-          "code": "198097",
-          "uri": "https://example.com/198097"
-        }
-      }
-    ],
-    "publisher": [
-      {
-        "name": "Gyldendal",
-        "type": "korporasjon",
-        "authority": {
-          "source": "Example authority",
-          "code": "198097",
-          "uri": "https://example.com/198097"
-        }
-      }
-    ],
-    "spatial": [
-      {
-        "name": "Mo i Rana",
-        "type": "Place",
-        "authority": {
-          "source": "Example authority",
-          "code": "198097",
-          "uri": "https://example.com/198097"
-        },
-        "coordinateReferenceSystem": "EPSG:4326",
-        "latitude": 67.2968,
-        "longitude": 14.3974
-      }
-    ],
-    "date": [
-      {
-        "type": "created",
-        "value": "2023-10-27"
-      }
-    ],
-    "language": [
-      {
-        "type": "Subtitles",
-        "value": "swe"
-      }
-    ],
-    "relation": [
-      {
-        "title": "Chronicles of Narnia",
-        "lang": "eng",
-        "type": "isPartOf"
-      }
-    ],
-    "provenance": [
-      {
-        "value": "The collection was donated to the National Library by Václav Marek 1979-05-12",
-        "lang": "eng"
-      }
-    ],
-    "subject": [
-      {
-        "value": "Norge"
-      }
-    ],
-    "description": [
-      {
-        "lang": "nob",
-        "value": "Norge"
+        "medium": "Papir"
       }
     ]
   }

@@ -7,7 +7,8 @@ aliases:
   - /docs/dps/reference/sip/mets/webarchive/
 ---
 
-
+> [!NOTE]
+> **Version 1.0.** These rules apply to the media-specific profile. The [NB-SIP-1.1 draft](/docs/reference/sip/mets/#nb-sip-11) uses a common profile for all media. Keep the original METS declarations in existing packages.
 
 ## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for web archive packages delivered to the National Library of Norway.

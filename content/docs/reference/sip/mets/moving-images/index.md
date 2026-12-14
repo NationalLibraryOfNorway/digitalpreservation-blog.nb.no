@@ -7,6 +7,9 @@ aliases:
   - /docs/dps/reference/sip/mets/moving-images/
 ---
 
+> [!NOTE]
+> **Version 1.0.** These rules apply to the media-specific profile. The [NB-SIP-1.1 draft](/docs/reference/sip/mets/#nb-sip-11) uses a common profile for all media. Keep the original METS declarations in existing packages.
+
 ## Requirements for METS.xml beyond the general SIP requirements
 This is a list of requirements for the METS.xml file for moving image packages delivered to the National Library of Norway. These are additional requirements beyond what is defined in [METS.xml requirements](/docs/reference/sip/mets/). <br><br>
 

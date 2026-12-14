@@ -138,6 +138,60 @@ Endpoints for submitting content. For a step-by-step walkthrough, see [Submit co
 | `priority` | integer | No       | Priority for processing in the queue. Valid values: `1` (highest) to `100` (lowest). Default is `50` (normal priority), which is what should be used in most cases. Values above `50` indicate lower priority and are used e.g. for re-archiving. |
 | `metadata` | object  | Yes      | Descriptive metadata about the content. See [Metadata Requirements](/docs/reference/descriptive-metadata/) for the available elements. |
 
+#### NB-SIP-1.1
+
+> [!IMPORTANT]
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/api/).
+
+Under the proposal, DPS would check classification when you create the submission, before you upload files. Existing request checks would still apply.
+
+| Rule | Check |
+|---|---|
+| V1 | Require one supported resource type. |
+| V2 | Require one supported digital origin. |
+| V3 | For `Digitalisert`, require a non-empty source array. |
+| V4 | For `Født digitalt`, permit omission of Source. Validate any entries supplied. |
+| V5 | Require one supported `medium` value on every source. |
+| V6 | Require both type and value on every supplied source identifier. |
+
+There is no allowed-combinations table. Audio transferred from a film soundtrack and a born-digital photograph of a tape are both legitimate. Unusual combinations may warrant review. They do not by themselves invalidate a submission.
+
+The following is an example request body for `POST /v1/contracts/{contractId}/submissions`. Identifiers in these examples are illustrative.
+
+```json
+{
+  "objectId": "film_001",
+  "metadata": {
+    "type": "Film",
+    "identifier": [
+      {
+        "type": "URN",
+        "value": "urn:example:film_001"
+      }
+    ],
+    "title": {
+      "value": "Hjelp vi flyr",
+      "lang": "nob"
+    },
+    "digitalOrigin": "Digitalisert",
+    "source": [
+      {
+        "medium": "Videobånd",
+        "identifier": [
+          {
+            "type": "inventory number",
+            "value": "FVVB00000015"
+          }
+        ],
+        "description": "U-matic HB"
+      }
+    ]
+  }
+}
+```
+
+See [metadata requirements](/docs/reference/descriptive-metadata/#type) and [examples](/docs/reference/sip/examples/).
+
 #### Register file
 
 | Field        | Type    | Required | Description |

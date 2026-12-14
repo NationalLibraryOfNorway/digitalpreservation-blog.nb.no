@@ -5,6 +5,9 @@ aliases:
   - /docs/dps/how-to/prepare-content/
 ---
 
+> [!IMPORTANT]
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/how-to/prepare-content/).
+
 To submit content to DPS, assemble it as a Submission Information Package (SIP). The package must meet both the [E-ARK specifications](https://dilcis.eu/specifications) and the [National Library’s additional requirements](/docs/reference/sip/). See [Information packages](/docs/understanding/information-packages/) for an explanation of what a package contains.
 
 ## Before you start
@@ -12,7 +15,7 @@ To submit content to DPS, assemble it as a Submission Information Package (SIP).
 - **The content files**, preferably in one of the [preferred file formats](/policies/formats/).
 - **Descriptive metadata** for the content, for example an export of a catalogue record.
 - **An identifier for the package.** It is used as the name of the package's root folder.
-- **The media type** of the content: images, audio, moving images, text, web archive, or datasets. Each has its own [METS.xml requirements](/docs/reference/sip/mets/).
+- **The [resource type](/docs/reference/descriptive-metadata/#type) and [digital origin](/docs/reference/descriptive-metadata/#digitalorigin)** of the resource. For digitized material, identify at least one [source](/docs/reference/descriptive-metadata/#source) and its medium.
 - **The ID of your preservation agreement** with the National Library (`contractId`). The agreement must be in place before you submit. See [Preservation agreement](/docs/understanding/access-and-agreements/#preservation-agreement).
 
 ## Tools for E-ARK packages
@@ -65,7 +68,7 @@ Put all XML schemas for the structured metadata in the package in `schemas/` ([N
 
 ### Write the METS files
 
-Write a `METS.xml` in the root folder ([NBSIPSTR4](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) and one in each representation folder ([NBSIPSTR14](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). They must meet the [METS.xml requirements](/docs/reference/sip/mets/) and the additional requirements for your media type, which include the content category and the profile to declare.
+Write a `METS.xml` in the root folder ([NBSIPSTR4](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) and one in each representation folder ([NBSIPSTR14](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). Use the [common NB-SIP-1.1 declarations](/docs/reference/sip/mets/#nb-sip-11) in every METS file. Set `OBJID` to the name of the folder containing that file.
 
 ### Calculate checksums
 

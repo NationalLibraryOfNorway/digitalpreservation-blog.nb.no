@@ -142,6 +142,60 @@ Endepunkter for innlevering av materiale. En trinnvis gjennomgang finnes under [
 | `priority` | integer | Nei     | Prioritet for behandling i køen. Gyldige verdier: `1` (høyest) til `100` (lavest). Standard er `50` (normal prioritet), og er det som vanligvis skal brukes. Verdier over `50` angir lavere prioritet og brukes f.eks. ved rearkivering. |
 | `metadata` | object  | Ja      | Beskrivende metadata om innholdet. Se [Krav til metadata](/nb/docs/reference/descriptive-metadata/) for tilgjengelige elementer. |
 
+#### NB-SIP-1.1
+
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/api/).
+
+Forslaget innebærer at DPS kontrollerer klassifiseringen når du oppretter innleveringen, før du laster opp filene. Kontrollene kommer i tillegg til dagens validering av forespørselen.
+
+| Regel | Kontroll |
+|---|---|
+| V1 | Det MÅ oppgis én gyldig ressurstype. |
+| V2 | Det MÅ oppgis én gyldig verdi for digitalt opphav. |
+| V3 | For `Digitalisert` MÅ lista i `source` inneholde minst ett kildeobjekt. |
+| V4 | For `Født digitalt` KAN `source` utelates. Kildeobjekter som er oppgitt, valideres. |
+| V5 | Det MÅ oppgis én gyldig verdi i `medium` for hvert kildeobjekt. |
+| V6 | For hver kildeidentifikator som oppgis, MÅ både `type` og `value` være med. |
+
+Det er ingen egen liste over tillatte kombinasjoner. Lyd overført fra lydsporet på en film og et digitalt referansebilde av et lydbånd er begge gyldige eksempler. Uvanlige kombinasjoner kan undersøkes nærmere, men er i seg selv ingen grunn til å avvise en innlevering.
+
+Eksempel på en forespørsel til `POST /v1/contracts/{contractId}/submissions`. Identifikatorene i eksemplene er fiktive.
+
+```json
+{
+  "objectId": "film_001",
+  "metadata": {
+    "type": "Film",
+    "identifier": [
+      {
+        "type": "URN",
+        "value": "urn:example:film_001"
+      }
+    ],
+    "title": {
+      "value": "Hjelp vi flyr",
+      "lang": "nob"
+    },
+    "digitalOrigin": "Digitalisert",
+    "source": [
+      {
+        "medium": "Videobånd",
+        "identifier": [
+          {
+            "type": "inventory number",
+            "value": "FVVB00000015"
+          }
+        ],
+        "description": "U-matic HB"
+      }
+    ]
+  }
+}
+```
+
+Se [krav til metadata](/nb/docs/reference/descriptive-metadata/#type) og [eksempler](/nb/docs/reference/sip/examples/).
+
 #### Registrer fil
 
 | Felt         | Type    | Påkrevd | Beskrivelse |

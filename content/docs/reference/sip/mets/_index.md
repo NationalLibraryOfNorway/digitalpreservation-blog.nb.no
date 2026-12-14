@@ -8,6 +8,9 @@ aliases:
   - /docs/dps/reference/sip/mets/
 ---
 
+> [!IMPORTANT]
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/mets/).
+
 METS.xml is an XML document that conforms to the [METS standard](https://www.loc.gov/standards/mets/) (Metadata Encoding and Transmission Standard). It is used to collect and structure metadata for a digital object within a single file. The file functions as a control and linking document that enables systems to understand, validate, and exchange complex digital objects in a standardized manner. 
 
 METS.xml describes: 
@@ -30,27 +33,42 @@ The METS document’s root element (`mets`) describes the container for the info
 | **NBSIP1** | **Package Identifier**<br>`mets/@OBJID`<br><br>The `mets/@OBJID` attribute is mandatory, its value is a string identifier for the METS document. In the METS file located in the root folder of the package, this identifier **MUST** be identical to the name of the package’s root folder (see [NBSIPSTR2](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR2) for formatting). In the METS files within the individual representation folders, this identifier **MUST** be identical to the name of the respective representation folder (see [NBSIPSTR11](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR11) and [NBSIPSTR12](/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR12) for formatting). <br><br>This requirement is a stricter version of [CSIP1](https://earkcsip.dilcis.eu/#CSIP1) | **MUST**        | **1..1**        |
 | **NBSIP2** | **Package name**<br>`mets/@LABEL`<br><br>A short text that provides the title or a description of the content of the information package. The value of the `mets/@LABEL` **SHOULD** match the "title" field in the API call. (see [Metadata Requirements](/docs/reference/descriptive-metadata/)).<br><br>This requirement is a stricter version of [SIP1](https://earksip.dilcis.eu/#SIP1)                                                                                                                                                                                                                                                                                                                                                                                                                              | **SHOULD**      | **1..1**        |
 
-> [!IMPORTANT]
-> In addition to these requirements for the METS root element, there are a few **media specific requirements** that needs to be adhered to. 
-> These are found in the subpages below this page.
+### NB-SIP-1.1
 
-**Example:**
+The following values apply to the root element of **every** METS document in an NB-SIP-1.1 package, including each representation. They replace the media-specific category and content information type rules for audio, images, moving images, text, datasets and web archives.
+
+| Attribute on `mets:mets` | Value | Requirement | E-ARK rule |
+|---|---|---|---|
+| `TYPE` | `OTHER` | MUST, 1..1 | CSIP2 |
+| `csip:OTHERTYPE` | `OTHER` | MUST, 1..1 | CSIP3 |
+| `csip:CONTENTINFORMATIONTYPE` | `OTHER` | MUST, 1..1 | CSIP4 |
+| `csip:OTHERCONTENTINFORMATIONTYPE` | `NB-SIP-1.1` | MUST, 1..1 | CSIP5 |
+
+Keep the E-ARK SIP `PROFILE` URI. The NB identifier goes in `csip:OTHERCONTENTINFORMATIONTYPE`. This example shows only the root element.
 
 ```xml
-<mets xmlns="http://www.loc.gov/METS/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xmlns:sip="https://DILCIS.eu/XML/METS/SIPExtensionMETS"
-  xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
-  xmlns:xlink="http://www.w3.org/1999/xlink" OBJID="no-nb_radio_NRKP2_199204081200"
-  LABEL="no-nb_radio_NRKP2_199204081200" TYPE="Audio – On Tangible Medium (digital or analog)"
-  csip:CONTENTINFORMATIONTYPE="OTHER"
-  csip:OTHERCONTENTINFORMATIONTYPE="NB-METS-AUDIO-PROFILE-1.0"
-  PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml"
-  xsi:schemaLocation="http://www.loc.gov/METS/ schemas/mets1_12.xsd http://www.w3.org/1999/xlink schemas/xlink.xsd https://dilcis.eu/XML/METS/CSIPExtensionMETS schemas/DILCISExtensionMETS.xsd https://dilcis.eu/XML/METS/SIPExtensionMETS schemas/DILCISExtensionSIPMETS.xsd"
-  />
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS"
+           OBJID="diskett_001"
+           LABEL="Diskett 001"
+           TYPE="OTHER"
+           csip:OTHERTYPE="OTHER"
+           csip:CONTENTINFORMATIONTYPE="OTHER"
+           csip:OTHERCONTENTINFORMATIONTYPE="NB-SIP-1.1"
+           PROFILE="https://earksip.dilcis.eu/profile/E-ARK-SIP-v2-2-0.xml">
+  <!-- Other required METS content omitted. -->
+</mets:mets>
 ```
 
+The other [SIP structure requirements](/docs/reference/sip/structure-requirements/) still apply. In particular, use the relevant folder name as `OBJID`, reference representations from the root METS and include descriptive metadata files at package level. API metadata does not replace those files. See [CSIP2–6](https://earkcsip.dilcis.eu/#CSIP2) and the [E-ARK SIP specification](https://earksip.dilcis.eu/).
 
+In scenario A of the [disk image example](/docs/reference/sip/examples/#disk-images-in-personal-archives), the three METS files have different `OBJID` values. Use `diskett_001` at package level, `primary_20270115` for the disk image and `extracted_20270115` for the extracted files. All three use the same four values above.
 
+DPS derives the media group from [`metadata.type`](/docs/reference/descriptive-metadata/#type) in the submission. The four attributes above are the same for every media group.
+
+### Version 1.0 profiles
+
+[Audio](/docs/reference/sip/mets/audio/) · [Images](/docs/reference/sip/mets/images/) · [Moving images](/docs/reference/sip/mets/moving-images/) · [Text](/docs/reference/sip/mets/text/) · [Datasets](/docs/reference/sip/mets/datasets/) · [Web archives](/docs/reference/sip/mets/webarchive/)
 
 ## Use of the METS header (`metsHdr`)
 

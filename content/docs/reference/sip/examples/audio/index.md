@@ -7,6 +7,11 @@ aliases:
   - /docs/dps/reference/sip/examples/audio/
 ---
 
+> [!IMPORTANT]
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/examples/audio/).
+
+Use the [common METS profile](/docs/reference/sip/mets/#nb-sip-11) in every representation. In the [submission metadata](/docs/reference/descriptive-metadata/), supply `type`, `digitalOrigin` and, for each source, `medium`. For a radio programme transferred from DAT, use `Radio`, `Digitalisert` and `Lydbånd`. Adding an access copy leaves the classification unchanged.
+
 ## Example of audio SIP
 
 
@@ -21,11 +26,11 @@ no-nb_nrk_RAK202303190100
 │       └── MODS.xml
 ├── METS.xml
 ├── representations
-│   └── primary-001
+│   └── primary_20230319
 │       ├── data
 │       │   └── nrk_RAK202303190100_BWFWAV_48s24.wav
 │       ├── metadata
-│       │   ├── other
+│       │   ├── technical
 │       │   │   └── Mediainfo
 │       │   │       ├── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.json
 │       │   │       └── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.xml
@@ -51,24 +56,24 @@ no-nb_nrk_RAK202303190100
 │       └── MODS.xml
 ├── METS.xml
 ├── representations
-│   ├── primary-001
+│   ├── primary_20230319
 │   │   ├── data
 │   │   │   └── nrk_RAK202303190100_BWFWAV_48s24.wav
 │   │   ├── metadata
-│   │   │   ├── other
+│   │   │   ├── technical
 │   │   │   │   └── Mediainfo
 │   │   │   │       ├── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.json
 │   │   │   │       └── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.xml
 │   │   │   └── preservation
 │   │   │       └── events.jsonl
 │   │   └── METS.xml
-│   └── access-001
+│   └── access_20230319
 │       ├── data
 │       │   └── nrk_RAK202303190100__MPEG2L3_40_16m16.mp3
 │       ├── metadata
 │       │   ├── preservation 
 │       │   │   └── events.jsonl
-│       │   ├── other
+│       │   ├── technical
 │       │   │   └── Mediainfo
 │       │   │       ├── MEDIAINFO_nrk_RAK202303190100_MPEG2L3_40_16m16.mp3.json
 │       │   │       └── MEDIAINFO_nrk_RAK202303190100_MPEG2L3_40_16m16.mp3.xml

@@ -5,6 +5,9 @@ aliases:
   - /docs/dps/how-to/prepare-content/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/how-to/prepare-content/).
+
 Slik klargjør du en innleveringspakke (SIP) for DPS. Pakken må oppfylle både [E-ARK-spesifikasjonene](https://dilcis.eu/specifications) og [Nasjonalbibliotekets tilleggskrav](/nb/docs/reference/sip/). Se [Informasjonspakker](/nb/docs/understanding/information-packages/) for en forklaring på hva pakken inneholder.
 
 ## Før du starter
@@ -12,7 +15,7 @@ Slik klargjør du en innleveringspakke (SIP) for DPS. Pakken må oppfylle både 
 - **Innholdsfilene**, helst i et av de [foretrukne filformatene](/nb/policies/formats/).
 - **Deskriptive metadata** for materialet, for eksempel en eksport av en katalogpost.
 - **En identifikator for pakken.** Den brukes som navn på pakkens rotmappe.
-- **Medietypen** til materialet: bilder, lyd, levende bilder, tekst, nettarkiv eller datasett. Hver av dem har egne [krav til METS.xml](/nb/docs/reference/sip/mets/).
+- **[Ressurstype](/nb/docs/reference/descriptive-metadata/#type) og [digitalt opphav](/nb/docs/reference/descriptive-metadata/#digitalorigin)** for ressursen. For digitalisert materiale må du oppgi minst én [kilde](/nb/docs/reference/descriptive-metadata/#source) med kildemedium.
 - **ID-en til bevaringsavtalen** med Nasjonalbiblioteket (`contractId`). Avtalen må være på plass før du leverer. Se [Bevaringsavtaler](/nb/docs/understanding/access-and-agreements/#bevaringsavtaler-submission-agreement).
 
 ## Verktøy for E-ARK-pakker
@@ -65,7 +68,7 @@ Legg alle XML-skjemaer for de strukturerte metadataene i pakken i `schemas/` ([N
 
 ### Skriv METS-filene
 
-Skriv en `METS.xml` i rotmappa ([NBSIPSTR4](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) og én i hver representasjonsmappe ([NBSIPSTR14](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). De må oppfylle [kravene til METS.xml](/nb/docs/reference/sip/mets/) og tilleggskravene for medietypen din, som blant annet angir innholdskategori og hvilken profil som skal oppgis.
+Skriv en `METS.xml` i rotmappa ([NBSIPSTR4](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR4)) og én i hver representasjonsmappe ([NBSIPSTR14](/nb/docs/reference/sip/structure-requirements/#:~:text=NBSIPSTR14)). Bruk [de felles verdiene for NB-SIP-1.1](/nb/docs/reference/sip/mets/#nb-sip-11) i alle METS-filene. Sett `OBJID` til navnet på mappa som inneholder fila.
 
 ### Beregn sjekksummer
 

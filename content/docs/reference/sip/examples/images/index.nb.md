@@ -6,6 +6,11 @@ aliases:
   - /docs/dps/reference/sip/examples/images/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/sip/examples/images/).
+
+Bruk [felles METS-profil](/nb/docs/reference/sip/mets/#nb-sip-11) i alle representasjonene. I [metadataene for innleveringen](/nb/docs/reference/descriptive-metadata/) oppgir du `type`, `digitalOrigin` og én verdi i `medium` for hver kilde. For en TIFF-fil fra skanning av et glassnegativ bruker du `Fotografi`, `Digitalisert` og `Fotografisk negativ`. Et nytt digitalt fotografi som dokumenterer negativets tilstand, får typen `Referansemateriale` og opphavet `Født digitalt`.
+
 ## Eksempel på SIP for bilder
 {{< filetree/container >}}
   {{< filetree/folder name="URN_bilde_1" >}}

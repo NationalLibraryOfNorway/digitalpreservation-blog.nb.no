@@ -7,6 +7,11 @@ aliases:
   - /docs/dps/reference/sip/examples/images/
 ---
 
+> [!IMPORTANT]
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/examples/images/).
+
+Use the [common METS profile](/docs/reference/sip/mets/#nb-sip-11) in every representation. In the [submission metadata](/docs/reference/descriptive-metadata/), supply `type`, `digitalOrigin` and, for each source, `medium`. For a TIFF scan of a glass negative, use `Fotografi`, `Digitalisert` and `Fotografisk negativ`. A new digital photograph documenting the condition of the negative would instead be `Referansemateriale` with origin `Født digitalt`.
+
 ## Example SIP for images
 {{< filetree/container >}}
   {{< filetree/folder name="URN_bilde_1" >}}

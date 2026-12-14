@@ -7,10 +7,15 @@ aliases:
   - /docs/dps/reference/sip/examples/audio/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/sip/examples/audio/).
+
+Bruk [felles METS-profil](/nb/docs/reference/sip/mets/#nb-sip-11) i alle representasjonene. I [metadataene for innleveringen](/nb/docs/reference/descriptive-metadata/) oppgir du `type`, `digitalOrigin` og én verdi i `medium` for hver kilde. For et radioprogram overført fra DAT bruker du `Radio`, `Digitalisert` og `Lydbånd`. En brukskopi i samme pakke endrer ikke klassifiseringen.
+
 ## Eksempel på SIP for lyd
 
 
-## Normal use-case
+## Radio med én representasjon
 ```
 no-nb_nrk_RAK202303190100
 ├── metadata
@@ -20,11 +25,11 @@ no-nb_nrk_RAK202303190100
 │       └── MODS.xml
 ├── METS.xml
 ├── representations
-│   └── primary-001
+│   └── primary_20230319
 │       ├── data
 │       │   └── nrk_RAK202303190100_BWFWAV_48s24.wav
 │       ├── metadata
-│       │   ├── other
+│       │   ├── technical
 │       │   │   └── Mediainfo
 │       │   │       ├── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.json
 │       │   │       └── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.xml
@@ -40,7 +45,7 @@ no-nb_nrk_RAK202303190100
     └── xlink.xsd
 ```
 
-### Option: access representation stored alongside primary representation
+## Radio med brukskopi i samme pakke
 ```
 no-nb_nrk_RAK202303190100
 ├── metadata
@@ -50,24 +55,24 @@ no-nb_nrk_RAK202303190100
 │       └── MODS.xml
 ├── METS.xml
 ├── representations
-│   ├── primary-001
+│   ├── primary_20230319
 │   │   ├── data
 │   │   │   └── nrk_RAK202303190100_BWFWAV_48s24.wav
 │   │   ├── metadata
-│   │   │   ├── other
+│   │   │   ├── technical
 │   │   │   │   └── Mediainfo
 │   │   │   │       ├── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.json
 │   │   │   │       └── MEDIAINFO_nrk_RAK202303190100_BWFWAV_48s24.wav.xml
 │   │   │   └── preservation
 │   │   │       └── events.jsonl
 │   │   └── METS.xml
-│   └── access-001
+│   └── access_20230319
 │       ├── data
 │       │   └── nrk_RAK202303190100__MPEG2L3_40_16m16.mp3
 │       ├── metadata
 │       │   ├── preservation 
 │       │   │   └── events.jsonl
-│       │   ├── other
+│       │   ├── technical
 │       │   │   └── Mediainfo
 │       │   │       ├── MEDIAINFO_nrk_RAK202303190100_MPEG2L3_40_16m16.mp3.json
 │       │   │       └── MEDIAINFO_nrk_RAK202303190100_MPEG2L3_40_16m16.mp3.xml

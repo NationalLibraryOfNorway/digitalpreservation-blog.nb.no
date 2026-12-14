@@ -10,6 +10,9 @@ aliases:
   - /docs/dps/reference/sip/structure-requirements/
 ---
 
+> [!IMPORTANT]
+> **NB-SIP-1.1 draft.** For submissions today, follow the [published requirements](https://digitalpreservation.no/docs/reference/sip/structure-requirements/).
+
 The package structure in E-ARK follows a standardized organization of folders and files within an information package. The folders are predefined, and each folder has a defined purpose regarding content and file placement. A standardized package and folder structure ensures that preservation materials can be understood, validated, exchanged, and preserved over time, regardless of system or vendor. 
 
 The structural requirements for SIPs in E-ARK are specified in CSIPSTR [(E-ARK (C)SIP specification (v2.2.0))](https://dilcis.eu/specifications/). The National Library has based its requirements on these specifications, but some of the requirements are more narrowly defined and represent stricter variants of the CSIP requirements. 
@@ -42,6 +45,12 @@ Any information package submitted to the National Library of Norway is required 
 | **NBSIPSTR18** | `root_folder/schemas`<br><br> The Information Package **MUST** have one subfolder at the root level named `schemas`, which **MUST** contain all XML schema documents for all structured metadata in the package. Schemas **MUST NOT** be placed in the representation folders. <br><br> This requirement is a stricter version of [CSIPSTR15](https://earkcsip.dilcis.eu/#CSIPSTR15). | **MUST** | **1..1** |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
 | **NBSIPSTR19** | `root_folder/documentation`<br><br> **If** there is additional documentation necessary to make use of the contents of a package, it is recommended to include it. Such additional documentation **SHOULD** be placed in a folder at the root level named `documentation`. Examples of documentation include manuals for the system from which the data objects were exported, installation guides, and system usage requirements (hardware and software requirements). This additional documentation SHOULD be in a [recommended file format](/policies/formats/), such as plain text (UTF-8) (e.g., XML, JSON, TXT) or PDF/A. <br><br> This requirement is a stricter version of [CSIPSTR16](https://earkcsip.dilcis.eu/#CSIPSTR16). | **SHOULD** | **0..1** |
 | **NBSIPSTR20** | The Information Package **MUST** only contain folders that are explicitly permitted by the NBSIPSTR requirements. <br><br> This requirement is a stricter version of [CSIPSTR14](https://earkcsip.dilcis.eu/#CSIPSTR14). | **MUST** | **0..1** |
+
+## Representations and sources
+
+Use the [same METS profile](/docs/reference/sip/mets/#nb-sip-11) in the root folder and each representation. Describe the resource once in the [submission metadata](/docs/reference/descriptive-metadata/). The `source` array describes the sources of the resource. NBSIPSTR17 covers files documenting the source of a particular representation. The API fields do not replace metadata files in the SIP.
+
+Under NBSIPSTR12 a complete extraction from a disk image can be an additional representation when both need preservation. If only part of the file system was recovered, consult the National Library before treating it as a representation of the whole disk. Use separate packages for independently described documents. See [disk images in personal archives](/docs/reference/sip/examples/#disk-images-in-personal-archives).
 
 ## Metadata placement at a glance
 

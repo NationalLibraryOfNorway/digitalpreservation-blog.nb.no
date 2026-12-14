@@ -9,6 +9,9 @@ aliases:
   - /docs/dps/reference/sip/structure-requirements/
 ---
 
+> [!IMPORTANT]
+> **Utkast til NB-SIP-1.1.** Ved innlevering gjelder fortsatt [de publiserte kravene](https://digitalpreservation.no/nb/docs/reference/sip/structure-requirements/).
+
 Pakkestrukturen i E-ARK følger en standardisert oppbygging av mapper og filer i en informasjonspakke. Mapper er forhåndsdefinerte. Hver mappe har et definert formål for innhold og plassering av filer. Standardisert pakke- og mappestruktur sikrer at bevaringsmaterialet kan forstås, valideres, utveksles og bevares over tid, uavhengig av system og leverandør. 
 
 Strukturkrav for SIP i E-ARK er spesifisert i CSIPSTR [(E-ARK (C)SIP specification (v2.2.0))](https://dilcis.eu/specifications/). Nasjonalbiblioteket har tatt utgangspunkt i disse, men noen av kravene er avgrenset og strengere varianter av CSIP-kravene.  
@@ -40,6 +43,12 @@ Enhver pakke som leveres til NB må validere både på samtlige CSIPSTR-krav og 
 | **NBSIPSTR18** | `rotmappe/schemas`<br><br>En SIP **MÅ** ha én undermappe i rotmappa om heter `schemas` som **MÅ** inneholde alle XML-skjemadokumenter for alle strukturerte metadata i pakken. Skjemaer **SKAL IKKE** legges i representasjonsmappene.   <br><br>Dette er en strengere, SIP-spesifikk variant av [CSIPSTR15](https://earkcsip.dilcis.eu/#CSIPSTR15). | **MÅ** | **1..1** |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
 | **NBSIPSTR19** | `rotmappe/documentation`<br><br>**Hvis** det finnes tilleggsdokumentasjon som er nødvendig for å nyttiggjøre seg av innholdet i en pakke, anbefales det å inkludere dette. Tilleggsdokumentasjon **BØR** plasseres i én mappe på rot som heter `documentation`. Eksempler på dokumentasjon kan være manualer for systemet dataobjektene er eksportert fra, installasjonsveiledning og krav til bruk av system (maskin- og programvarekrav). Slik tilleggsdokumentasjon **BØR** være på et [anbefalt filformat](/nb/policies/formats/), slik som ren tekst (UTF-8) (f.eks. XML, JSON, TXT) eller PDF/A.   <br><br>Dette er en strengere, SIP-spesifikk variant av [CSIPSTR16](https://earkcsip.dilcis.eu/#CSIPSTR16). | **BØR** | **0..1** |
 | **NBSIPSTR20** | En SIP **MÅ** kun inneholde mapper som er eksplisitt tillatt av NBSIPSTR-krav. <br><br>Dette er en strengere, SIP-spesifikk variant av [CSIPSTR14](https://earkcsip.dilcis.eu/#CSIPSTR14). | **MÅ** | **0..1** |
+
+## Representasjoner og kilder
+
+Bruk [samme METS-profil](/nb/docs/reference/sip/mets/#nb-sip-11) i rotmappa og i hver representasjon. Beskriv ressursen én gang i [metadataene for innleveringen](/nb/docs/reference/descriptive-metadata/). Lista i `source` beskriver kildene til ressursen. NBSIPSTR17 gjelder filer som dokumenterer kilden til en bestemt representasjon. Feltene i API-et erstatter ikke metadatafilene i pakka.
+
+Et fullstendig uttrekk fra et diskbilde kan inngå som en avledet representasjon etter NBSIPSTR12 når det er behov for å bevare begge. Hvis bare deler av filsystemet er hentet ut, må dere avklare med Nasjonalbiblioteket om uttrekket kan representere hele disken. Bruk egne pakker for dokumenter som beskrives hver for seg. Se [diskbilder i personarkiv](/nb/docs/reference/sip/examples/#diskbilder-i-personarkiv).
 
 ## Plassering av metadata i korte trekk
 
