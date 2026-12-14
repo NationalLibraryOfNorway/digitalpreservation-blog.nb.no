@@ -38,7 +38,7 @@ A born-digital resource can also have a physical source. A digital photograph do
 
 The role of a carrier can change. When the publisher uses a USB drive solely to transfer the e-book, the drive is omitted from the source information. If an archive preserves a disk image of the drive itself, the drive is the source of that image.
 
-## What changes when a new master is made?
+## Digital origin and sources after further processing
 
 A film archive scans a reel of 35 mm film and uses the scans to make a master. If the scans are temporary working files, the reel is the source of the master. If the archive preserves the scans as a separate resource and later uses them for a restoration, the preserved scans are the source of the restored master.
 

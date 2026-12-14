@@ -38,7 +38,7 @@ Også en ressurs som er født digitalt, kan ha en fysisk kilde. Et digitalt foto
 
 En bærer kan ha ulike roller. Når forlaget bare bruker minnepinnen til å overføre e-boka, oppgis den ikke som kilde. Hvis et arkiv bevarer et diskbilde av selve minnepinnen, er minnepinnen kilden til diskbildet.
 
-## Hva endrer seg når det lages en ny master?
+## Digitalt opphav og kilder ved videre bearbeiding
 
 Et filmarkiv skanner en rull med 35 mm film og bruker skanningene til å lage en master. Hvis skanningene er midlertidige arbeidsfiler, er filmrullen kilden til masteren. Hvis arkivet bevarer skanningene som en egen ressurs og senere bruker dem til å restaurere filmen, er de bevarte skanningene kilden til den restaurerte masteren.
 
