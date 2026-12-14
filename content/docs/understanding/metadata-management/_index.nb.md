@@ -55,7 +55,7 @@ Administrative metadata registreres når en avlevering opprettes. En avtale-ID i
 
 #### Kjernemetadata {#deskriptive-metadata}
 
-Kjernemetadata leveres når informasjonspakken avleveres.
+[Kjernemetadata](/nb/docs/understanding/metadata-management/core-metadata/) leveres gjennom API-et når innleveringen opprettes.
 Metadataene lagres i databasen for kjernemetadata og knyttes til informasjonspakken. Dette gjør innholdet søkbart og muliggjør kobling til eksterne systemer gjennom identifikatorer.
 En slik kobling gjør det mulig å identifisere systemer som inneholder mer detaljert informasjon om innholdet i informasjonspakken.
 
