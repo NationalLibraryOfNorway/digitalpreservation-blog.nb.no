@@ -181,7 +181,7 @@ Use one SIP when the disk and extracted filesystem form a single resource. Prese
       {{< filetree/folder name="primary_20270115" required=true >}}
         {{< filetree/file name="METS.xml" required=true >}}
         {{< filetree/folder name="data" required=true >}}
-          {{< filetree/file name="diskett_001.iso" required=true >}}
+          {{< filetree/file name="diskett_001.img" required=true >}}
         {{< /filetree/folder >}}
       {{< /filetree/folder >}}
       {{< filetree/folder name="extracted_20270115" >}}
@@ -240,7 +240,7 @@ Use separate SIPs when the archive identifies and manages each document independ
     {{< filetree/folder name="representations" >}}
       {{< filetree/folder name="primary_20270115" >}}
         {{< filetree/folder name="data" >}}
-          {{< filetree/file name="diskett_001.iso" >}}
+          {{< filetree/file name="diskett_001.img" >}}
         {{< /filetree/folder >}}
       {{< /filetree/folder >}}
     {{< /filetree/folder >}}
