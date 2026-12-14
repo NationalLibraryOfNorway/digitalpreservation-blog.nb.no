@@ -246,6 +246,11 @@ p.hx\:opacity-50.hx\:text-sm.hx\:mt-4 {
   }
 }
 
+/* The default grey falls below 4.5:1 on the search field's tinted background. */
+:root:not(.dark) .hextra-search-input::placeholder {
+  color: var(--hx-color-gray-600);
+}
+
 /* Navbar: language switcher and icons at the same size and weight as the menu links. */
 .dark .hextra-search-wrapper kbd {
   color: var(--hx-color-gray-300);
@@ -788,6 +793,7 @@ h1.hx\:text-center {
   --nb-callout-accent: var(--hx-color-gray-600);
   --nb-callout-bg: #f4f4f4;
   border: 0;
+  /* impeccable-disable-next-line side-tab -- The stripe identifies the alert type alongside its label. */
   border-left: 3px solid var(--nb-callout-accent);
   border-radius: 0 var(--nb-radius) var(--nb-radius) 0;
   background-color: var(--nb-callout-bg);
