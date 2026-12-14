@@ -3,17 +3,21 @@ title: Core metadata
 weight: 1
 ---
 
-A publisher sends the National Library of Norway an e-book under legal deposit. The library also scans a printed copy of the same work. DPS treats these as **two digital exemplars**. Each exemplar is a separate intellectual entity with its own information package, identifier and core metadata.
+You’re looking for a scan of a book with the author’s handwritten notes in the margins. A search in DPS returns three results with the same title and author. Which information package should you retrieve?
 
-**Core metadata** gives DPS a common way to describe and identify resources across collections. The description submitted through the API makes each resource searchable, even when the reader has no access to the original catalogue. An identifier can link the resource back to a more detailed catalogue record.
+**Core metadata** helps you find packages and tell them apart even when their contents are very similar. In this example, the descriptions could tell you what each package contains.
+
+- **E-book** – the edition the publisher supplied under legal deposit.
+- **Scanned book** – the library’s lending copy of the first edition.
+- **Scanned book** – the author’s own copy of the first edition, with handwritten notes in the margins.
+
+Both scans are of the first edition. The description of the particular copy lets you choose the third package even without access to the library’s catalogue.
 
 ## What does the description cover?
 
-Core metadata describes **the resource in the information package**. In the book example, that resource is the individual digital exemplar. A description of the work alone is insufficient. Both packages can have the same title, author and plot summary. How can someone who finds both in a search tell what each package contains?
+Core metadata describes **the resource in the information package**. A description of the work alone is insufficient. In this example, each of the three digital exemplars is a separate intellectual entity with its own package, identifier and core metadata. The identifier can link the exemplar to a more detailed catalogue record.
 
-For the e-book, the description can identify the edition the publisher supplied under legal deposit. For the digitized exemplar, it can identify the printed edition and the particular copy the library scanned. If the library scanned the same copy more than once, an identifier for each scan can distinguish the resulting digital exemplars.
-
-The library preserves the raw, uncropped scans as TIFF files, one per page. Together they form the primary representation of the scanned exemplar.
+In the package for the author’s copy, the library preserves the raw, uncropped scans as TIFF files, one per page. Together they form the primary representation of the scanned exemplar.
 
 To produce a PDF, library staff spent considerable time manually cropping and straightening each page image. Recreating the PDF would mean repeating that work, so the library also preserves it as a [derived representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations share the core metadata for the same digital exemplar.
 
@@ -21,13 +25,13 @@ The file format can suggest the role or status of a digital object. A video enco
 
 ## Resource types and media groups
 
-DPS uses the resource type to determine the media group. Both exemplars are books (`Bok`) and belong to the text group (`Tekst`). A TIFF file could just as easily contain a frame from a film. In that case the resource is a film (`Film`) and belongs to the moving image group (`Levende bilder`).
+DPS uses the resource type to determine the media group. All three exemplars are books (`Bok`) and belong to the text group (`Tekst`). A TIFF file could just as easily contain a frame from a film. In that case the resource is a film (`Film`) and belongs to the moving image group (`Levende bilder`).
 
 The purpose of preservation matters, too. An ISO file might be a way to preserve a book published on CD-ROM. If the archive is preserving the structure and contents of the disc as a resource in its own right, the same file represents a disk image (`Diskbilde`).
 
 ## Digital origin
 
-Digital origin describes how the resource came to be digital. The publisher created the e-book digitally (`Født digitalt`). The scanned copy is digitized (`Digitalisert`), and its source medium is paper (`Papir`).
+Digital origin describes how the resource came to be digital. The publisher created the e-book digitally (`Født digitalt`). Both scans are digitized (`Digitalisert`), and their source medium is paper (`Papir`).
 
 The distinction also matters when the original carrier stores digital signals. An audio CD and a CD-ROM look alike, but they play different roles.
 
