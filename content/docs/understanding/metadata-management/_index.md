@@ -61,7 +61,7 @@ Administrative metadata is registered when a submission is created. An Agreement
 
 #### Core metadata
 
-Core metadata is submitted together with the SIP. It is stored in the core metadata database and linked to the corresponding preservation package. This metadata enables cross-collection searching and supports links to external catalogue systems through persistent identifiers. These links allow Consumers to identify external systems that contain more detailed descriptions of the preserved content.
+[Core metadata](/docs/understanding/metadata-management/core-metadata/) is submitted through the API when a submission is created. It is stored in the core metadata database and linked to the corresponding preservation package. This metadata enables cross-collection searching and supports links to external catalogue systems through persistent identifiers. These links allow Consumers to identify external systems that contain more detailed descriptions of the preserved content.
 
 The long-term goal is to allow core metadata to be updated after ingest. This will make it possible to correct, supplement, and enrich metadata over time without modifying either the AIP or the preserved content.
 

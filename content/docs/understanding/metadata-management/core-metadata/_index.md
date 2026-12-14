@@ -1,0 +1,47 @@
+---
+title: Core metadata
+weight: 1
+---
+
+A library has two copies of the same book in its digital collection. One came from the publisher as an e-book. The library scanned the other from a printed copy. A search by title can find both. How can a reader tell which one came from the printed book?
+
+**Core metadata** gives DPS a common way to describe and identify resources across collections. The description submitted through the API makes each resource searchable, even when the reader has no access to the original catalogue. An identifier can link the resource back to a more detailed catalogue record.
+
+## What does the description cover?
+
+The two copies have the same title and resource type, but each has its own identifier and production history. Each has its own information package. The scanned copy might consist of hundreds of TIFF files, one for each page. Together, those files form a [representation of the book](/docs/understanding/information-packages/#representations). The core metadata describes the book as a whole.
+
+## Resource types and media groups
+
+DPS uses the resource type to determine the media group. Both copies are books (`Bok`) and belong to the text group (`Tekst`). A TIFF file could just as easily contain a frame from a film. In that case the resource is a film (`Film`) and belongs to the moving image group (`Levende bilder`).
+
+The purpose of preservation matters, too. An ISO file might be a way to preserve a book published on CD-ROM. If the archive is preserving the structure and contents of the disc as a resource in its own right, the same file represents a disk image (`Diskbilde`).
+
+## Digital origin
+
+Digital origin describes how the resource came to be digital. The publisher created the e-book digitally (`Født digitalt`). The scanned copy is digitized (`Digitalisert`), and its source medium is paper (`Papir`).
+
+The distinction also matters when the original carrier stores digital signals. An audio CD and a CD-ROM look alike, but they play different roles.
+
+- **Audio CD.** Transferring the music from a carrier designed for audio counts as digitization in DPS, even though the sound is already digitally encoded.
+- **CD-ROM.** Recovering files from a general-purpose data disc preserves their existing origin. An e-book created digitally remains born digital. A scan stored on the same disc remains digitized.
+
+## Sources and carriers
+
+A source is an object used to produce the resource or an object the resource documents. The source medium describes what kind of object it is. For a newspaper scanned from microfilm, the resource is the newspaper and the source medium is microfilm, even if the newspaper first appeared on paper.
+
+A born-digital resource can also have a physical source. A digital photograph documenting an audio cassette was created by the camera. The cassette is the source because it is the object being documented. Transferring the recording from that cassette would produce a different resource with a different digital origin.
+
+The role of a carrier can change. A USB drive used to deliver the publisher’s e-book is only a means of transport. If an archive preserves a disk image of the drive itself, the drive is the source of that image.
+
+## What changes when a new master is made?
+
+A film archive scans a reel of 35 mm film and uses the scans to make a master. If the scans are temporary working files, the reel is the source of the master. If the archive preserves the scans as a separate resource and later uses them for a restoration, the preserved scans are the source of the restored master.
+
+The source has changed from film to an existing digital object (`Digitalt objekt`). Both masters still trace their digital origin to the scanning of the film. Copying files, migrating formats or creating a new master leaves that origin unchanged.
+
+## Core metadata and files in the SIP
+
+DPS indexes the core metadata submitted through the API. The descriptive metadata file in the Submission Information Package (SIP) travels with the book and can preserve the library’s full catalogue description. A file accompanying the scanned representation can also document the particular printed copy used for scanning. [PREMIS events](/docs/understanding/metadata-management/preservation-events/) record what happened during processing.
+
+The [SIP 1.1 metadata requirements](/docs/reference/sip/1.1/descriptive-metadata/) define the fields and allowed values. The [classification examples](/docs/reference/sip/1.1/examples/#classification-examples) show how they apply to different resources.

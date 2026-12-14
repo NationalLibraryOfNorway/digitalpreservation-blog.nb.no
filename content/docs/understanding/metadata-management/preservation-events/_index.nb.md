@@ -1,6 +1,6 @@
 ---
 title: PREMIS-eventer
-weight: 1
+weight: 2
 aliases:
   - /docs/dps/understanding/metadata-management/preservation-events/
 ---
