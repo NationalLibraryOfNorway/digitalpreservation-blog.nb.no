@@ -181,7 +181,7 @@ Når diskbildet og filsystemet som er hentet ut, skal beskrives som én ressurs,
       {{< filetree/folder name="primary_20270115" required=true >}}
         {{< filetree/file name="METS.xml" required=true >}}
         {{< filetree/folder name="data" required=true >}}
-          {{< filetree/file name="diskett_001.img" required=true >}}
+          {{< filetree/file name="diskett_001.iso" required=true >}}
         {{< /filetree/folder >}}
       {{< /filetree/folder >}}
       {{< filetree/folder name="extracted_20270115" >}}
@@ -240,7 +240,7 @@ Når arkivet identifiserer og forvalter dokumentene som selvstendige ressurser, 
     {{< filetree/folder name="representations" >}}
       {{< filetree/folder name="primary_20270115" >}}
         {{< filetree/folder name="data" >}}
-          {{< filetree/file name="diskett_001.img" >}}
+          {{< filetree/file name="diskett_001.iso" >}}
         {{< /filetree/folder >}}
       {{< /filetree/folder >}}
     {{< /filetree/folder >}}
