@@ -11,7 +11,9 @@ A publisher sends the National Library of Norway an e-book under legal deposit. 
 
 Core metadata describes the individual digital exemplar. A title search can find both packages. The digital origin recorded for each exemplar tells the reader which was born digital and which came from scanning the printed copy.
 
-The scan might consist of hundreds of TIFF files, one per page. Together they form the primary representation of the scanned exemplar. If the library also preserves a PDF made from those same page images, the PDF is [another representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations are technical variants of the same digital exemplar and share its core metadata.
+The library preserves the raw, uncropped scans as TIFF files, one per page. Together they form the primary representation of the scanned exemplar.
+
+To produce a PDF, library staff spent considerable time manually cropping and straightening each page image. Recreating the PDF would mean repeating that work, so the library also preserves it as a [derived representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations share the core metadata for the same digital exemplar.
 
 ## Resource types and media groups
 

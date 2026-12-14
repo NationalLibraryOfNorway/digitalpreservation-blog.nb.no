@@ -11,7 +11,9 @@ Et forlag pliktavleverer en e-bok til Nasjonalbiblioteket. Biblioteket skanner o
 
 Kjernemetadataene beskriver det enkelte digitale eksemplaret. Et søk på tittelen kan gi treff på begge pakkene. Opplysningene om digitalt opphav viser hvilket eksemplar som er født digitalt, og hvilket som er resultatet av skanningen.
 
-Det skannede eksemplaret kan bestå av flere hundre TIFF-filer, én for hver side. Til sammen utgjør filene primærrepresentasjonen av dette eksemplaret. Hvis biblioteket også bevarer en PDF som er laget av de samme sidebildene, er PDF-en en [annen representasjon i samme pakke](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon). Begge representasjonene er tekniske varianter av det samme digitale eksemplaret og deler kjernemetadata.
+Biblioteket bevarer de ubeskårne, ubehandlede skanningene som TIFF-filer, én for hver side. Til sammen utgjør filene primærrepresentasjonen av det skannede eksemplaret.
+
+De ansatte har brukt mye tid på å beskjære og rette opp hvert enkelt sidebilde manuelt før de satte sidene sammen til en PDF. For å slippe å gjøre dette arbeidet på nytt bevarer biblioteket også PDF-en som en [avledet representasjon i samme pakke](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon). Begge representasjonene viser det samme digitale eksemplaret og deler kjernemetadata.
 
 ## Ressurstyper og medietyper
 
