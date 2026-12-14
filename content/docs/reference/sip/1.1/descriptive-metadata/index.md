@@ -7,8 +7,8 @@ aliases:
   - /docs/dps/reference/descriptive-metadata/
 ---
 
-In addition to requiring a metadata file within the Submission Information Packages (SIPs), the National Library of Norway also requires a set of metadata submitted via the submission API. 
-This ensures that a minimum level of metadata associated with the submitted representations is indexed and made searchable.
+The National Library of Norway requires a metadata file in the Submission Information Package (SIP) and a set of descriptive metadata submitted through the Submission API.
+DPS indexes the metadata you submit through the API so that the resource can be found in searches.
 
 The metadata requirements are based on [Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/), an international ISO standard widely used in archives, libraries, and digital collections. 
 Dublin Core was chosen because it is relatively easy to understand, simple to implement, and both flexible and extensible. 
@@ -22,13 +22,17 @@ Most metadata elements are optional, but it is strongly recommended to provide a
 - [ISO 8601-2](https://www.iso.org/obp/ui/en/#iso:std:iso:8601:-2:ed-1:v1:en) is used as the standard format for specifying dates and times.
 - [ISO 3166-1 alpha-2](https://www.iso.org/obp/ui/en/#iso:std:iso:3166:-1:ed-4:v1:en) is used to specify country codes.
 
-## Metadata elements
+## Describing the resource {#metadata-elements}
 
-Supply one `metadata` object per submission. The resource still requires a title and at least one identifier with `type` and `value`. Source identifiers are recommended when available. Use the Norwegian vocabulary values exactly as shown. See [validation at submission creation](/docs/reference/api/#nb-sip-11).
+When you create a submission, you must provide the resource type, title, at least one identifier and digital origin in the `metadata` field. For digitized resources, you must also provide at least one source.
+
+Use the Norwegian vocabulary values exactly as shown. See [validation at submission creation](/docs/reference/api/#nb-sip-11).
 
 | Field | Requirement | Cardinality | Form |
 |---|---|---|---|
 | `type` | MUST | 1..1 | Resource type string |
+| `title` | MUST | 1..1 | Title of the resource |
+| `identifier` | MUST | 1..n | Resource identifiers, each with `type` and `value` |
 | `digitalOrigin` | MUST | 1..1 | `Født digitalt` or `Digitalisert` |
 | `source` | MUST for `Digitalisert` | 1..n | Array of source objects |
 | `source` | SHOULD for `Født digitalt` when a source is applicable | 0..n | Array of source objects |

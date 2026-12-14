@@ -7,9 +7,8 @@ aliases:
   - /docs/dps/reference/descriptive-metadata/
 ---
 
-I tillegg til krav om avlevering av en metadatafil i informasjonspakkene (SIP), krever Nasjonalbiblioteket at et sett med metadata også leveres via submission-APIet. 
-Dette skal sikre at et minimum av metadata er knyttet til de avleverte representasjonene. 
-Disse metadataene er i tillegg de eneste som vil blir indeksert og søkbare i bevaringsomgivelsene. 
+Nasjonalbiblioteket krever at du leverer en metadatafil i informasjonspakka (SIP) og et sett med deskriptive metadata via innleverings-API-et.
+DPS indekserer metadataene du leverer via API-et, slik at ressursen blir søkbar.
 
 Metadatakravene bygger på [Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/), en internasjonal ISO-standard som er mye brukt innen arkiv, bibliotek og digitale samlinger. 
 Dublin Core-standarden ble valgt fordi den er relativt enkel å forstå, lett å implementere, og er både fleksibel og utvidbar. 
@@ -24,13 +23,17 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 - [ISO 8601-2](https://www.iso.org/obp/ui/en/#iso:std:iso:8601:-2:ed-1:v1:en) brukes som standard for angivelse av tid/dato.
 - [ISO 3166-1 alpha-2](https://www.iso.org/obp/ui/en/#iso:std:iso:3166:-1:ed-4:v1:en) brukes for angivelse av land.
 
-## Metadataelementer
+## Beskrivelse av ressursen {#metadataelementer}
 
-Oppgi ett `metadata`-objekt per innlevering. Ressursen må fortsatt ha en tittel og minst én identifikator med `type` og `value`. Oppgi kildeidentifikatorer når de finnes. Skriv de norske verdiene slik de står i vokabularet. Se [validering ved innlevering](/nb/docs/reference/api/#nb-sip-11).
+Når du oppretter en innlevering, må du oppgi ressurstype, tittel, minst én identifikator og digitalt opphav i feltet `metadata`. For digitaliserte ressurser må du også oppgi minst én kilde.
 
-| Metadataelement | Krav | Kardinalitet | Beskrivelse |
+Skriv de norske verdiene slik de står i vokabularet. Se [validering ved innlevering](/nb/docs/reference/api/#nb-sip-11).
+
+| Felt | Krav | Kardinalitet | Beskrivelse |
 |---|---|---|---|
 | `type` | MÅ | 1..1 | Ressurstype |
+| `title` | MÅ | 1..1 | Ressursens tittel |
+| `identifier` | MÅ | 1..n | Identifikatorer for ressursen, hver med `type` og `value` |
 | `digitalOrigin` | MÅ | 1..1 | `Født digitalt` eller `Digitalisert` |
 | `source` | MÅ for `Digitalisert` | 1..n | Liste over kildeobjekter |
 | `source` | BØR for `Født digitalt` når det finnes et kildeobjekt | 0..n | Liste over kildeobjekter |
