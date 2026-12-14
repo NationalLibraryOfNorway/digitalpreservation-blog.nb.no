@@ -17,7 +17,7 @@ The library preserves the raw, uncropped scans as TIFF files, one per page. Toge
 
 To produce a PDF, library staff spent considerable time manually cropping and straightening each page image. Recreating the PDF would mean repeating that work, so the library also preserves it as a [derived representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations share the core metadata for the same digital exemplar.
 
-The file format can suggest the role or status of a digital object. Video encoded with ProRes often serves as a master, but it can also be a working copy. Describe the object’s role explicitly. If it is a master, specify what kind, such as a production master or a preservation master.
+The file format can suggest the role or status of a digital object. A video encoded with ProRes could be a working copy or a master. Two masters of the same programme may both use ProRes, yet one may be intended for television broadcast and the other for online distribution. Describe the intended use of each master explicitly.
 
 ## Resource types and media groups
 
