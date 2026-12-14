@@ -17,6 +17,8 @@ The library preserves the raw, uncropped scans as TIFF files, one per page. Toge
 
 To produce a PDF, library staff spent considerable time manually cropping and straightening each page image. Recreating the PDF would mean repeating that work, so the library also preserves it as a [derived representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations share the core metadata for the same digital exemplar.
 
+The file format can suggest the role or status of a digital object. Video encoded with ProRes often serves as a master, but it can also be a working copy. Describe the object’s role explicitly. If it is a master, specify what kind, such as a production master or a preservation master.
+
 ## Resource types and media groups
 
 DPS uses the resource type to determine the media group. Both exemplars are books (`Bok`) and belong to the text group (`Tekst`). A TIFF file could just as easily contain a frame from a film. In that case the resource is a film (`Film`) and belongs to the moving image group (`Levende bilder`).

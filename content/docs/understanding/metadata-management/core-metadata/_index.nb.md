@@ -17,6 +17,8 @@ Biblioteket bevarer de ubeskårne, ubehandlede skanningene som TIFF-filer, én f
 
 De ansatte har brukt mye tid på å beskjære og rette opp hvert enkelt sidebilde manuelt før de satte sidene sammen til en PDF. For å slippe å gjøre dette arbeidet på nytt bevarer biblioteket også PDF-en som en [avledet representasjon i samme pakke](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon). Begge representasjonene viser det samme digitale eksemplaret og deler kjernemetadata.
 
+Filformatet kan gi en pekepinn om det digitale objektets funksjon eller status. Video kodet med ProRes brukes ofte som master, men kan også være en arbeidskopi. Oppgi derfor hvilken rolle objektet har, for eksempel om det er en produksjonsmaster eller en bevaringsmaster.
+
 ## Ressurstyper og medietyper
 
 DPS utleder medietypen fra ressurstypen. Begge eksemplarene har ressurstypen `Bok` og hører til medietypen `Tekst`. En TIFF-fil kan like gjerne inneholde et enkeltbilde fra en film. Da er ressurstypen `Film` og medietypen `Levende bilder`.
