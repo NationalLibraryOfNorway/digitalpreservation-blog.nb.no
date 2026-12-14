@@ -25,6 +25,8 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 
 ## Beskrivelse av ressursen {#metadataelementer}
 
+Beskriv **ressursen du leverer**. Hvis katalogposten bare beskriver verket, supplerer du den med opplysninger som gjør det mulig å identifisere det konkrete digitale eksemplaret i pakken og skille det fra andre eksemplarer av samme verk. Se [eksemplet med en pliktavlevert e-bok og en skannet bok](/nb/docs/understanding/metadata-management/core-metadata/#hva-beskriver-kjernemetadataene).
+
 Når du oppretter en innlevering, må du fylle ut disse fire feltene i `metadata` for alle ressurser.
 
 Skriv de norske verdiene slik de står i vokabularet. Se [validering ved innlevering](/nb/docs/reference/api/#nb-sip-11).

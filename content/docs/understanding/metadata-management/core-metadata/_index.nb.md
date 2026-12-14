@@ -9,7 +9,9 @@ Et forlag pliktavleverer en e-bok til Nasjonalbiblioteket. Biblioteket skanner o
 
 ## Hva beskriver kjernemetadataene?
 
-Kjernemetadataene beskriver det enkelte digitale eksemplaret. Et søk på tittelen kan gi treff på begge pakkene. Opplysningene om digitalt opphav viser hvilket eksemplar som er født digitalt, og hvilket som er resultatet av skanningen.
+Kjernemetadataene skal beskrive **ressursen i informasjonspakken**. I eksemplet med boka er ressursen det enkelte digitale eksemplaret. En beskrivelse av verket alene er utilstrekkelig. Tittel, forfatter og handlingsreferat kan være identiske for begge pakkene. Hvordan kan den som får treff på begge, se hva hver pakke inneholder?
+
+For e-boka kan beskrivelsen opplyse at dette er utgaven forlaget pliktavleverte. For det digitaliserte eksemplaret kan den opplyse hvilken trykt utgave biblioteket skannet, og hvilket eksemplar det brukte. Hvis boka er skannet flere ganger, kan en identifikator for den enkelte skanningen skille de digitale eksemplarene fra hverandre.
 
 Biblioteket bevarer de ubeskårne, ubehandlede skanningene som TIFF-filer, én for hver side. Til sammen utgjør filene primærrepresentasjonen av det skannede eksemplaret.
 

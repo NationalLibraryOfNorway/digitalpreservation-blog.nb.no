@@ -24,6 +24,8 @@ Most metadata elements are optional, but it is strongly recommended to provide a
 
 ## Describing the resource {#metadata-elements}
 
+Describe **the resource you are submitting**. If the catalogue record describes only the work, supplement it with details that identify the particular digital exemplar in the package and distinguish it from other exemplars of the same work. See [the example of a legal deposit e-book and a scanned book](/docs/understanding/metadata-management/core-metadata/#what-does-the-description-cover).
+
 When you create a submission, you must provide these four fields in `metadata` for every resource.
 
 Use the Norwegian vocabulary values exactly as shown. See [validation at submission creation](/docs/reference/api/#nb-sip-11).

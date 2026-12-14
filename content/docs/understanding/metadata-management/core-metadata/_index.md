@@ -9,7 +9,9 @@ A publisher sends the National Library of Norway an e-book under legal deposit. 
 
 ## What does the description cover?
 
-Core metadata describes the individual digital exemplar. A title search can find both packages. The digital origin recorded for each exemplar tells the reader which was born digital and which came from scanning the printed copy.
+Core metadata describes **the resource in the information package**. In the book example, that resource is the individual digital exemplar. A description of the work alone is insufficient. Both packages can have the same title, author and plot summary. How can someone who finds both in a search tell what each package contains?
+
+For the e-book, the description can identify the edition the publisher supplied under legal deposit. For the digitized exemplar, it can identify the printed edition and the particular copy the library scanned. If the library scanned the same copy more than once, an identifier for each scan can distinguish the resulting digital exemplars.
 
 The library preserves the raw, uncropped scans as TIFF files, one per page. Together they form the primary representation of the scanned exemplar.
 
