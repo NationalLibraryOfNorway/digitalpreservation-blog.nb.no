@@ -1,2 +1,7 @@
 searchLoading: "Loading search…"
 searchUnavailable: "Search could not load. Edit your query to try again."
+
+treeFolder: Folder
+treeFile: File
+treeMust: Required
+treeRequired: A bold outline marks required elements. The filenames are examples.

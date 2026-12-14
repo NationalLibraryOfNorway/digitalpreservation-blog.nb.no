@@ -1076,3 +1076,289 @@ h1.hx\:text-center {
   background-color: var(--hx-color-dark);
   color: var(--nb-code-text);
 }
+
+/* File trees: use the article width, including when both sidebars are open. */
+.nb-tree {
+  container-type: inline-size;
+  --tree-line: var(--nb-code-muted);
+  --tree-border: color-mix(in srgb, var(--tree-line) 55%, transparent);
+  --tree-step: 0.875rem;
+  --tree-gap: 0.625rem;
+  margin: 1.5rem 0 2rem;
+  color: var(--nb-code-text);
+  font: 0.8125rem/1.4 var(--hx-font-mono);
+}
+
+.nb-tree :is(ul, li, summary) {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.nb-tree summary {
+  cursor: pointer;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: var(--nb-radius);
+}
+
+.nb-tree summary::-webkit-details-marker {
+  display: none;
+}
+
+.nb-tree-label {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 2.25rem;
+  padding: 0.375rem 0.5625rem;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--tree-border);
+  border-radius: var(--nb-radius);
+}
+
+.nb-tree-label svg {
+  flex: none;
+  color: var(--nb-code-accent);
+}
+
+.nb-tree-folder {
+  font: 600 0.875rem/1.35 var(--hx-font-sans);
+  background: color-mix(in srgb, var(--nb-code-accent) 7%, transparent);
+}
+
+.nb-tree-required {
+  border: 2px solid var(--nb-code-accent);
+}
+
+.nb-tree summary .nb-tree-label::after {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  margin: 0 0.125rem 0 0.25rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(-45deg);
+  flex: none;
+}
+
+.nb-tree details[open] > summary .nb-tree-label::after {
+  transform: translateY(-0.1rem) rotate(45deg);
+}
+
+.nb-tree summary:hover .nb-tree-label {
+  background-color: color-mix(in srgb, var(--nb-code-accent) 15%, transparent);
+}
+
+.nb-tree summary:focus-visible {
+  outline: 2px solid var(--nb-code-accent);
+  outline-offset: 3px;
+}
+
+.nb-tree > ul > li > .nb-tree-folder,
+.nb-tree > ul > li > details > summary .nb-tree-label {
+  background: var(--nb-code-accent);
+  border-color: var(--nb-code-accent);
+  color: white;
+  font-size: 1rem;
+  padding-inline: 0.875rem;
+}
+
+.dark .nb-tree > ul > li > .nb-tree-folder,
+.dark .nb-tree > ul > li > details > summary .nb-tree-label {
+  color: var(--nb-text);
+}
+
+.nb-tree > ul > li > details > summary svg {
+  color: inherit;
+}
+
+.nb-tree > ul > li > details > summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nb-tree-concept {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font: 600 1rem/1.35 var(--hx-font-sans);
+  padding: 0.625rem 0.875rem;
+}
+
+.nb-tree-concept small {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.nb-tree figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.125rem;
+  color: var(--nb-code-muted);
+  font: 0.875rem/1.4 var(--hx-font-sans);
+}
+
+.nb-tree figcaption::before {
+  content: "";
+  border: 2px solid var(--nb-code-accent);
+  border-radius: 2px;
+  width: 1rem;
+  height: 0.75rem;
+  flex: none;
+}
+
+/* From the parent's lower edge down to the last child's elbow. */
+.nb-tree ul ul {
+  margin-left: 0.75rem;
+}
+
+.nb-tree ul ul > li {
+  position: relative;
+  padding: var(--tree-gap) 0 0 var(--tree-step);
+}
+
+.nb-tree ul ul > li::before,
+.nb-tree ul ul > li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 1px solid var(--tree-line);
+}
+
+.nb-tree ul ul > li::before {
+  width: var(--tree-step);
+  height: calc(var(--tree-gap) + 1.125rem);
+  border-bottom: 1px solid var(--tree-line);
+}
+
+.nb-tree ul ul > li:not(:last-child)::after {
+  bottom: 0;
+}
+
+.nb-tree > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+}
+
+/* The first row fans out from the root. The two end branches each
+   draw half of the horizontal connector. */
+@container (min-width: 41rem) {
+  .nb-tree > ul > li:only-child > details > summary,
+  .nb-tree > ul > li:only-child > .nb-tree-label {
+    margin-inline: auto;
+  }
+
+  .nb-tree > ul > li:only-child > details > ul,
+  .nb-tree > ul > li:only-child > ul {
+    --tree-step: 0.625rem;
+    position: relative;
+    display: flex;
+    margin: 0;
+    padding-top: 1.25rem;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      height: 1.25rem;
+      border-left: 1px solid var(--tree-line);
+    }
+
+    & > li {
+      flex: 1 1 0;
+      padding: 1.25rem 0.3125rem 0;
+    }
+
+    & > li:has(> .nb-tree-file) {
+      flex: 0 1 auto;
+    }
+
+    & > li:has(> details > ul ul ul ul) {
+      flex-grow: 1.55;
+    }
+
+    & > li::before {
+      left: 50%;
+      width: 0;
+      height: 1.25rem;
+      border-bottom: none;
+    }
+
+    & > li:not(:only-child)::after {
+      left: 0;
+      right: 0;
+      bottom: auto;
+      border: 0;
+      border-top: 1px solid var(--tree-line);
+    }
+
+    & > li:first-child::after { left: 50%; }
+    & > li:last-child::after { right: 50%; }
+
+    & > li > details > summary,
+    & > li > details > summary .nb-tree-label {
+      width: 100%;
+      justify-content: center;
+    }
+
+    & > li > .nb-tree-label {
+      margin-inline: auto;
+    }
+
+    & > li:has(> .nb-tree-concept) {
+      display: grid;
+      grid-template-rows: 1fr auto;
+    }
+
+    /* A representation and its file share the same vertical axis. */
+    & > li > .nb-tree-concept + ul {
+      margin: 0;
+
+      & > li {
+        padding: 1.25rem 0 0;
+      }
+
+      & > li::before {
+        height: 1.25rem;
+        width: 0;
+        border-bottom: 0;
+        left: 50%;
+      }
+
+      & .nb-tree-label {
+        margin-inline: auto;
+      }
+    }
+  }
+}
+
+/* Leave space for deeply nested filenames alongside the other branches. */
+@container (min-width: 41rem) and (max-width: 56rem) {
+  .nb-tree > ul > li:only-child > details > ul {
+    font-size: 0.75rem;
+
+    & ul { margin-left: 0.5rem; }
+    & .nb-tree-label { padding-inline: 0.375rem; }
+    & .nb-tree-folder { font-size: 0.8125rem; }
+    & .nb-tree-folder svg { display: none; }
+  }
+}
+
+@container (min-width: 41rem) and (max-width: 48rem) {
+  .nb-tree > ul > li:only-child > details > ul {
+    --tree-step: 0.5rem;
+    & > li { padding-inline: 0.1875rem; }
+    & .nb-tree-label { gap: 0.25rem; padding-inline: 0.25rem; }
+    & .nb-tree-label svg { width: 0.75rem; }
+    & summary .nb-tree-label::after { margin-left: 0; }
+  }
+}

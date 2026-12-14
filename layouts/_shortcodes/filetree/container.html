@@ -1,0 +1,10 @@
+{{- /* A single root branches horizontally when the article is wide enough.
+       Set legend=true when marking required folders and files with required=true.
+       Use state="closed" to collapse a folder initially. For conceptual diagrams,
+       add description="..." to each node for static labels with a second line. */ -}}
+<figure class="nb-tree not-prose">
+  <ul role="list">{{ .InnerDeindent }}</ul>
+  {{- if .Get "legend" }}
+    <figcaption>{{ i18n "treeRequired" }}</figcaption>
+  {{- end }}
+</figure>

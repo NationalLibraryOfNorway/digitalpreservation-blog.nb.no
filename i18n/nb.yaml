@@ -17,3 +17,8 @@ readMore: "Les mer →"
 searchPlaceholder: "Søk..."
 searchLoading: "Laster søket…"
 searchUnavailable: "Kunne ikke laste søket. Endre søket for å prøve igjen."
+
+treeFolder: Mappe
+treeFile: Fil
+treeMust: Obligatorisk
+treeRequired: Tykk ramme markerer obligatoriske elementer. Filnavnene er eksempler.

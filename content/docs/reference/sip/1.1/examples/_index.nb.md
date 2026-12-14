@@ -169,22 +169,34 @@ På en diskett ligger det tre WordPerfect-dokumenter. Hvilke objekter skal ha eg
 
 Når diskbildet og filsystemet som er hentet ut, skal beskrives som én ressurs, brukes én SIP. Diskbildet er primærrepresentasjonen. De uthentede filene kan bevares som en avledet representasjon når det er grunn til å ta vare på begge. Det kan for eksempel være tilfelle når det har krevd spesialkompetanse å hente ut filer fra et eldre filsystem. Vi fraråder å bevare derivater som enkelt kan gjenskapes maskinelt.
 
-```text
-diskett_001/
-├── METS.xml
-├── metadata/descriptive/catalogue.xml
-├── representations/
-│   ├── primary_20270115/
-│   │   ├── METS.xml
-│   │   └── data/diskett_001.img
-│   └── extracted_20270115/
-│       ├── METS.xml
-│       └── data/
-│           ├── BREV.WPD
-│           ├── MANUS.WPD
-│           └── NOTATER.WPD
-└── schemas/
-```
+{{< filetree/container legend=true >}}
+  {{< filetree/folder name="diskett_001" required=true >}}
+    {{< filetree/file name="METS.xml" required=true >}}
+    {{< filetree/folder name="metadata" required=true >}}
+      {{< filetree/folder name="descriptive" required=true >}}
+        {{< filetree/file name="catalogue.xml" required=true >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="representations" required=true >}}
+      {{< filetree/folder name="primary_20270115" required=true >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
+          {{< filetree/file name="diskett_001.img" required=true >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+      {{< filetree/folder name="extracted_20270115" >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
+          {{< filetree/file name="BREV.WPD" required=true >}}
+          {{< filetree/file name="MANUS.WPD" required=true >}}
+          {{< filetree/file name="NOTATER.WPD" required=true >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="schemas" required=true >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 Legg ved de aktuelle skjemaene. Behold opprinnelige filstier der det er mulig. Bruk [PREMIS-hendelser](/nb/docs/reference/preservation-events/) til å dokumentere forholdet mellom representasjonene, formålet med uttrekket, programvare og versjon, resultatet, eventuelle utelatelser og endrede filstier. Dersom bare deler av innholdet er hentet ut, ber vi om at dere avklarer med Nasjonalbiblioteket om uttrekket kan inngå som en representasjon av hele disketten.
 
@@ -223,12 +235,44 @@ Følgende metadata brukes for diskbildet i alternativ A og for den første infor
 
 Når arkivet identifiserer og forvalter dokumentene som selvstendige ressurser, avleveres de i hver sin SIP. Her viser vi bare filstiene til innholdsfilene i de fire primærrepresentasjonene. Hver pakke skal også inneholde de påkrevde METS-filene og mappene for metadata og skjemaer.
 
-```text
-diskett_001/representations/primary_20270115/data/diskett_001.img
-brev_001/representations/primary_20270115/data/BREV.WPD
-manus_001/representations/primary_20270115/data/MANUS.WPD
-notater_001/representations/primary_20270115/data/NOTATER.WPD
-```
+{{< filetree/container >}}
+  {{< filetree/folder name="diskett_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="diskett_001.img" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+  {{< filetree/folder name="brev_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="BREV.WPD" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+  {{< filetree/folder name="manus_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="MANUS.WPD" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+  {{< filetree/folder name="notater_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="NOTATER.WPD" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 Hvert dokument viser til det bevarte diskbildet. I `source` for diskbildet er det disketten som er oppgitt som kilde. Eksempelet viser metadataene for brevet.
 

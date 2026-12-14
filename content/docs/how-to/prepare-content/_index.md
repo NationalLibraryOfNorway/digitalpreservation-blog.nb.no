@@ -34,18 +34,26 @@ A package describes exactly one intellectual entity ([NBSIPSTR1](/docs/reference
 
 Create a root folder named after the package identifier, using only the letters `A–Z`, `a–z`, digits, `-` and `_`. The same identifier is used as `@OBJID` in the root `METS.xml` ([NBSIPSTR2](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR2)). Give it this structure:
 
-```text
-<package identifier>/
-├── METS.xml
-├── metadata/
-│   └── descriptive/
-├── representations/
-│   └── primary_YYYYMMDD/
-│       ├── METS.xml
-│       ├── data/
-│       └── metadata/
-└── schemas/
-```
+{{< filetree/container legend=true >}}
+  {{< filetree/folder name="package_identifier" required=true >}}
+    {{< filetree/file name="METS.xml" required=true >}}
+    {{< filetree/folder name="metadata" required=true >}}
+      {{< filetree/folder name="descriptive" required=true >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="representations" required=true >}}
+      {{< filetree/folder name="primary_YYYYMMDD" required=true >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
+        {{< /filetree/folder >}}
+        {{< filetree/folder name="metadata" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="schemas" required=true >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 The package may only contain folders that the requirements permit ([NBSIPSTR20](/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR20)). The [anatomy of a package](/docs/understanding/information-packages/#what-a-package-contains) explains what each folder is for.
 

@@ -169,22 +169,34 @@ A floppy disk contains three WordPerfect files. Decide which objects need their 
 
 Use one SIP when the disk and extracted filesystem form a single resource. Preserve the image as the primary representation. Include the extracted files as a derived representation when preservation warrants the extra copy, for example after specialist recovery on an obsolete filesystem. Avoid keeping derivatives that are easy to recreate automatically.
 
-```text
-diskett_001/
-├── METS.xml
-├── metadata/descriptive/catalogue.xml
-├── representations/
-│   ├── primary_20270115/
-│   │   ├── METS.xml
-│   │   └── data/diskett_001.img
-│   └── extracted_20270115/
-│       ├── METS.xml
-│       └── data/
-│           ├── BREV.WPD
-│           ├── MANUS.WPD
-│           └── NOTATER.WPD
-└── schemas/
-```
+{{< filetree/container legend=true >}}
+  {{< filetree/folder name="diskett_001" required=true >}}
+    {{< filetree/file name="METS.xml" required=true >}}
+    {{< filetree/folder name="metadata" required=true >}}
+      {{< filetree/folder name="descriptive" required=true >}}
+        {{< filetree/file name="catalogue.xml" required=true >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="representations" required=true >}}
+      {{< filetree/folder name="primary_20270115" required=true >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
+          {{< filetree/file name="diskett_001.img" required=true >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+      {{< filetree/folder name="extracted_20270115" >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
+          {{< filetree/file name="BREV.WPD" required=true >}}
+          {{< filetree/file name="MANUS.WPD" required=true >}}
+          {{< filetree/file name="NOTATER.WPD" required=true >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="schemas" required=true >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 Supply the applicable schemas. Retain original paths where possible. Document the relationship, extraction purpose, software and version, outcome, omissions and changed paths in [PREMIS events](/docs/reference/preservation-events/). Discuss partial or selective recovery with NB before treating it as a representation of the whole disk.
 
@@ -223,12 +235,44 @@ Use this disk metadata for A or for the first package in B.
 
 Use separate SIPs when the archive identifies and manages each document independently. The four primary content paths below omit each package's required METS, metadata and schema folders for brevity.
 
-```text
-diskett_001/representations/primary_20270115/data/diskett_001.img
-brev_001/representations/primary_20270115/data/BREV.WPD
-manus_001/representations/primary_20270115/data/MANUS.WPD
-notater_001/representations/primary_20270115/data/NOTATER.WPD
-```
+{{< filetree/container >}}
+  {{< filetree/folder name="diskett_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="diskett_001.img" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+  {{< filetree/folder name="brev_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="BREV.WPD" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+  {{< filetree/folder name="manus_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="MANUS.WPD" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+  {{< filetree/folder name="notater_001" >}}
+    {{< filetree/folder name="representations" >}}
+      {{< filetree/folder name="primary_20270115" >}}
+        {{< filetree/folder name="data" >}}
+          {{< filetree/file name="NOTATER.WPD" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 Each document points back to the preserved disk image. The disk's own Source identifies the floppy. For example, the letter has its own metadata.
 

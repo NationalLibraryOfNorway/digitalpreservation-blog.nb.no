@@ -1,0 +1,16 @@
+{{- $contents := .InnerDeindent -}}
+{{- $hasChildren := strings.TrimSpace $contents -}}
+{{- $label := partial "filetree-label.html" (dict "node" . "kind" "folder") -}}
+<li>
+  {{- if and $hasChildren (not (.Get "description")) }}
+    <details{{ if ne (.Get "state") "closed" }} open{{ end }}>
+      <summary>{{ $label }}</summary>
+      <ul role="list">{{ $contents }}</ul>
+    </details>
+  {{- else }}
+    {{ $label }}
+    {{- if $hasChildren }}
+      <ul role="list">{{ $contents }}</ul>
+    {{- end }}
+  {{- end }}
+</li>

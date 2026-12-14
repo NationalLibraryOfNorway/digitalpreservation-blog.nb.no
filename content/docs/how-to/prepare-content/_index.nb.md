@@ -34,18 +34,26 @@ En pakke beskriver nøyaktig én intellektuell entitet ([NBSIPSTR1](/nb/docs/ref
 
 Lag en rotmappe med pakkens identifikator som navn, med bare bokstavene `A–Z`, `a–z`, sifre, `-` og `_`. Den samme identifikatoren brukes som `@OBJID` i rot-`METS.xml` ([NBSIPSTR2](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR2)). Gi den denne strukturen:
 
-```text
-<pakkeidentifikator>/
-├── METS.xml
-├── metadata/
-│   └── descriptive/
-├── representations/
-│   └── primary_ÅÅÅÅMMDD/
-│       ├── METS.xml
-│       ├── data/
-│       └── metadata/
-└── schemas/
-```
+{{< filetree/container legend=true >}}
+  {{< filetree/folder name="pakkeidentifikator" required=true >}}
+    {{< filetree/file name="METS.xml" required=true >}}
+    {{< filetree/folder name="metadata" required=true >}}
+      {{< filetree/folder name="descriptive" required=true >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="representations" required=true >}}
+      {{< filetree/folder name="primary_ÅÅÅÅMMDD" required=true >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
+        {{< /filetree/folder >}}
+        {{< filetree/folder name="metadata" >}}
+        {{< /filetree/folder >}}
+      {{< /filetree/folder >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="schemas" required=true >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 Pakken kan bare inneholde mapper som kravene tillater ([NBSIPSTR20](/nb/docs/reference/sip/1.1/structure-requirements/#:~:text=NBSIPSTR20)). [Hva en pakke inneholder](/nb/docs/understanding/information-packages/#hva-en-pakke-inneholder) forklarer hva hver mappe er til.
 

@@ -19,33 +19,33 @@ Hver pakke har et **intellektuelt omfang**, som legger føringer for hvilke **da
 
 En innleveringspakke (SIP) har en fast struktur, basert på [E-ARK-spesifikasjonene](https://dilcis.eu/specifications) og Nasjonalbibliotekets egne krav. Strukturen har to nivåer: **pakken** som helhet, som beskriver den intellektuelle entiteten, og én eller flere **representasjoner**, som inneholder de tilhørende filene.
 
-{{< filetree/container >}}
-  {{< filetree/folder name="root_folder" >}}
-    {{< filetree/file name="METS.xml" >}}
-    {{< filetree/folder name="metadata" >}}
-      {{< filetree/folder name="descriptive" state="closed" >}}
+{{< filetree/container legend=true >}}
+  {{< filetree/folder name="root_folder" required=true >}}
+    {{< filetree/file name="METS.xml" required=true >}}
+    {{< filetree/folder name="metadata" required=true >}}
+      {{< filetree/folder name="descriptive" required=true >}}
       {{< /filetree/folder >}}
-      {{< filetree/folder name="preservation" state="closed" >}}
+      {{< filetree/folder name="preservation" >}}
       {{< /filetree/folder >}}
     {{< /filetree/folder >}}
-    {{< filetree/folder name="representations" >}}
-      {{< filetree/folder name="primary_YYYYMMDD" >}}
-        {{< filetree/file name="METS.xml" >}}
-        {{< filetree/folder name="data" state="closed" >}}
+    {{< filetree/folder name="representations" required=true >}}
+      {{< filetree/folder name="primary_YYYYMMDD" required=true >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
         {{< /filetree/folder >}}
         {{< filetree/folder name="metadata" >}}
-          {{< filetree/folder name="source" state="closed" >}}
+          {{< filetree/folder name="source" >}}
           {{< /filetree/folder >}}
-          {{< filetree/folder name="technical" state="closed" >}}
+          {{< filetree/folder name="technical" >}}
           {{< /filetree/folder >}}
-          {{< filetree/folder name="preservation" state="closed" >}}
+          {{< filetree/folder name="preservation" >}}
           {{< /filetree/folder >}}
         {{< /filetree/folder >}}
       {{< /filetree/folder >}}
     {{< /filetree/folder >}}
-    {{< filetree/folder name="schemas" state="closed" >}}
+    {{< filetree/folder name="schemas" required=true >}}
     {{< /filetree/folder >}}
-    {{< filetree/folder name="documentation" state="closed" >}}
+    {{< filetree/folder name="documentation" >}}
     {{< /filetree/folder >}}
   {{< /filetree/folder >}}
 {{< /filetree/container >}}
@@ -159,7 +159,13 @@ Formålet med et derivat, hvordan det er fremstilt, og hvilken relasjon det har 
 
 #### Eksempel som viser en typisk pakke med én representasjon
 
-{{< figure src="1repsip.svg" alt="Pakke for filmdigitalisering med én representasjon" >}}
+{{< filetree/container >}}
+  {{< filetree/folder name="Filmskanning" description="Intellektuell entitet (URN)" >}}
+    {{< filetree/folder name="DPX-sekvens" description="1 · Primærrepresentasjon" >}}
+      {{< filetree/file name="000001.dpx" description="Første fil i sekvensen" >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 #### Eksempel med to representasjoner
 Ved intern digitalisering av fotonegativer produseres det i dag to filer. En stor TIFF-fil for bevaring og en invertert og etterbehandlet JP2-fil for tilgang.
@@ -168,9 +174,30 @@ JP2-fila er resultatet av omfattende manuelt arbeid og kan ikke automatisk eller
 
 TIFF-fila ligger i den primære representasjonen i pakken, mens JP2-fila ligger i en tilgangsrepresentasjon.
 
-{{< figure src="tiffjp2.svg" alt="Pakke som inneholder digitalisering av fotonegativer med to representasjoner" >}}
+{{< filetree/container >}}
+  {{< filetree/folder name="Digitalisert negativ" description="Intellektuell entitet (URN)" >}}
+    {{< filetree/folder name="TIFF" description="1 · Primærrepresentasjon" >}}
+      {{< filetree/file name="image.tiff" description="Fil" >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="JP2" description="2 · Brukskopi avledet fra 1" >}}
+      {{< filetree/file name="image.jp2" description="Fil" >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 #### Eksempel som viser tre representasjonstyper
 Et eksempel som viser en videomaster, med en tilgangsrepresentasjon og en bevaringsrepresentasjon som inneholder et digitalt objekt (som et resultat av en hypotetisk formatmigrering/normalisering av primærrepresentasjonen).
 
-{{< figure src="avsip.svg" alt="Pakke for videomaster med tre representasjoner" >}}
+{{< filetree/container >}}
+  {{< filetree/folder name="Videomaster" description="Intellektuell entitet (URN)" >}}
+    {{< filetree/folder name="FFV1/MKV" description="1 · Primærrepresentasjon" >}}
+      {{< filetree/file name="video.mkv" description="Fil" >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="H.264/MP4" description="2 · Brukskopi avledet fra 1" >}}
+      {{< filetree/file name="video.mp4" description="Fil" >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="Nytt format" description="3 · Bevaringskopi avledet fra 1" >}}
+      {{< filetree/file name="video.*" description="Fil" >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}

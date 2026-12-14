@@ -19,33 +19,33 @@ Each package has an **intellectual scope**, which guides what **data** it should
 
 A Submission Information Package (SIP) has a fixed structure, based on the [E-ARK specifications](https://dilcis.eu/specifications) and the National Library's own requirements. The structure has two levels: the **package** as a whole, which describes the intellectual entity, and one or more **representations**, which hold the associated files.
 
-{{< filetree/container >}}
-  {{< filetree/folder name="root_folder" >}}
-    {{< filetree/file name="METS.xml" >}}
-    {{< filetree/folder name="metadata" >}}
-      {{< filetree/folder name="descriptive" state="closed" >}}
+{{< filetree/container legend=true >}}
+  {{< filetree/folder name="root_folder" required=true >}}
+    {{< filetree/file name="METS.xml" required=true >}}
+    {{< filetree/folder name="metadata" required=true >}}
+      {{< filetree/folder name="descriptive" required=true >}}
       {{< /filetree/folder >}}
-      {{< filetree/folder name="preservation" state="closed" >}}
+      {{< filetree/folder name="preservation" >}}
       {{< /filetree/folder >}}
     {{< /filetree/folder >}}
-    {{< filetree/folder name="representations" >}}
-      {{< filetree/folder name="primary_YYYYMMDD" >}}
-        {{< filetree/file name="METS.xml" >}}
-        {{< filetree/folder name="data" state="closed" >}}
+    {{< filetree/folder name="representations" required=true >}}
+      {{< filetree/folder name="primary_YYYYMMDD" required=true >}}
+        {{< filetree/file name="METS.xml" required=true >}}
+        {{< filetree/folder name="data" required=true >}}
         {{< /filetree/folder >}}
         {{< filetree/folder name="metadata" >}}
-          {{< filetree/folder name="source" state="closed" >}}
+          {{< filetree/folder name="source" >}}
           {{< /filetree/folder >}}
-          {{< filetree/folder name="technical" state="closed" >}}
+          {{< filetree/folder name="technical" >}}
           {{< /filetree/folder >}}
-          {{< filetree/folder name="preservation" state="closed" >}}
+          {{< filetree/folder name="preservation" >}}
           {{< /filetree/folder >}}
         {{< /filetree/folder >}}
       {{< /filetree/folder >}}
     {{< /filetree/folder >}}
-    {{< filetree/folder name="schemas" state="closed" >}}
+    {{< filetree/folder name="schemas" required=true >}}
     {{< /filetree/folder >}}
-    {{< filetree/folder name="documentation" state="closed" >}}
+    {{< filetree/folder name="documentation" >}}
     {{< /filetree/folder >}}
   {{< /filetree/folder >}}
 {{< /filetree/container >}}
@@ -153,7 +153,13 @@ The purpose of a derivative, how it is produced, and how it is related to the pr
 
 ### Examples:
 #### Example showing a typical package containing a single representation
-{{< figure src="1repsip.svg" alt="Film digitization SIP with 1 representation" >}}
+{{< filetree/container >}}
+  {{< filetree/folder name="Film scan" description="Intellectual entity (URN)" >}}
+    {{< filetree/folder name="DPX sequence" description="1 · Primary representation" >}}
+      {{< filetree/file name="000001.dpx" description="First file in the sequence" >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 #### Example containing two representations
 In-house digitization of photo negatives currently produces two files: a large TIFF file for preservation and an inverted, post-processed JP2 file for access.
@@ -162,9 +168,30 @@ The JP2 is the result of extensive manual labor and cannot be automatically or e
 
 The TIFF file is in the primary representation in the package, while the JP2 file is in an access representation.
 
-{{< figure src="tiffjp2.svg" alt="Photo negative digitization SIP with 2 representations" >}}
+{{< filetree/container >}}
+  {{< filetree/folder name="Digitized negative" description="Intellectual entity (URN)" >}}
+    {{< filetree/folder name="TIFF" description="1 · Primary representation" >}}
+      {{< filetree/file name="image.tiff" description="File" >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="JP2" description="2 · Access copy derived from 1" >}}
+      {{< filetree/file name="image.jp2" description="File" >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}
 
 #### Example containing three representations
 An example showing a video master, with an access representation and a representation holding a digital object resulting from a hypothetical format migration/normalization.
 
-{{< figure src="avsip.svg" alt="Video SIP with 3 representations" >}}
+{{< filetree/container >}}
+  {{< filetree/folder name="Video master" description="Intellectual entity (URN)" >}}
+    {{< filetree/folder name="FFV1/MKV" description="1 · Primary representation" >}}
+      {{< filetree/file name="video.mkv" description="File" >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="H.264/MP4" description="2 · Access copy derived from 1" >}}
+      {{< filetree/file name="video.mp4" description="File" >}}
+    {{< /filetree/folder >}}
+    {{< filetree/folder name="New format" description="3 · Preservation copy derived from 1" >}}
+      {{< filetree/file name="video.*" description="File" >}}
+    {{< /filetree/folder >}}
+  {{< /filetree/folder >}}
+{{< /filetree/container >}}

@@ -1,0 +1,23 @@
+{{- $required := .node.Get "required" -}}
+{{- $description := .node.Get "description" -}}
+<span class="nb-tree-label nb-tree-{{ .kind }}{{ if $required }} nb-tree-required{{ end }}{{ if $description }} nb-tree-concept{{ end }}">
+  {{- if not $description }}
+    {{- $icon := cond (eq .kind "folder") "folder" "document-text" -}}
+    {{- partial "utils/icon" (dict "name" $icon "attributes" "width=16 height=16 aria-hidden=true") -}}
+    <span class="hx:sr-only">{{ i18n (cond (eq .kind "folder") "treeFolder" "treeFile") }} </span>
+  {{- end }}
+  <span>
+    {{- $name := .node.Get "name" -}}
+    {{- if eq .kind "file" -}}
+      {{- /* Prefer breaking long filenames at separators and case changes. */ -}}
+      {{- $name | htmlEscape
+          | replaceRE "([A-Z])([A-Z][a-z])" "${1}<wbr>${2}"
+          | replaceRE "([a-z])([A-Z])" "${1}<wbr>${2}"
+          | replaceRE "_" "_<wbr>" | safeHTML -}}
+    {{- else -}}
+      {{- $name -}}
+    {{- end -}}
+    {{- with $description }}<small>{{ . }}</small>{{ end -}}
+  </span>
+  {{- if $required }}<span class="hx:sr-only"> ({{ i18n "treeMust" }})</span>{{ end }}
+</span>
