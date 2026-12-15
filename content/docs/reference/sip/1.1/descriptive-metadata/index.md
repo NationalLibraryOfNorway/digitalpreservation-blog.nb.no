@@ -24,7 +24,7 @@ Most metadata elements are optional, but it is strongly recommended to provide a
 
 ## Describing the resource {#metadata-elements}
 
-Describe **the resource you are submitting**. If the catalogue record describes only the work, supplement it with details that identify the particular digital exemplar in the package and distinguish it from other exemplars of the same work. See [the example of a legal deposit e-book and a scanned book](/docs/understanding/metadata-management/core-metadata/#what-does-the-description-cover).
+Describe **the specific preservation object in the package**. Information about the work, collection or another higher-level object is relevant, but is not sufficient on its own. Add details about the exemplar, version, processing or content segment so users can understand what the package preserves and distinguish it from similar packages without retrieving the files. A meaningful title can help. See [examples of resource-level descriptions](/docs/understanding/metadata-management/core-metadata/#what-does-the-description-cover).
 
 When you create a submission, you must provide these four fields in `metadata` for every resource.
 

@@ -25,7 +25,7 @@ Dette gir bedre søkbarhet og forståelse av ressursene – også i et langtidsp
 
 ## Beskrivelse av ressursen {#metadataelementer}
 
-Beskriv **ressursen du leverer**. Hvis katalogposten bare beskriver verket, supplerer du den med opplysninger som gjør det mulig å identifisere det konkrete digitale eksemplaret i pakken og skille det fra andre eksemplarer av samme verk. Se [eksemplet med en pliktavlevert e-bok og en skannet bok](/nb/docs/understanding/metadata-management/core-metadata/#hva-beskriver-kjernemetadataene).
+Metadataene skal beskrive **det konkrete bevaringsobjektet i pakken**. Opplysninger om verket, samlingen eller et annet overordnet objekt er relevante, men ikke tilstrekkelige alene. Suppler med opplysninger om eksemplar, versjon, bearbeiding eller innholdsdel, slik at brukere kan forstå hva pakken bevarer og skille den fra lignende pakker uten å hente ut filene. En meningsbærende tittel kan bidra til dette. Se [eksempler på ressursbeskrivelser](/nb/docs/understanding/metadata-management/core-metadata/#hva-beskriver-kjernemetadataene).
 
 Når du oppretter en innlevering, må du fylle ut disse fire feltene i `metadata` for alle ressurser.
 
