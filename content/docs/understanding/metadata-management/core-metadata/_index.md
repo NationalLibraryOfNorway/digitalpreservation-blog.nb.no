@@ -17,6 +17,18 @@ Both scans are of the first edition. The description of the particular copy lets
 
 Core metadata describes **the resource in the information package**. A description of the work alone is insufficient. In this example, each of the three digital exemplars is a separate intellectual entity with its own package, identifier and core metadata. The identifier can link the exemplar to a more detailed catalogue record.
 
+Metadata should describe the specific preservation object submitted to DPS. Information about the work, collection or another higher-level object is relevant, but is not sufficient on its own. A user should be able to understand what is actually preserved, what content it represents, and which version, treatment or part of the content the package contains. Existing catalogue metadata often needs details about the specific preservation object.
+
+Imagine five packages that all relate to the same film. If every package is titled only “[Film title]”, a user cannot tell what each contains without retrieving and inspecting the files. Descriptive titles could distinguish them like this:
+
+- **[Film title] – Unprocessed scan of the original negative**
+- **[Film title] – Restored screening master**
+- **[Film title] – Digitized sound from the optical soundtrack negative, reel 3**
+- **[Film title] – Digitized release print**
+- **[Film title] – DCP of the restored version**
+
+Information about the work can still be included, but it does not by itself explain which version or material each package preserves. A meaningful title helps users choose between similar packages without retrieving their files.
+
 In the package for the author’s copy, the library preserves the raw, uncropped scans as TIFF files, one per page. Together they form the primary representation of the scanned exemplar.
 
 To produce a PDF, library staff spent considerable time manually cropping and straightening each page image. Recreating the PDF would mean repeating that work, so the library also preserves it as a [derived representation in the same package](/docs/understanding/information-packages/#new-package-or-new-representation). Both representations share the core metadata for the same digital exemplar.
