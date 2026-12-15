@@ -18,7 +18,7 @@ Opplysningen om førsteutgaven passer på begge skanningene. Det er beskrivelsen
 Kjernemetadataene skal beskrive **ressursen i informasjonspakken**. En beskrivelse av verket alene er utilstrekkelig. I eksemplet er hvert av de tre digitale eksemplarene en egen intellektuell entitet med egen pakke, egen identifikator og egne kjernemetadata. Identifikatoren kan knytte eksemplaret til en mer detaljert katalogpost.
 
 
-Metadataene skal beskrive det konkrete bevaringsobjektet som avleveres til DPS. Opplysninger om verket, samlingen eller et annet overordnet objekt er relevante, men er ikke tilstrekkelige alene. Det skal være mulig å forstå hva som faktisk bevares, hvilket innhold materialet representerer, og hvilken versjon, bearbeiding eller del av innholdet pakken inneholder. Metadata fra eksisterende katalogsystemer må derfor ofte suppleres med opplysninger om det konkrete bevaringsobjektet.
+Metadataene skal beskrive det konkrete bevaringsobjektet som avleveres til DPS, og forklare hvordan det digitale objektet forholder seg til innholdet. Representerer det et helt verk eller en del av et verk? Er det et kildeelement, en digitalisert kopi, en restaurering eller en versjon laget for et bestemt formål? Opplysninger om verket, samlingen eller et annet overordnet objekt gir nyttig kontekst, men er ikke tilstrekkelige alene. Eksisterende katalogmetadata må ofte suppleres, slik at brukere kan forstå hva pakken bevarer og skille den fra beslektede pakker uten å hente ut filene.
 
 Tenk deg at fem pakker alle gjelder den samme filmen. Hvis tittelen i alle pakkene bare er «[Filmtittel]», kan en bruker ikke vite hvilken pakke som inneholder hva uten å hente ut og undersøke filene. Beskrivelsen kan for eksempel skille mellom pakkene slik:
 
