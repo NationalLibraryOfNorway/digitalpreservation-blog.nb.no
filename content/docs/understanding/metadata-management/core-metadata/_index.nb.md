@@ -17,6 +17,19 @@ Opplysningen om førsteutgaven passer på begge skanningene. Det er beskrivelsen
 
 Kjernemetadataene skal beskrive **ressursen i informasjonspakken**. En beskrivelse av verket alene er utilstrekkelig. I eksemplet er hvert av de tre digitale eksemplarene en egen intellektuell entitet med egen pakke, egen identifikator og egne kjernemetadata. Identifikatoren kan knytte eksemplaret til en mer detaljert katalogpost.
 
+
+Metadataene skal beskrive det konkrete bevaringsobjektet som avleveres til DPS. Opplysninger om verket, samlingen eller et annet overordnet objekt er relevante, men er ikke tilstrekkelige alene. Det skal være mulig å forstå hva som faktisk bevares, hvilket innhold materialet representerer, og hvilken versjon, bearbeiding eller del av innholdet pakken inneholder. Metadata fra eksisterende katalogsystemer må derfor ofte suppleres med opplysninger om det konkrete bevaringsobjektet.
+
+Tenk deg at fem pakker alle gjelder den samme filmen. Hvis tittelen i alle pakkene bare er «[Filmtittel]», kan en bruker ikke vite hvilken pakke som inneholder hva uten å hente ut og undersøke filene. Beskrivelsen kan for eksempel skille mellom pakkene slik:
+
+- **[Filmtittel] – Ubearbeidet skanning av originalnegativ**
+- **[Filmtittel] – Restaurert visningsmaster**
+- **[Filmtittel] – Digitalisert lyd fra lydnegativ, akt 3**
+- **[Filmtittel] – Digitalisert kinokopi**
+- **[Filmtittel] – DCP av restaurert versjon**
+
+Tittelen beskriver her den konkrete ressursen. Opplysninger om verket kan fortsatt følge med, men de forklarer ikke alene hvilken versjon eller hvilket materiale pakken bevarer.
+
 I pakken med forfatterens eksemplar bevarer biblioteket de ubeskårne, ubehandlede skanningene som TIFF-filer, én for hver side. Til sammen utgjør filene primærrepresentasjonen av det skannede eksemplaret.
 
 De ansatte har brukt mye tid på å beskjære og rette opp hvert enkelt sidebilde manuelt før de satte sidene sammen til en PDF. For å slippe å gjøre dette arbeidet på nytt bevarer biblioteket også PDF-en som en [avledet representasjon i samme pakke](/nb/docs/understanding/information-packages/#ny-pakke-eller-ny-representasjon). Begge representasjonene viser det samme digitale eksemplaret og deler kjernemetadata.
