@@ -17,7 +17,7 @@ Both scans are of the first edition. The description of the particular copy lets
 
 Core metadata describes **the resource in the information package**. A description of the work alone is insufficient. In this example, each of the three digital exemplars is a separate intellectual entity with its own package, identifier and core metadata. The identifier can link the exemplar to a more detailed catalogue record.
 
-Metadata should describe the specific preservation object submitted to DPS. Information about the work, collection or another higher-level object is relevant, but is not sufficient on its own. A user should be able to understand what is actually preserved, what content it represents, and which version, treatment or part of the content the package contains. Existing catalogue metadata often needs details about the specific preservation object.
+Metadata should describe the specific preservation object submitted to DPS and explain how the digital object relates to the content. Is it a complete work or a part of one? Is it a source element, a digitized copy, a restoration or a version prepared for a particular use? Information about the work, collection or another higher-level object provides useful context, but is not sufficient on its own. Existing catalogue metadata often needs to be supplemented so users can understand what the package preserves and distinguish it from related packages without retrieving the files.
 
 Imagine five packages that all relate to the same film. If every package is titled only “[Film title]”, a user cannot tell what each contains without retrieving and inspecting the files. Descriptive titles could distinguish them like this:
 
